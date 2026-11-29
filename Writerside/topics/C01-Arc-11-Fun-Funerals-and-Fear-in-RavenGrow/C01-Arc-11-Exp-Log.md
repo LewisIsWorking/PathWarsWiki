@@ -159,3 +159,26 @@
 >> 4. Carnon. Level 12. Exp: 415 + 120 = 535.
 >> 5. Melody. Level 11. Exp: 60 + 160 = 220.
 >> 6. Rino. Level 7. Exp: 60 + 640 = 700.
+
+## Session 289.
+
+> Combat: The Mourning Maiden & The Warden's Crawling Hands in Grey-wall Prison's Torture Chamber!
+>> 1. Monster Parts of Warden's Crawling Hand x 2. 500 GP. 2 light bulk.
+>> 2. Mourning Maiden Parts x 1. 500 GP. 1 light bulk.
+>> 3. The Mourning Maiden + Warden's Crawling Hand x 2.
+>> 4. Exp:
+>> 5. Level 11 = 60 x 3 = 180.
+>> 6. Level 12 = 40 x 3 = 120.
+>> 7. Level 13 = 30 x 3 = 90.
+
+> Characters present for: The Mourning Maiden.
+>> 1. Selenor. Level 13. Exp: 53.
+>> 2. Cardigan. Level 13. Exp: 304.
+>> 3. Allisee. Level 12. Exp: 708.
+>> 4. Melody. Level 11. Exp: 220.
+
+> Totals: The Mourning Maiden.
+>> 1. Selenor. Level 13. Exp: 53 + 90 = 143.
+>> 2. Cardigan. Level 13. Exp: 304 + 90 = 394.
+>> 3. Allisee. Level 12. Exp: 708 + 120 = 828.
+>> 4. Melody. Level 11. Exp: 220 + 180 = 400.
