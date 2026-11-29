@@ -172,13 +172,13 @@
 >> 7. Level 13 = 30 x 3 = 90.
 
 > Characters present for: The Mourning Maiden.
->> 1. Selenor. Level 13. Exp: 53.
->> 2. Cardigan. Level 13. Exp: 304.
+>> 1. Cardigan. Level 13. Exp: 304.
+>> 2. Selenor. Level 13. Exp: 53.
 >> 3. Allisee. Level 12. Exp: 708.
 >> 4. Melody. Level 11. Exp: 220.
 
 > Totals: The Mourning Maiden.
->> 1. Selenor. Level 13. Exp: 53 + 90 = 143.
->> 2. Cardigan. Level 13. Exp: 304 + 90 = 394.
+>> 1. Cardigan. Level 13. Exp: 304 + 90 = 394.
+>> 2. Selenor. Level 13. Exp: 53 + 90 = 143.
 >> 3. Allisee. Level 12. Exp: 708 + 120 = 828.
 >> 4. Melody. Level 11. Exp: 220 + 180 = 400.
