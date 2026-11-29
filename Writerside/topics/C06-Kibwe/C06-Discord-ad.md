@@ -33,7 +33,7 @@
 1. Join the Path Wars Discord server, using the link in my bio.
 2. Go to the #join-the-campaign channel and react with the ✅ emoji to unlock the rest of the server.
 3. DM me that you want a seat in Kibwe, and I will walk you through everything.
-You can also reach out to our campaign helpers @mrnegetz and @nemesiux.
+You can also reach out to our campaign helpers <@321314450214748160> and <@220953454770651136>.
 
 @PF2e LFG
 

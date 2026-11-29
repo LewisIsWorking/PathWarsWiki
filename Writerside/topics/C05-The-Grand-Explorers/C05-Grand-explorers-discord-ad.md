@@ -30,8 +30,8 @@ New players are welcome to DM me to join.
 @PF2e LFG
 
 You can also reach out to our campaign helpers:
-@mrnegetz
-@nemesiux
+<@321314450214748160>
+<@220953454770651136>
 
 ## DO NOT PUT LINKS???
 

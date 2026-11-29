@@ -27,8 +27,8 @@
 >> 11. @PF2e LFG
 
 > You can also reach out to our campaign helpers:
->> 1. @mrnegetz 
->> 2. @nemesiux 
+>> 1. <@321314450214748160> 
+>> 2. <@220953454770651136> 
 
 ## DO NOT PUT LINKS!
 

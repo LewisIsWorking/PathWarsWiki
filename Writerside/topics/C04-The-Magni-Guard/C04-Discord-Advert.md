@@ -47,7 +47,7 @@ How to join:
 3. I will help you build your character from there.
 
 @PF2e LFG
-Campaign helpers: @mrnegetz @nemesiux
+Campaign helpers: <@321314450214748160> <@220953454770651136>
 ```
 
 ### A fresh table is a selling point, said plainly
