@@ -138,4 +138,22 @@
 >> 1. Encounter started = 2026-November-19th at 01:01am.
 >> 2. Round 1.
 >> 3. Who won initial initiative: [ALLIES].
->> 4. 
+>> 4. Round 2.
+>> 5. Selenor took his turn, Selenor is inside the Iron Maiden.
+>> 6. Allisee's turn.
+>> 7. A1 recall knowledge, occultism, master check at 41.
+>> 8. Blink charge.
+>> 9. Melody uses disable a device, religion, success, so the Iron Maiden loses 1 action.
+>> 10. Left hand crits Allisee causing:
+>> 11. Throat Slash = Normal damage. Crit Effect: The target takes 1d8 bleed. The target can't talk, cast spells with a verbal component, or breathe while subject to this bleed damage.
+>> 12. Right hand 2 action stride to Melody and restrains her with a grab.
+>> 13. Round 3.
+>> 14. Allisee attacks the left hand.
+>> 15. Cardigan first aids Allisee, doesn't work to stop the bleed.
+>> 16. Selenor escapes with an unarmed strike ESCAPE action with a 40 master roll.
+>> 17. Round 4.
+>> 18. Selenor hits left hand.
+>> 19. Cardigan hits left hand and heals.
+>> 20. Left hand throws badge to right hand.
+>> 21. Round 5.
+>> 22. Allisee disintegrates the mourning maiden.
