@@ -12,6 +12,7 @@ Nadya is a member of the Magni Guard (C04), played by Cannon McMahon.
 ![Nadya in a purple top and green trousers, giving a thumbs up](../../images/Nadya-6.webp){style="inline"}
 ![Nadya lighting a pipe with a spark of magic](../../images/Nadya-7.webp){style="inline"}
 ![Nadya in a blue and gold Magni Guard gown with pauldrons, arms crossed](../../images/Nadya-8.webp){style="inline"}
+![Nadya in her updated design: a red crop top and gold pendant, a blue coat tied at the waist, grey trousers and wrapped ankles, arms crossed](../../images/Nadya-9.webp){style="inline"}
 
 ## Lore
 
