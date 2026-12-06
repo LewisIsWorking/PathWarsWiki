@@ -199,13 +199,14 @@
 > Encounter name: GraveSmoke Echoes!
 >> 1. In this encounter: Selenor, Cardigan, Allisee & Melody.
 >> 2. Enemies: GraveSmoke Echoes x2.
->> 3. 11 = 30 x 2 = 60
->> 4. 12 = 20 x 2 = 40
->> 5. 13 = 15 x 2 = 30
->> 6. Cardigan. Level 13. Exp: 394 + 15 = 409.
->> 7. Selenor. Level 13. Exp: 143 + 15 = 158.
->> 8. Allisee. Level 12. Exp: 828 + 20 = 848.
->> 9. Melody. Level 11. Exp: 400 + 30 = 430.
+>> 3. Monster parts: 125 GP each, 1 bulk each x 2.
+>> 4. 11 = 30 x 2 = 60
+>> 5. 12 = 20 x 2 = 40
+>> 6. 13 = 15 x 2 = 30
+>> 7. Cardigan. Level 13. Exp: 394 + 15 = 409.
+>> 8. Selenor. Level 13. Exp: 143 + 15 = 158.
+>> 9. Allisee. Level 12. Exp: 828 + 20 = 848.
+>> 10. Melody. Level 11. Exp: 400 + 30 = 430.
 
 > Encounter name: Patrol Manager Morgan Vetch.
 >> 1. In this encounter: Selenor, Cardigan, Allisee & Melody.
