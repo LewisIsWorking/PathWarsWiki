@@ -186,10 +186,10 @@
 ## Session 292.
 
 > Session 292 starting exp.
->> 1. Cardigan. Level 13. Exp: 304 + 90 = 394.
->> 2. Selenor. Level 13. Exp: 53 + 90 = 143.
->> 3. Allisee. Level 12. Exp: 708 + 120 = 828.
->> 4. Melody. Level 11. Exp: 220 + 180 = 400.
+>> 1. Cardigan. Level 13. Exp: 394.
+>> 2. Selenor. Level 13. Exp: 143.
+>> 3. Allisee. Level 12. Exp: 828.
+>> 4. Melody. Level 11. Exp: 400.
 
 > Encounter name: The LetterMaker & the blood written wall.
 >> 1. In this encounter: Selenor, Cardigan, Allisee, Melody & Carnon.
@@ -202,6 +202,10 @@
 >> 3. 11 = 30 x 2 = 60
 >> 4. 12 = 20 x 2 = 40
 >> 5. 13 = 15 x 2 = 30
+>> 6. Cardigan. Level 13. Exp: 394 + 15 = 409.
+>> 7. Selenor. Level 13. Exp: 143 + 15 = 158.
+>> 8. Allisee. Level 12. Exp: 828 + 20 = 848.
+>> 9. Melody. Level 11. Exp: 400 + 30 = 430.
 
 > Encounter name: Patrol Manager Morgan Vetch.
 >> 1. In this encounter: Selenor, Cardigan, Allisee & Melody.
@@ -209,6 +213,10 @@
 >> 3. 11 = 8 x 1 = 8
 >> 4. 12 = 6 x 1 = 6
 >> 5. 13 = 4 x 1 = 4
+>> 6. Cardigan. Level 13. Exp: 409 + 4 = 413.
+>> 7. Selenor. Level 13. Exp: 158 + 4 = 162.
+>> 8. Allisee. Level 12. Exp: 848 + 6 = 854.
+>> 9. Melody. Level 11. Exp: 430 + 8 = 438.
 
 > Encounter name: The Chopper!
 >> 1. In this encounter: Selenor, Vladimir, Carnon, Melody, Cardigan & Allisee.
