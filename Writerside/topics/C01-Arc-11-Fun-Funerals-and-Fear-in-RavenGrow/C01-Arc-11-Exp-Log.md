@@ -182,3 +182,18 @@
 >> 2. Selenor. Level 13. Exp: 53 + 90 = 143.
 >> 3. Allisee. Level 12. Exp: 708 + 120 = 828.
 >> 4. Melody. Level 11. Exp: 220 + 180 = 400.
+
+## Session 292.
+
+> Encounter name: The LetterMaker & the blood written wall.
+>> 1. In this encounter: Selenor, Cardigan, Allisee, Melody & Carnon.
+>> 2. Encounter started = 2026-December-5th at 22:02pm.
+
+> Encounter name: GraveSmoke Echoes!
+>> 1. In this encounter: Selenor, Cardigan, Allisee & Melody.
+
+> Encounter name: Patrol Manager Morgan Vetch.
+>> 1. In this encounter: Selenor, Cardigan, Allisee & Melody.
+
+> Encounter name: The Chopper!
+>> 1. In this encounter: Selenor, Vladimir, Carnon, Melody, Cardigan & Allisee.

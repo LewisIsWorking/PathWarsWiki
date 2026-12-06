@@ -17,11 +17,11 @@ Pikk-Pikk was the one to acquire the Giant's Vault Swords.
 
 ## Ownership: Charm-beaker.
 
-- Charm Breaker.
-- 4: Carnon's sword.
-- 3: Amar Rookmoon -> Carnon.
-- 2: Cardigan -> Amar.
-- 1: Cardigan took it from Ra. Cardigan did not use it. 
+> Charm Breaker.
+>> 1. Cardigan took it from Ra. Cardigan did not use it.
+>> 2. Cardigan -> Amar.
+>> 3. Amar Rookmoon -> Carnon.
+>> 4. Carnon's sword.
 
 ## Ownership: Glimmer-Bane
 
@@ -31,6 +31,8 @@ Pikk-Pikk was the one to acquire the Giant's Vault Swords.
 >> 3. Laucian Asknäve -> Modwinn.
 >> 4. Modwinn left her sword at the town hall before disappearing...
 >> 5. From party storage -> Haku Stormfan.
+>> 6. Haku to party storage.
+>> 7. Session 285. Melody is given Glimmer-Bane and lovingly calls it Glitter Bane, gaining the Oracle as their dual class.
 
 ## Ownership: Heat-death.
 
@@ -39,7 +41,7 @@ Pikk-Pikk was the one to acquire the Giant's Vault Swords.
 >> 2. Selenor -> Zillif.
 >> 3. Zillith -> Zutlieg.
 >> 4. Zutlieg left the sword at the town hall before joining Zillith's group.
->> 5. Available.
+>> 5. Session 292. Vladimir Helchant takes Heat-Death, gaining Gunslinger as their dual class.
 
 ## Ownership: Iron Oath.
 

@@ -157,3 +157,39 @@
 >> 20. Left hand throws badge to right hand.
 >> 21. Round 5.
 >> 22. Allisee disintegrates the mourning maiden.
+
+## Session 292.
+
+> Encounter name: The LetterMaker & the blood written wall.
+>> 1. In this encounter: Selenor, Cardigan, Allisee, Melody & Carnon.
+>> 2. Encounter started = 2026-December-5th at 22:02pm.
+>> 3. Round 1.
+>> 4. Allisee already has "ALLI" on the wall.
+>> 5. Melody the letter "M" appears on the wall.
+>> 6. Allisee -> Suspended retribution -> Trip.
+>> 7. Melody -> Slow
+>> 8. Round 2.
+>> 9. Carnon.
+>> 10. Allisee.
+>> 11. Melody.
+>> 12. Letter maker.
+>> 13. Combat over.
+>> 14. You get exp & monster parts when the LetterMaker is full banished.
+
+> Encounter name: GraveSmoke Echoes!
+>> 1. In this encounter: Selenor, Cardigan, Allisee & Melody.
+>> 2. Selenor destroys the 2nd echo.
+>> 3. Melody destroys the 1st echo.
+
+> Encounter name: Patrol Manager Morgan Vetch.
+>> 1. In this encounter: Selenor, Cardigan, Allisee & Melody.
+
+> Encounter name: The Chopper!
+>> 1. In this encounter: Selenor, Vladimir, Carnon, Melody, Cardigan & Allisee.
+>> 2. The room is in darkness.
+>> 3. There is a 30 feet deep pit.
+>> 4. Selenor wins initiative. 
+>> 5. Selenor sustains his zombie and casts sun burst.
+>> 6. Cleaver takes 12 & 28 damage.
+>> 7. The Cleaner is barely hurt.
+>> 8. Still to go in Round 1: Vladimir, Carnon, Melody, Cardigan & Allisee.
