@@ -185,15 +185,30 @@
 
 ## Session 292.
 
+> Session 292 starting exp.
+>> 1. Cardigan. Level 13. Exp: 304 + 90 = 394.
+>> 2. Selenor. Level 13. Exp: 53 + 90 = 143.
+>> 3. Allisee. Level 12. Exp: 708 + 120 = 828.
+>> 4. Melody. Level 11. Exp: 220 + 180 = 400.
+
 > Encounter name: The LetterMaker & the blood written wall.
 >> 1. In this encounter: Selenor, Cardigan, Allisee, Melody & Carnon.
 >> 2. Encounter started = 2026-December-5th at 22:02pm.
+>> 3. No exp or monster parts until the letter maker is banished forever.
 
 > Encounter name: GraveSmoke Echoes!
 >> 1. In this encounter: Selenor, Cardigan, Allisee & Melody.
+>> 2. Enemies: GraveSmoke Echoes x2.
+>> 3. 11 = 30 x 2 = 60
+>> 4. 12 = 20 x 2 = 40
+>> 5. 13 = 15 x 2 = 30
 
 > Encounter name: Patrol Manager Morgan Vetch.
 >> 1. In this encounter: Selenor, Cardigan, Allisee & Melody.
+>> 2. Enemies: Patrol Manager Morgan Vetch x1 (Hazard).
+>> 3. 11 = 8 x 1 = 8
+>> 4. 12 = 6 x 1 = 6
+>> 5. 13 = 4 x 1 = 4
 
 > Encounter name: The Chopper!
 >> 1. In this encounter: Selenor, Vladimir, Carnon, Melody, Cardigan & Allisee.
