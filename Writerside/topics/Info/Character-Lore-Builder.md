@@ -65,6 +65,7 @@ Below is the table to copy and paste into your own Writerside workspace and fill
 >> - C06: Since your character's encounter with Eda Stone-Worth.
 >> - C07 & C09: Your character starts with it. They have been empowered since the Psychic Scream, which every being in at least the Pact Worlds heard.
 >> - C08: To be decided by its GM, Anthony.
+>> - C10: No dual class, because C10 does not use the PF2e/SF2e rules.
 >> - C11: Since your character's contact with the Shadow Rift / Shadow Dagger / Dark Pockets.
 >> - If your campaign grants it later in the story, write your character as if they do not have their 2nd class yet.
 >> - Question: What is (or will be) your character's 2nd class?
