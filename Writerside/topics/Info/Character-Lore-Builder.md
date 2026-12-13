@@ -2,6 +2,15 @@
 
 - Starting Guide Link: [Getting-started-guide.md](Getting-started-guide.md)
 
+## How to use this page
+
+1. Copy everything under **Build YOUR Character's Life HERE!** into your own Writerside workspace (or any word processor).
+2. Fill in each **Answer:** line. A sentence or two is plenty for most questions.
+3. Skip anything that does not fit your character, or write "Unknown" if your character does not know the answer yet. Gaps are fine and can become plot hooks later.
+4. The **Plot hooks**, **Backstory** and **Backstory by each Year** sections matter most to the GM, so spend your time there if you are short on it.
+
+If you have any questions, please contact me on Telegram.
+
 ## Build YOUR Character's Life HERE!
 
 Below is the table to copy and paste into your own Writerside workspace and fill out.
@@ -19,11 +28,13 @@ Below is the table to copy and paste into your own Writerside workspace and fill
 >> - Answer:
 >> - Question: What does your character's last name mean?
 >> - Answer:
->> - Question: Does your character have a title? For example, "Arthur, the Dragon knight of Camelot!"
+>> - Question: Does your character have a nickname? Who calls them that?
+>> - Answer:
+>> - Question: Does your character have a title? For example, "Arthur, the Dragon Knight of Camelot!"
 >> - Answer:
 
 > Age.
->> - For help on days, months and years of the world, click the following links:
+>> - For help with the days, months and years of the world, see:
 >> - [Golarion-Lore-The-Spoiler-Free-Version.md](../Cross-campaign-lore/Golarion-Lore-The-Spoiler-Free-Version.md)
 >> - [Golarion-calendar.md](../Cross-campaign-lore/Golarion-calendar.md)
 >> - Question: How old is your character?
@@ -32,7 +43,7 @@ Below is the table to copy and paste into your own Writerside workspace and fill
 >> - Answer:
 >> - Question: What day is your character's birthday?
 >> - Answer:
->> - Question: At what age did the character become an adventurer?
+>> - Question: At what age did your character become an adventurer?
 >> - Answer:
 
 > Class #1.
@@ -45,24 +56,28 @@ Below is the table to copy and paste into your own Writerside workspace and fill
 >> - Question: Who trained your character in their class?
 >> - Answer:
 
-> Class #2.
-(If using dual class)
-Normally dual class is gained during a session via a powerful artefact or a given boon.
-You should write your character assuming they do not have their 2nd class yet as they will not start playing with it.
-
->> - Question: What will/is your character's 2nd class be?
+> Class #2 (only if using dual class).
+>> - Whether your character starts with their 2nd class depends on the campaign:
+>> - C00, C07 & C09: always have it.
+>> - C01: since they got the sword.
+>> - C04: since they joined the Magni Guard.
+>> - C05: since their Deep Dream.
+>> - C06: since their encounter with Eda Stone-Worth.
+>> - C11: since their contact with the Shadow Rift / Shadow Dagger / Dark Pockets.
+>> - If your campaign grants it later in the story, write your character as if they do not have their 2nd class yet.
+>> - Question: What is (or will be) your character's 2nd class?
 >> - Answer:
 >> - Question: Does/Will your character enjoy their 2nd class?
 >> - Answer:
 
-> Race
->> - Question: What is your character's Race?
+> Race.
+>> - Question: What is your character's race?
 >> - Answer:
->> - Question: What is your character's Sub-Race?
+>> - Question: What is your character's sub-race (heritage)?
 >> - Answer:
 >> - Question: Has your character met other members of their race?
 >> - Answer:
->> - Question: Does your character like your race?
+>> - Question: Does your character like their race?
 >> - Answer:
 >> - Question: Does your character like any races in particular? Why?
 >> - Answer:
@@ -72,19 +87,19 @@ You should write your character assuming they do not have their 2nd class yet as
 > Parents and Family.
 >> - Question: Where was your character born?
 >> - Answer:
->> - Question: Where were you raised?
+>> - Question: Where was your character raised?
 >> - Answer:
->> - Question: Who raised your characters?
+>> - Question: Who raised your character?
 >> - Answer:
->> - Question: Who are your parents?
+>> - Question: Who are your character's parents?
 >> - Answer:
->> - Question: What are your parents' names?
+>> - Question: What are your character's parents' names?
 >> - Answer:
->> - Question: Are your parents alive?
+>> - Question: Are your character's parents alive?
 >> - Answer:
->> - Question: What did your parents do for a living?
+>> - Question: What did your character's parents do for a living?
 >> - Answer:
->> - Question: Do you have any other family or friends?
+>> - Question: Does your character have any other family or friends? Siblings? Mentors? Rivals?
 >> - Answer:
 
 > Love.
@@ -98,35 +113,35 @@ You should write your character assuming they do not have their 2nd class yet as
 >> - Answer:
 >> - Question: Is your character in love?
 >> - Answer:
->> - Question: Has your character ever been in love?
+>> - Question: Has your character ever been in love? What happened?
 >> - Answer:
 
 > The Mind | Thoughts and Feelings.
 >> - Question: What is your character's alignment?
 >> - Answer:
->> - Question: What is your character's moral code?
+>> - Question: What is your character's moral code? Is there a line they will never cross?
 >> - Answer:
 >> - Question: Does your character have goals?
 >> - Answer:
->> - Question: Does your character follow a God?
+>> - Question: Does your character follow a god?
 >> - Answer:
->> - Question: What God (if any) does your character follow?
+>> - Question: What god (if any) does your character follow?
 >> - Answer:
 >> - Question: What are your character's personal beliefs?
 >> - Answer:
 >> - Question: Does your character have any personality quirks?
 >> - Answer:
->> - Question: Are they anti-social?
+>> - Question: Is your character anti-social?
 >> - Answer:
->> - Question: Are they Arrogant?
+>> - Question: Is your character arrogant?
 >> - Answer:
->> - Question: Are they Optimistic?
+>> - Question: Is your character optimistic?
 >> - Answer:
->> - Question: Are They Paranoid?
+>> - Question: Is your character paranoid?
 >> - Answer:
 >> - Question: Why does your character adventure?
 >> - Answer:
->> - Question: How does your character view his/her role as an adventurer?
+>> - Question: How does your character view their role as an adventurer?
 >> - Answer:
 >> - Question: How does your character get along with others?
 >> - Answer:
@@ -134,13 +149,15 @@ You should write your character assuming they do not have their 2nd class yet as
 >> - Answer:
 >> - Question: Is there anything that your character fears?
 >> - Answer:
->> - Question: What sin does your character align with closest? Greed, Pride, Lust, Envy, Gluttony, Wrath or Sloth?
+>> - Question: What is your character's biggest flaw?
 >> - Answer:
->> - Question: What apocalypse would your character most likely cause: War, Famine, Pestilence or Death?
+>> - Question: Which sin does your character align with most closely? Greed, Pride, Lust, Envy, Gluttony, Wrath or Sloth?
+>> - Answer:
+>> - Question: Which apocalypse would your character most likely cause: War, Famine, Pestilence or Death?
 >> - Answer:
 
 > The Body | Biological Appearance.
->> - Question: What does your character look like?
+>> - Question: What does your character look like? (A short overall description.)
 >> - Answer:
 >> - Question: Gender?
 >> - Answer:
@@ -160,31 +177,33 @@ You should write your character assuming they do not have their 2nd class yet as
 >> - Answer:
 >> - Question: Physique and body shape?
 >> - Answer:
->> - Question: What additional attributes would be noticed upon meeting the character?
+>> - Question: What would someone notice first on meeting your character?
 >> - Answer:
->> - Question: How do they Speak?
+>> - Question: How does your character speak? (Accent, tone, catchphrases.)
 >> - Answer:
->> - Question: What are their Mannerisms?
+>> - Question: What are your character's mannerisms?
 >> - Answer:
 >> - Question: Does your character have any distinguishing marks?
 >> - Answer:
->> - Question: Do they have birthmarks?
+>> - Question: Does your character have birthmarks?
 >> - Answer:
->> - Question: Do they have Scars?
+>> - Question: Does your character have scars? How did they get them?
 >> - Answer:
->> - Question: Do they have Deformities?
+>> - Question: Does your character have deformities?
 >> - Answer:
 >> - Question: Is your character attractive?
 >> - Answer:
 >> - Question: Whatever is applicable: Cock Size? Breast Size? Cock Size = 2d6 for inches. 1d10 for decimal place. If you roll 7 and 5, you get a 7.5-inch dick.
 >> - Answer:
->> - Question: Any aspects of your character that are unusual?
+>> - Question: Are there any aspects of your character that are unusual?
 >> - Answer:
 
 > Weapons.
 >> - Question: What kind of weapons does your character fight with?
 >> - Answer:
 >> - Question: What does your character's weapon look like?
+>> - Answer:
+>> - Question: Does your character's weapon have a name or a story behind it?
 >> - Answer:
 >> - Question: Who made your character's weapon?
 >> - Answer:
@@ -209,7 +228,7 @@ You should write your character assuming they do not have their 2nd class yet as
 >> - Question: Does your character like wearing armour?
 >> - Answer:
 
-> Magic
+> Magic.
 >> - Question: What kind of magic does your character use?
 >> - Answer:
 >> - Question: Does your character like magic?
@@ -218,13 +237,9 @@ You should write your character assuming they do not have their 2nd class yet as
 >> - Answer:
 >> - Question: How is your character magical?
 >> - Answer:
->> - Question: Who trained your character in using weapons?
+>> - Question: Does your character have any magical items? Staff? Wands?
 >> - Answer:
->> - Question: Does your character like using weapons?
->> - Answer:
->> - Question: Do you have any magical items? Staff? Wands?
->> - Answer:
->> - Question: Where did you get your magical items?
+>> - Question: Where did your character get their magical items?
 >> - Answer:
 
 > Spell Caster.
@@ -234,9 +249,11 @@ You should write your character assuming they do not have their 2nd class yet as
 >> - Answer:
 >> - Question: Where does your character's magic come from?
 >> - Answer:
->> - Question: Who trained your character to use your magic?
+>> - Question: Who trained your character to use their magic?
 >> - Answer:
->> - Question: What does your character like to do with your magic?
+>> - Question: What does your character like to do with their magic?
+>> - Answer:
+>> - Question: What does your character's magic look, sound or feel like when they cast?
 >> - Answer:
 >> - Question: What is the highest level spell slot your character has access to?
 >> - Answer:
@@ -249,6 +266,8 @@ You should write your character assuming they do not have their 2nd class yet as
 >> - Question: Does your character have a bag of holding?
 >> - Answer:
 >> - Question: What does your character's bag of holding look like?
+>> - Answer:
+>> - Question: Does your character carry anything with sentimental value? (A keepsake, a letter, a lucky coin.)
 >> - Answer:
 
 > Food and Drink.
@@ -264,21 +283,20 @@ You should write your character assuming they do not have their 2nd class yet as
 >> - Answer:
 >> - Question: Does your character drink alcohol? If so, how heavily?
 >> - Answer:
->> - Question: Do they partake in Drugs?
+>> - Question: Does your character take drugs?
 >> - Answer:
 
 > Alignment Scale.
+>> - Go to this page to find out your alignment scale: [Alignment-scale.md](../Extra-rules/Alignment-scale.md)
 >> - Question: What is your character's alignment scale?
 >> - Answer:
->> - Go to this page to find out your alignment scale:
->> - https://github.com/LewisIsWorking/PathWarsWiki/blob/main/Writerside/topics/Extra-rules/Alignment-scale.md
 
 > Plot hooks.
->> You do not need to answer any or all of these, but please come up with the plot hooks your character's story revolves around.
+>> - You do not need to answer every question below. They are there to help you come up with the plot hooks your character's story revolves around.
 
 > Part 1 of 3: What are (at least) 5 accomplishments your character wishes to achieve? Examples include:
 >> - Question: What is a personal milestone your character dreams of reaching (for example, mastering a skill, unlocking a power or finding their calling)?
->> - Answer: 
+>> - Answer:
 >> - Question: Does your character have a relationship they want to build or repair (for example, with a family member, a mentor or even an estranged enemy)?
 >> - Answer:
 >> - Question: Is there a location they have always wanted to visit or conquer? Why?
@@ -289,7 +307,7 @@ You should write your character assuming they do not have their 2nd class yet as
 >> - Answer:
 >> - Question: Is there a wrong they feel compelled to make right, either for themselves or someone else?
 >> - Answer:
->> - Question: What is a selfish desire they may not admit to others but secretly want to fulfill?
+>> - Question: What is a selfish desire they may not admit to others but secretly want to fulfil?
 >> - Answer:
 
 > Part 2 of 3: What are (at least) 3 secrets your character is hiding from the party? Examples include:
@@ -305,6 +323,8 @@ You should write your character assuming they do not have their 2nd class yet as
 >> - Answer:
 
 > Part 3 of 3: Try to tie in (at least) one thing (it can be anything) with another member of the party. Examples include:
+>> - Question: Has your character met another party member before? Where, and how did it go?
+>> - Answer:
 >> - Question: Does your character have an unspoken grudge or tension with another party member?
 >> - Answer:
 >> - Question: Are their goals or ideals incompatible with the party's mission?
@@ -319,55 +339,57 @@ You should write your character assuming they do not have their 2nd class yet as
 >> - Answer:
 
 > Backstory by each Year.
+>> - First, find out the campaign's current in-game year. For Doomsday Funtime it is currently 4710 AR.
+>> - Work out your character's birth year. If your character is 25 years old, they were born in 4685 AR.
+>> - Then take each year, put a colon and write what your character did that year, starting with their birth year.
+>> - In the example above, it would look like this:
 
-Now find out the current campaign's current in-game year.
-For Doomsday Funtime it is currently 4710 AR.
-If your character is 25 years old, then your character was born in 4685 AR.
-
-Take each year, put a colon and write what the character did that year, starting with their birth year.
-In the above example, it would go like this:
+```
 4685 AR, age 0: Born to my parents in Deep-Water.
 4686 AR, age 1: The dragon attack on Deep-Water, parents are dead.
-... (You would fill this in).
+... (You would fill this in.)
 4705 AR, age 20: Achieved first level in rogue.
 4708 AR, age 23: Joined the party.
-
-If you have any other questions about this, please contact me on my telegram.
+```
 
 > Beyond the first level.
 >> - Question: Are you higher than level 1? What level?
 >> - Answer:
 >> - Question: What year did your character achieve first level in their class?
 >> - Answer:
->> - Question: How long has it been chronological since your character was first level?
+>> - Question: How long has it been, chronologically, since your character was first level?
 >> - Answer:
 >> - Question: What has your character been doing since they started adventuring (aka first level)?
 >> - Answer:
->> - Question: How did you achieve each level? Aka what did you kill to level up?
+>> - Question: How did your character achieve each level? Aka what did they kill to level up?
 >> - Answer:
 >> - Question: How long did each level take to achieve?
 >> - Answer:
 
 > Time since level 1.
+>> - This continues the **Backstory by each Year** section, for characters starting above level 1.
+>> - It covers what your character has been doing since level 1, aka since their backstory.
+>> - Decide at what age your character reached level 1, and what age they are now. For example: level 1 at age 20, level 10 at age 25.
+>> - That example works out to roughly 6 months per level. For a human this is pretty normal, but for an elf you may space levels out over decades, and longer for some other races.
+>> - Assuming level 1 at age 20, your character reached level 1 in 4705 AR.
+>> - Now expand your **Backstory by each Year** section, adding "level x" after your character's age, before the colon:
 
-This is a continuation of the 'Backstory by each year' section for if you are starting after the first level.
-This section involves writing what your character has been doing since level 1, aka since their backstory.
-
-To do this, you can decide at what age the character became level 1, and what age they are now.
-Example:
-Level 1 at age 20, level 10 at age 25.
-This example would put the character at a progression rate of 6 months to 1 level.
-For a human this is pretty normal, but for an elf you may space levels out over decades, longer for some other races.
-
-Assuming level 1 at age 20, that means they came level 1 in 4705 AR.
-Now we expand out your 'backstory by each year' section but including 'level x'
-after the age of our character before the colon.
-
-Example = 4705 AR, age 20, level 2: Killed my first human and drunk their blood, sanity is starting to leave me...
+```
+4705 AR, age 20, level 2: Killed my first human and drunk their blood, sanity is starting to leave me...
+```
 
 ---
 
 ## Changelog.
+
+## 13/12/2026. Version 5.
+
+Moved the two weapon training questions out of the Magic section (they were duplicated there; they live in Weapons).
+Added a "How to use this page" guide at the top.
+Tidied wording throughout ("your character" instead of mixing "you" and "your character").
+Added a few new prompts: nickname, biggest flaw, weapon name, how their magic looks, sentimental item, scars, and a shared-past question in Plot hooks.
+Added when each campaign grants the 2nd class to the Class #2 section.
+Put the Class #2, Backstory by each Year and Time since level 1 notes inside the table and the year examples in code blocks.
 
 ## 26/11/2024. Version 4.
 
