@@ -63,6 +63,7 @@ Below is the table to copy and paste into your own Writerside workspace and fill
 >> - C04: since they joined the Magni Guard.
 >> - C05: since their Deep Dream.
 >> - C06: since their encounter with Eda Stone-Worth.
+>> - C08: to be decided by its GM, Anthony.
 >> - C11: since their contact with the Shadow Rift / Shadow Dagger / Dark Pockets.
 >> - If your campaign grants it later in the story, write your character as if they do not have their 2nd class yet.
 >> - Question: What is (or will be) your character's 2nd class?
