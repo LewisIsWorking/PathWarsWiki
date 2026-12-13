@@ -40,7 +40,7 @@ jobs:
         run: pip install pytest
 
       - name: Test the sync logic
-        run: python -m pytest scripts/hp_log_sync scripts/test_no_em_dashes.py -q
+        run: python -m pytest scripts/hp_log_sync -q
 
       - name: Publish into the wiki
         run: python scripts/hp_log_sync/hp_log_pages.py --server https://cooserver.duckdns.org
@@ -48,6 +48,11 @@ jobs:
       - name: Open or update the sync PR
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional. A write deploy key for THIS repo only, listed as a bypass
+          # actor ("Deploy keys") on the main ruleset. With it, generated pages
+          # go straight to main and no PR waits on a human. Without it, the
+          # job falls back to the review PR below.
+          WIKI_DEPLOY_KEY: ${{ secrets.WIKI_DEPLOY_KEY }}
         run: |
           # main requires an approving review, so the Actions bot cannot push
           # to it (see sync-pbp-transcripts.yml, which found that out). ONE
@@ -62,9 +67,25 @@ jobs:
             echo "No HP log changes; nothing to publish."
             exit 0
           fi
-          git checkout -b "$BRANCH"
           git commit -m "Sync HP and Stamina logs from the ComeOnOverUno server"
-          git push --force origin "$BRANCH"
+          if [ -n "$WIKI_DEPLOY_KEY" ]; then
+            mkdir -p ~/.ssh
+            printf '%s\n' "$WIKI_DEPLOY_KEY" > ~/.ssh/wiki_deploy && chmod 600 ~/.ssh/wiki_deploy
+            ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+            export GIT_SSH_COMMAND="ssh -i ~/.ssh/wiki_deploy -o IdentitiesOnly=yes"
+            if git push "git@github.com:${GITHUB_REPOSITORY}.git" HEAD:main; then
+              echo "Pushed straight to main."
+              # A review PR from before the key existed is now redundant.
+              if gh pr view "$BRANCH" --json state -q .state 2>/dev/null | grep -q OPEN; then
+                gh pr close "$BRANCH" --delete-branch \
+                  --comment "Superseded: the sync now pushes straight to main with the deploy key."
+              fi
+              exit 0
+            fi
+            # Usually main moved since checkout; the next run retries.
+            echo "::warning::Direct push to main was refused; falling back to the review PR."
+          fi
+          git push --force origin "HEAD:refs/heads/$BRANCH"
           if gh pr view "$BRANCH" --json state -q .state 2>/dev/null | grep -q OPEN; then
             echo "PR already open for $BRANCH; it now carries the latest logs."
             exit 0

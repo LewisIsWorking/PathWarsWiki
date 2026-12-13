@@ -1,0 +1,29 @@
+name: Checks
+
+# The repo-wide guards (no em dashes outside the verbatim transcripts) and the
+# sync scripts' own tests, run on every PR and every push to main.
+#
+# The em-dash guard used to run inside the two sync workflows. A stray dash in
+# an unrelated page (a Master Duel note, 19 Nov 2026) then failed every sync
+# for weeks and the HP/stamina logs and transcripts silently stopped
+# publishing. Here it fails on the change that added the dash instead.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pytest pyyaml
+      - run: python -m pytest scripts -q
