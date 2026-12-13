@@ -57,11 +57,17 @@ Below is the table to copy and paste into your own Writerside workspace and fill
 >> - Answer:
 
 > Class #2 (only if using dual class).
->> - Dual class is normally gained during a session, through a powerful artefact or a boon.
->> - Write your character as if they do not have their 2nd class yet, because they will not start playing with it.
->> - Question: What will your character's 2nd class be?
+>> - Whether your character starts with their 2nd class depends on the campaign:
+>> - C00, C07 & C09: always have it.
+>> - C01: since they got the sword.
+>> - C04: since they joined the Magni Guard.
+>> - C05: since their Deep Dream.
+>> - C06: since their encounter with Eda Stone-Worth.
+>> - C11: since their contact with the Shadow Rift / Shadow Dagger / Dark Pockets.
+>> - If your campaign grants it later in the story, write your character as if they do not have their 2nd class yet.
+>> - Question: What is (or will be) your character's 2nd class?
 >> - Answer:
->> - Question: Will your character enjoy their 2nd class?
+>> - Question: Does/Will your character enjoy their 2nd class?
 >> - Answer:
 
 > Race.
@@ -382,6 +388,7 @@ Moved the two weapon training questions out of the Magic section (they were dupl
 Added a "How to use this page" guide at the top.
 Tidied wording throughout ("your character" instead of mixing "you" and "your character").
 Added a few new prompts: nickname, biggest flaw, weapon name, how their magic looks, sentimental item, scars, and a shared-past question in Plot hooks.
+Added when each campaign grants the 2nd class to the Class #2 section.
 Put the Class #2, Backstory by each Year and Time since level 1 notes inside the table and the year examples in code blocks.
 
 ## 26/11/2024. Version 4.
