@@ -58,13 +58,14 @@ Below is the table to copy and paste into your own Writerside workspace and fill
 
 > Class #2 (only if using dual class).
 >> - Whether your character starts with their 2nd class depends on the campaign:
->> - C00, C07 & C09: always have it.
->> - C01: since they got the sword.
->> - C04: since they joined the Magni Guard.
->> - C05: since their Deep Dream.
->> - C06: since their encounter with Eda Stone-Worth.
->> - C08: to be decided by its GM, Anthony.
->> - C11: since their contact with the Shadow Rift / Shadow Dagger / Dark Pockets.
+>> - C00: Your character starts with it. They may not know it, but the Rune-Wheel is empowering them.
+>> - C01: Since your character gained a Proto-Sin Blade.
+>> - C04: Since your character joined the Magni Guard.
+>> - C05: Since your character's Deep Dream.
+>> - C06: Since your character's encounter with Eda Stone-Worth.
+>> - C07 & C09: Your character starts with it. They have been empowered since the Psychic Scream, which every being in at least the Pact Worlds heard.
+>> - C08: To be decided by its GM, Anthony.
+>> - C11: Since your character's contact with the Shadow Rift / Shadow Dagger / Dark Pockets.
 >> - If your campaign grants it later in the story, write your character as if they do not have their 2nd class yet.
 >> - Question: What is (or will be) your character's 2nd class?
 >> - Answer:
