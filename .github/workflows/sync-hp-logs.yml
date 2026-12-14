@@ -39,8 +39,10 @@ jobs:
       - name: Install test dependencies
         run: pip install pytest
 
+      # a stray dash in a hand-written page must not stop the transcripts:
+      # the em-dash guard runs in checks.yml instead.
       - name: Test the sync logic
-        run: python -m pytest scripts/hp_log_sync scripts/test_no_em_dashes.py -q
+        run: python -m pytest scripts/hp_log_sync -q
 
       - name: Publish into the wiki
         run: python scripts/hp_log_sync/hp_log_pages.py --server https://cooserver.duckdns.org
@@ -87,3 +89,7 @@ jobs:
             echo "::error::gh pr create failed for a reason other than policy."
             exit $CODE
           fi
+
+      - name: Report sync failure
+        if: failure()
+        run: echo "::error::Sync HP and Stamina logs failed; the wiki's HP logs are now behind"
