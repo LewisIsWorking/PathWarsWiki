@@ -31,6 +31,8 @@ yaml = pytest.importorskip("yaml", reason="pyyaml not installed")
 
 WORKFLOWS = Path(__file__).resolve().parent.parent.parent / ".github" / "workflows"
 SYNC = WORKFLOWS / "sync-pbp-transcripts.yml"
+HP = WORKFLOWS / "sync-hp-logs.yml"
+CHECKS = WORKFLOWS / "checks.yml"
 
 
 def _load(path: Path) -> dict:
@@ -147,3 +149,56 @@ def test_the_workflow_never_pushes_to_main():
         stripped = line.strip()
         if stripped.startswith("git push") and "--force origin" not in stripped:
             pytest.fail(f"unqualified push in the sync workflow: {stripped}")
+
+
+def _on_keys(data: dict):
+    """PyYAML (YAML 1.1) reads a bare ``on:`` as the boolean True."""
+    on = data.get("on", data.get(True))
+    if on is None:
+        return []
+    return [on] if isinstance(on, str) else list(on)
+
+
+def test_presync_tests_do_not_include_the_em_dash_guard():
+    """A stray dash in a hand-written page must not stop the transcripts.
+
+    Each sync job runs only its own tests before writing. The em-dash guard
+    moved to checks.yml, where a bad commit goes red without blocking the
+    mirror. Fails on main, where both jobs run the guard pre-sync.
+    """
+    for path in (SYNC, HP):
+        steps = _load(path)["jobs"]["sync"]["steps"]
+        step = next(s for s in steps if s.get("name") == "Test the sync logic")
+        assert "test_no_em_dashes.py" not in step.get("run", ""), (
+            f"{path.name} still runs the em-dash guard before syncing")
+
+
+def test_em_dash_guard_runs_on_pull_requests():
+    """checks.yml runs the whole scripts tree (guard included) on PRs."""
+    assert CHECKS.exists(), "checks.yml must exist"
+    data = _load(CHECKS)
+    assert "pull_request" in _on_keys(data), "the guard must run on PRs"
+    runs = [s.get("run", "") for j in data["jobs"].values()
+            for s in j["steps"]]
+    assert any("pytest scripts -q" in r for r in runs), (
+        "the run line must cover scripts so the guard runs")
+
+
+def test_checks_workflow_only_reads():
+    """The checks workflow needs no write scope at all."""
+    assert _load(CHECKS).get("permissions") == {"contents": "read"}
+
+
+def test_each_sync_reports_its_own_failure():
+    """The run summary says which mirror went stale, so a failed sync is
+    visible without opening the log. Each job owns its own final step.
+    """
+    for path, subject in ((SYNC, "transcripts"), (HP, "HP logs")):
+        steps = _load(path)["jobs"]["sync"]["steps"]
+        last = steps[-1]
+        assert last.get("if") == "failure()", (
+            f"{path.name} has no final if: failure() step")
+        assert "::error::" in last.get("run", ""), (
+            f"{path.name}'s failure step must write an error annotation")
+        assert subject in last.get("run", ""), (
+            f"{path.name}'s failure step must name what went stale")

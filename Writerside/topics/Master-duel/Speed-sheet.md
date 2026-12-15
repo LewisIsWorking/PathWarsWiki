@@ -117,7 +117,7 @@ Lewis lost (going first, weak turn-1 board). By his turn 5 he was on 2500 LP wit
 | **Blue-Eyes Tyrant Dragon** | Unaffected by Traps. Attacks every monster you have. | Distortion can't stop it. Use Spell/monster removal. |
 | **Indigo-Eyes Silver Dragon** | When Xyz Summoned: negates all your face-up cards. | Expect your board to switch off that turn. |
 | **Dominus Purge** | Negates a search (also from hand). | Lead with the search you can lose. |
-| **Ghost Belle** | Stops Gaze of Timaeus (it targets a GY card). | — |
+| **Ghost Belle** | Stops Gaze of Timaeus (it targets a GY card). | - |
 
 ### Sloth (Rikka, ranked, 25 Nov)
 

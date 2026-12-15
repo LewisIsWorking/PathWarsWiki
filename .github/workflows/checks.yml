@@ -1,0 +1,28 @@
+name: Checks
+
+# A hand edit with an em dash turns its own commit red here, instead of
+# silently stopping the twice-daily transcript and hourly HP syncs. Every
+# sync test and the em-dash guard run over the whole scripts tree.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install test dependencies
+        run: pip install pytest pyyaml
+
+      - name: Test all scripts
+        run: python -m pytest scripts -q
