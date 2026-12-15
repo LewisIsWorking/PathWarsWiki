@@ -102,3 +102,9 @@
   (August 29th).
 - Survived & beat radioactive-magic cancer.
 - He is very famous in Avistan.
+
+## Change log.
+
+> 15/12/2026.
+>> - Added character sheet basics, appearance, armour & clothing, weapons, jewellery & trinkets, companions and history sections (from the Foundry sheet, token art and the C01 logs).
+>> - Kept the old notes.
