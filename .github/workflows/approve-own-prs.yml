@@ -1,0 +1,60 @@
+name: Approve Lewis's PRs
+
+# Lets Lewis's own PRs auto-merge once Checks is green.
+#
+# The main ruleset needs one approving review, and GitHub never lets a PR's
+# author approve it, so Lewis's own PRs sat "blocked" with green checks and
+# the "Enable auto-merge" button could never finish (auto-merge also ignores
+# ruleset bypass). This workflow approves a PR as github-actions[bot] once
+# the Checks workflow passes on it, but ONLY when the PR was opened by
+# LewisIsWorking from a branch in this repo. Everyone else's PR still needs
+# Lewis's own approval.
+#
+# Needs (repo settings):
+#   - Settings > Actions > General > "Allow GitHub Actions to create and
+#     approve pull requests" ticked.
+#   - main ruleset: "Require review from Code Owners" off (the bot is not a
+#     code owner), 1 required approval kept.
+#   - Settings > General > "Allow auto-merge" ticked.
+
+on:
+  workflow_run:
+    workflows: [Checks]
+    types: [completed]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  approve:
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.actor.login == 'LewisIsWorking'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Approve the PR if Lewis opened it and Checks ran on its latest commit
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+        run: |
+          set -euo pipefail
+          owner="${REPO%%/*}"
+          pr=$(gh api "repos/$REPO/pulls?state=open&head=$owner:$HEAD_BRANCH" \
+            --jq '.[0] | select(.user.login == "LewisIsWorking") | .number')
+          if [ -z "$pr" ]; then
+            echo "No open PR by LewisIsWorking for $HEAD_BRANCH; nothing to approve."
+            exit 0
+          fi
+          current=$(gh api "repos/$REPO/pulls/$pr" --jq .head.sha)
+          if [ "$current" != "$HEAD_SHA" ]; then
+            echo "PR #$pr has moved on to $current; Checks will run again for it."
+            exit 0
+          fi
+          gh api -X POST "repos/$REPO/pulls/$pr/reviews" \
+            -f commit_id="$HEAD_SHA" -f event=APPROVE \
+            -f body="Checks passed on Lewis's own PR, so this approves it for auto-merge."
+          echo "Approved PR #$pr at $HEAD_SHA."
