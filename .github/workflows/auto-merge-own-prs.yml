@@ -1,0 +1,97 @@
+name: Auto-merge Lewis's PRs
+
+# Merges Lewis's own PRs once Checks is green on their latest commit.
+#
+# Why: the main ruleset needs a code-owner approval (Lewis), and GitHub never
+# lets a PR's author approve it. Auto-merge ignores ruleset bypass, so the
+# "Enable auto-merge" button waited forever on Lewis's own PRs. Lewis is a
+# repo admin and admins may bypass the ruleset, so this merges his PRs with
+# his own token. Everyone else's PR is untouched and still needs his approval.
+#
+# Merges only when ALL hold:
+#   - the PR was opened by LewisIsWorking from a branch in this repo,
+#   - the passing Checks run on its head commit was started by
+#     LewisIsWorking (so a collaborator's push to the branch doesn't merge),
+#   - it is not a draft and has no "no-auto-merge" label,
+#   - the Checks workflow passed on the PR's current head commit.
+#
+# Setup (once, by Lewis):
+#   1. Settings > Environments > New environment "auto-merge".
+#      Deployment branches and tags: "Selected branches and tags", add "main".
+#      This keeps the token away from workflows on any other branch.
+#   2. In that environment add the secret LEWIS_MERGE_TOKEN: a fine-grained
+#      token for PathWarsWiki only, with Contents: Read and write and
+#      Pull requests: Read and write.
+
+on:
+  workflow_run:
+    workflows: [Checks]
+    types: [completed]
+  pull_request_target:
+    types: [ready_for_review, unlabeled]
+
+permissions:
+  contents: read
+  pull-requests: read
+  actions: read
+
+concurrency:
+  group: auto-merge-own-prs
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    if: >-
+      (github.event_name == 'workflow_run' &&
+       github.event.workflow_run.event == 'pull_request' &&
+       github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_repository.full_name == github.repository &&
+       github.event.workflow_run.triggering_actor.login == 'LewisIsWorking') ||
+      (github.event_name == 'pull_request_target' &&
+       github.event.pull_request.user.login == 'LewisIsWorking' &&
+       github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    environment: auto-merge
+    steps:
+      - name: Merge the PR if it is Lewis's and Checks passed on its head
+        env:
+          READ_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MERGE_TOKEN: ${{ secrets.LEWIS_MERGE_TOKEN }}
+          REPO: ${{ github.repository }}
+          EVENT: ${{ github.event_name }}
+          RUN_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          export GH_TOKEN="$READ_TOKEN"
+          if [ -z "$MERGE_TOKEN" ]; then
+            echo "::warning::LEWIS_MERGE_TOKEN is not set in the auto-merge environment; nothing merged."
+            exit 0
+          fi
+
+          if [ "$EVENT" = "workflow_run" ]; then
+            pr=$(gh api "repos/$REPO/pulls?state=open&head=${REPO%%/*}:$RUN_BRANCH" --jq '.[0].number // empty')
+          else
+            pr="$PR_NUMBER"
+          fi
+          if [ -z "$pr" ]; then echo "No open PR; nothing to do."; exit 0; fi
+
+          read -r author head_repo draft sha optout < <(gh api "repos/$REPO/pulls/$pr" --jq \
+            '[.user.login, .head.repo.full_name, .draft, .head.sha, ([.labels[].name] | index("no-auto-merge") != null)] | @tsv')
+          if [ "$author" != "LewisIsWorking" ] || [ "$head_repo" != "$REPO" ]; then
+            echo "PR #$pr is not Lewis's own same-repo PR; it needs Lewis's review."; exit 0
+          fi
+          if [ "$draft" = "true" ]; then echo "PR #$pr is a draft; skipping."; exit 0; fi
+          if [ "$optout" = "true" ]; then echo "PR #$pr has no-auto-merge; skipping."; exit 0; fi
+
+          # Checks must have passed on the PR's current head, in a run Lewis started.
+          ok=$(gh api "repos/$REPO/actions/runs?head_sha=$sha&event=pull_request&per_page=100" --jq \
+            '[.workflow_runs[] | select(.name == "Checks")] | sort_by(.created_at) | last
+             | select(.conclusion == "success" and .triggering_actor.login == "LewisIsWorking") | .id')
+          if [ -z "$ok" ]; then
+            echo "Checks has not passed on $sha in a run Lewis started; not merging."; exit 0
+          fi
+
+          GH_TOKEN="$MERGE_TOKEN" gh api -X PUT "repos/$REPO/pulls/$pr/merge" \
+            -f merge_method=squash -f sha="$sha"
+          echo "Merged PR #$pr at $sha."
