@@ -55,11 +55,11 @@
 >> - Red raven cloak (teleports 40 ft).
 
 > Weapons.
->> - Truth-Teller: the proto sin blade of Pride (pink). +2 striking flaming crushing longsword.
+>> - Truth-Teller: the proto sin blade of Pride (pink). +2 striking flaming crushing longsword, acquired from the Broken Lord.
+>>> - Selenor fights with Truth-Teller shifted into a flickmace (High-Vale blades have a shifting rune and return to longsword form after combat). Truth-Teller also carries Selenor's blessed armament.
 >>> - Advantage against illusions.
 >>> - A creature that lied to Selenor takes 7 fire damage.
 >>> - The wielder cannot lie.
->> - Main weapon: a gnome flickmace that takes on Truth-Teller's appearance, carrying Selenor's blessed armament.
 >> - 23 vials of holy water.
 
 > Jewellery & trinkets.
@@ -145,6 +145,6 @@
 
 > 16/12/2026.
 >> - Added Horia's answers: face, hair, eyes, third eye, void-cracked skin, both withered arms, wings, runes, brand, grey blood.
->> - Armour: helm made from the Hat of the Magi, robe worn over the plate, Aarlak's watch on the gauntlet, sin shards as a crown, flickmace with Truth-Teller's look.
+>> - Armour: helm made from the Hat of the Magi, robe worn over the plate, Aarlak's watch on the gauntlet, sin shards as a crown, Truth-Teller in flickmace form.
 >> - Added upbringing (Korvosa, raised by D'Bear), names (The Wanderer, Aeshma), faith, the curse day to day and personality.
 >> - Fixed: Selenor first felt Pharasma's blessing in Otari, not as a child.
