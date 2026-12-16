@@ -5,7 +5,7 @@
 >> - Player: Horia (Mike/Michael/Nem). Started playing August 2022, session 128.
 >> - Joined the party 9th Erastus. 4710 AR.
 >> - Has been a member of the party for 84 days as of 4710 AR, 29th Arodus (2025 January 11th Saturday).
->> - Full title: Selenor The Wanderer, Fence Friend, Planar Pact Maker, Arcana Sage of Cheliax.
+>> - Full title: Selenor The Wanderer, Fence Friend, Planar Pact Maker, Owner of A "Servant", Arcana Sage of Cheliax.
 >> - Other titles: Eternal Warden, Chronicler.
 >> - He is the eternal warden, but the warden of what?
 >> - He is very famous in Avistan.
@@ -148,4 +148,3 @@
 >> - Armour: helm made from the Hat of the Magi, robe worn over the plate, Aarlak's watch on the gauntlet, sin shards as a crown, Truth-Teller in flickmace form.
 >> - Added upbringing (Korvosa, raised by D'Bear), names (The Wanderer, Aeshma), faith, the curse day to day and personality.
 >> - Fixed: Selenor first felt Pharasma's blessing in Otari, not as a child.
->> - Dropped "Owner of A Servant" from the title (Horia: irrelevant).
