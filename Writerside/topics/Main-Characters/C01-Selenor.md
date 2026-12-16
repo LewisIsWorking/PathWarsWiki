@@ -25,23 +25,33 @@
 
 > Body.
 >> - Selenor inhabits a male version of Sin Lord Sorshen's cloned body, which lets Selenor wield the shards of sin.
->> - Curse of the Living Death: a bloodless pallor, deathly cold skin and a faint smell of earth.
->> - A necrotic arm (since session 189).
->> - Three eyes: a third, undead eye on the forehead.
+>> - Face: Sorshen's facial structure, but masculine, with a moustache.
+>> - Hair: red like Sorshen's, with some grey here and there. Short, military-style haircut.
+>> - Eyes: the same colour as Sorshen's. They turn grey when Selenor uses oracle powers.
+>> - Three eyes: a third, dark, swirling eye in the middle of the forehead, usually half open.
 >>> - The third eye does not follow where Selenor's other eyes go.
 >>> - The third eye speaks with a Necril accent.
+>> - Skin: pale like a corpse, like the people of Nidal, with cracks of void energy spreading across the body (Curse of the Living Death).
+>> - Both arms are withered and covered in void energy (since session 189). When Selenor wears gauntlets, the energy shows on them too.
+>> - Grey blood.
 >> - Grey fire bursts from Selenor's eye sockets in moments of rage.
->> - Nephilim feature (Nimble Hooves): hooves, ankle wings or something similar.
+>> - Wings: ankle wings (nephilim), plus wings on the back that look like the wings of Diablo's angels.
 >> - Soul wings: spectral wings tied to stored healing magic. Those Selenor heals gain the wings too, but cannot see them.
+>> - Varisian runes on the body, magical runes and battle scars.
 >> - A magical, animated flaming phoenix tattoo of the Ember Rain (shared with Allisee & Cardigan).
->> - Branded as a prisoner at Greywall.
+>> - The Greywall prisoner brand is on Selenor's neck.
+>> - The death tattoo is gone completely (Tony Spark's retcon).
+>> - 1.72 m, 70 kg.
 
 > Armour & clothing.
 >> - +2 Resilient Full Plate, etched with esoteric magical runes that even Keleri cannot identify.
->> - Current token: dark gunmetal plate with gold trim, a closed great helm with a T-visor and crimson plume, layered pauldrons and a long dark tabard.
->> - Spellguard Shield: a tall black kite shield bearing eldritch glyphs.
->> - Energy Robe of Fire: embroidered linen robe; flames shoot out behind Selenor when it is active.
->> - Hat of the Magi and crystal goggles with opaque lenses.
+>> - Dark gunmetal plate with gold trim, layered pauldrons and a long dark tabard, in crimson & gold.
+>> - A closed great helm with a T-visor and crimson plume. Selenor's Hat of the Magi was transformed into this helm.
+>> - Selenor fights fully armoured, helm on.
+>> - Aarlak's magic watch is mounted on the gauntlet.
+>> - A rune shield (Spellguard Shield): a tall black kite shield bearing eldritch glyphs.
+>> - Energy Robe of Fire, worn over the plate: embroidered linen robe; flames shoot out behind Selenor when it is active.
+>> - Crystal goggles with opaque lenses (not usually worn).
 >> - Red raven cloak (teleports 40 ft).
 
 > Weapons.
@@ -49,11 +59,11 @@
 >>> - Advantage against illusions.
 >>> - A creature that lied to Selenor takes 7 fire damage.
 >>> - The wielder cannot lie.
->> - A gnome flickmace, also called "truthteller", carrying Selenor's blessed armament.
+>> - Main weapon: a gnome flickmace that takes on Truth-Teller's appearance, carrying Selenor's blessed armament.
 >> - 23 vials of holy water.
 
 > Jewellery & trinkets.
->> - Three floating shards of sin: Pride, Greed & Lust.
+>> - Three shards of sin (Pride, Greed & Lust) float above Selenor's head in the shape of a crown.
 >> - Amulet of Fangs (orc, wolf & spider fangs).
 >> - Belt of Good Health (silver buckle glowing into a heart-shaped jewel) and a Lifting Belt.
 >> - Ring of Counterspells (ornate silver, clashing inlaid gems), Ring of Energy Resistance (cold), Lava-Sun Flame Ring, Lady Morilaeth's ring & James Darkmoon's ring.
@@ -61,7 +71,7 @@
 >> - Greater Phantasmal Doorknob: a monster part talisman made from Greywall remains.
 >> - Yapper Certificate: certifies Selenor is a professional yapper in multiple languages.
 >> - Destiny Deck card: The Locksmith.
->> - Aarlak's magic watch, a meteorite in a glass orb, the eye of a Pharasmian cleric in a jar (points to the nearest undead).
+>> - A meteorite in a glass orb, the eye of a Pharasmian cleric in a jar (points to the nearest undead).
 >> - Wayfinder, Silver Mantis God symbol & Magnimar favoured territory badge.
 
 > Companions.
@@ -75,16 +85,40 @@
 
 > Family.
 >> - Mother: Lady Andaisin.
+>> - Raised by: D'Bear.
 >> - Grandmother: Junima (rescued in Arc 07).
 >> - Adopted son: Lorn.
 
+> Upbringing & names.
+>> - Grew up in Korvosa.
+>> - Cursed from birth, which made Selenor an oracle.
+>> - Called "The Wanderer" because Selenor wanders the world like a mindless undead.
+>> - Nalia calls Selenor "Aeshma".
+>> - Chose daemon heritage for the daemons' primal urge to visit places where many died, such as battlefields; it fits Selenor's time in the Gravelands.
+
+> Faith.
+>> - Urgathoa and Pharasma each have their own reasons to win Selenor's favour.
+>> - The sheet lists Urgathoa as the deity of Selenor's champion side ("yes and no").
+
+> The curse, day to day.
+>> - Half of Selenor's soul is held together by void energy, so Selenor has the needs of a living being and of an undead.
+
+> Personality.
+>> - Honest, loyal & aloof.
+>> - Likes honesty. Dislikes lying.
+>> - Fears the end.
+>> - Catchphrase: "By the gods". Habits mostly come from divine practice.
+>> - Current goal: protect Golarion and Selenor's family.
+>> - Long-term dream: the betterment of Selenor's void kin.
+>> - Sees holding souls in the soul prison as a necessary evil.
+
 > Key events.
->> - Felt Pharasma's blessing as a child, and again in the Restlands of RavenGrow.
+>> - First felt Pharasma's blessing in Otari (never as a child), and again in RavenGrow.
 >> - Was formally denounced by Pharasma for defying the divine order. Has asked Mother Belch to write to the high priest of Pharasma to lift the denouncement.
 >> - Survived & beat radioactive-magical cancer (DC 35 check, Sandpoint).
 >> - Achieved the mantle of Eternal Warden.
 >> - Became the Chronicler at the Creation Forge.
->> - Signed a contract with Death (later retconned by Tony Spark; the death tattoo on the right hand is gone).
+>> - Signed a contract with Death (later retconned by Tony Spark; the death tattoo on the right hand is completely gone).
 >> - Manages the Tallinn Garden plane, released from Hell's archives.
 >> - Obtained one third of the Final Spell at the Pillars of the Sun.
 >> - Made a permanent undead ward in Magnimar with Haku & Allisee.
@@ -108,3 +142,9 @@
 > 15/12/2026.
 >> - Added character sheet basics, appearance, armour & clothing, weapons, jewellery & trinkets, companions and history sections (from the Foundry sheet, token art and the C01 logs).
 >> - Kept the old notes.
+
+> 16/12/2026.
+>> - Added Horia's answers: face, hair, eyes, third eye, void-cracked skin, both withered arms, wings, runes, brand, grey blood.
+>> - Armour: helm made from the Hat of the Magi, robe worn over the plate, Aarlak's watch on the gauntlet, sin shards as a crown, flickmace with Truth-Teller's look.
+>> - Added upbringing (Korvosa, raised by D'Bear), names (The Wanderer, Aeshma), faith, the curse day to day and personality.
+>> - Fixed: Selenor first felt Pharasma's blessing in Otari, not as a child.
