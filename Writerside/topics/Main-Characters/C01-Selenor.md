@@ -94,6 +94,7 @@
 >> - Cursed from birth, which made Selenor an oracle.
 >> - Called "The Wanderer" because Selenor wanders the world like a mindless undead.
 >> - Nalia calls Selenor "Aeshma".
+>> - The "Servant" in Selenor's title is a halfling boy Selenor bought with PP. The boy lives in Sandpoint or in the Harrow.
 >> - Chose daemon heritage for the daemons' primal urge to visit places where many died, such as battlefields; it fits Selenor's time in the Gravelands.
 
 > Faith.
@@ -148,3 +149,4 @@
 >> - Armour: helm made from the Hat of the Magi, robe worn over the plate, Aarlak's watch on the gauntlet, sin shards as a crown, Truth-Teller in flickmace form.
 >> - Added upbringing (Korvosa, raised by D'Bear), names (The Wanderer, Aeshma), faith, the curse day to day and personality.
 >> - Fixed: Selenor first felt Pharasma's blessing in Otari, not as a child.
+>> - Added the "Servant": a halfling boy bought with PP.
