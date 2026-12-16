@@ -38,7 +38,7 @@
 >> - Wings: ankle wings (nephilim), plus wings on the back that look like the wings of Diablo's angels.
 >> - Soul wings: spectral wings tied to stored healing magic. Those Selenor heals gain the wings too, but cannot see them.
 >> - Varisian runes on the body, magical runes and battle scars.
->> - A magical, animated flaming phoenix tattoo of the Ember Rain (shared with Allisee & Cardigan).
+>> - A magical, animated flaming phoenix tattoo of the Ember Rain. Selenor, Allisee & Cardigan all have it in the same place (the arms or the back). Usually hidden under the armour.
 >> - The Greywall prisoner brand is on Selenor's neck.
 >> - The death tattoo is gone completely (Tony Spark's retcon).
 >> - 1.72 m, 70 kg.
