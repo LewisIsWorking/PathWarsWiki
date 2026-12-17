@@ -15,19 +15,26 @@ drifts the first time anything else changes, and nothing notices.
 """
 
 from collections import defaultdict
+from datetime import date
 
 GENERATED = (
     "> ⚠️ **Generated page - do not edit here.**\n"
     "> Rebuilt from the PathWarsNudge bot's archive on every sync.\n"
     "{#generated-banner}\n\n")
 
+_MONTHS = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
 
 def _month_name(month: str) -> str:
     """``2026-08`` -> ``Aug 2026``."""
-    names = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun",
-             "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
     year, mon = month.split("-")
-    return f"{names[int(mon)]} {year}"
+    return f"{_MONTHS[int(mon)]} {year}"
+
+
+def _day_name(day: date) -> str:
+    """``date(2026, 12, 15)`` -> ``15 Dec 2026``."""
+    return f"{day.day} {_MONTHS[day.month]} {day.year}"
 
 
 def campaign_index_name(code: str, campaign_slug: str) -> str:
@@ -56,14 +63,24 @@ def render_campaign_index(code: str, campaign_slug: str, months: list) -> str:
     return "\n".join(lines) + "\n"
 
 
-def render_master_index(by_campaign: dict, summaries: list) -> str:
-    """Every campaign, plus a chronological view across all of them."""
+def render_master_index(by_campaign: dict, summaries: list,
+                        newest_message: date | None = None) -> str:
+    """Every campaign, plus a chronological view across all of them.
+
+    ``newest_message`` is the newest message DATE in the archive, not the
+    time of this sync: a run with no new posts must render the same page.
+    """
     lines = ["# Play-by-post transcripts\n", GENERATED]
     total = sum(m[2] for months in by_campaign.values() for m in months)
     lines.append(
         f"Every play-by-post message the PathWarsNudge bot has archived: "
         f"**{total:,} messages** across **{len(by_campaign)} campaigns**, "
         f"the oldest from **{_earliest(by_campaign)}**.\n")
+    if newest_message is not None:
+        lines.append(
+            f"The newest message here is from "
+            f"**{_day_name(newest_message)}**. If that is more than a few "
+            f"days ago, this copy is behind the bot.\n")
     lines.append("## Campaigns\n")
     lines.append("| Campaign | Months | Messages | First | Latest |")
     lines.append("|---|---:|---:|---|---|")

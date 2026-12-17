@@ -20,6 +20,7 @@ workflow does not produce an empty commit every hour.
 
 import argparse
 import sys
+from datetime import date
 from pathlib import Path
 
 from guards import _assert_unique, assert_no_duplicate_topics  # noqa: F401
@@ -61,8 +62,8 @@ def _plan(source_root: Path, config_text: str):
     return jobs, unmapped, dirs
 
 
-def _write_indexes(by_campaign: dict, expected: set,
-                   expected_paths: set) -> int:
+def _write_indexes(by_campaign: dict, expected: set, expected_paths: set,
+                   newest_message: date | None = None) -> int:
     """Write the per-campaign and master index pages. Returns files written."""
     written = 0
     for (code, campaign_slug), months in by_campaign.items():
@@ -76,7 +77,7 @@ def _write_indexes(by_campaign: dict, expected: set,
             written += 1
 
     expected.add(MASTER_INDEX)
-    body = render_master_index(by_campaign, [])
+    body = render_master_index(by_campaign, [], newest_message)
     target = OUT_DIR / MASTER_INDEX
     expected_paths.add(target)
     if not target.exists() or target.read_text(encoding="utf-8") != body:
@@ -103,6 +104,7 @@ def sync(source_root: Path, config_text: str, *, prune: bool = True) -> int:
     written, expected = 0, set()
     expected_paths: set[Path] = set()
     by_campaign: dict = {}
+    newest_message: date | None = None
     for src, dest, code, campaign_slug, month in jobs:
         expected.add(dest)
         # Year folders: a human browsing the repo wants 2026/ not 173
@@ -118,8 +120,14 @@ def sync(source_root: Path, config_text: str, *, prune: bool = True) -> int:
         # the output reports zero of everything - which it did, silently,
         # on the first run: "0 messages" across all ten campaigns, in a
         # table that otherwise looked perfectly correct.
+        span = date_span(raw)
+        if span:
+            # The newest message date, not the sync time: a run with no new
+            # posts must render the same master page and write nothing.
+            day = date.fromisoformat(span[1])
+            newest_message = day if newest_message is None else max(newest_message, day)
         by_campaign.setdefault((code, campaign_slug), []).append(
-            (month, dest, count_messages(raw), date_span(raw), speakers(raw)))
+            (month, dest, count_messages(raw), span, speakers(raw)))
         # Compare before writing so an unchanged month does not churn the
         # git history every sync.
         if target.exists() and target.read_text(encoding="utf-8") == body:
@@ -127,7 +135,7 @@ def sync(source_root: Path, config_text: str, *, prune: bool = True) -> int:
         target.write_text(body, encoding="utf-8")
         written += 1
 
-    written += _write_indexes(by_campaign, expected, expected_paths)
+    written += _write_indexes(by_campaign, expected, expected_paths, newest_message)
 
     removed = 0
     if prune:
