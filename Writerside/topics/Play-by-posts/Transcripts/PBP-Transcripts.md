@@ -5,29 +5,30 @@
 {#generated-banner}
 
 
-Every play-by-post message the PathWarsNudge bot has archived: **17,377 messages** across **12 campaigns**, the oldest from **Aug 2023**.
+Every play-by-post message the PathWarsNudge bot has archived: **18,328 messages** across **12 campaigns**, the oldest from **Aug 2023**.
 
 ## Campaigns
 
 | Campaign | Months | Messages | First | Latest |
 |---|---:|---:|---|---|
-| [C00 Riddleport](C00-Riddleport-PBP-Index.md) | 24 | 1,910 | Dec 2024 | Nov 2026 |
-| [C01 Doomsday Funtime](C01-Doomsday-Funtime-PBP-Index.md) | 35 | 2,094 | Aug 2023 | Nov 2026 |
-| [C04 Magni Guard](C04-Magni-Guard-PBP-Index.md) | 7 | 377 | May 2026 | Nov 2026 |
+| [C00 Riddleport](C00-Riddleport-PBP-Index.md) | 25 | 1,959 | Dec 2024 | Dec 2026 |
+| [C01 Doomsday Funtime](C01-Doomsday-Funtime-PBP-Index.md) | 36 | 2,247 | Aug 2023 | Dec 2026 |
+| [C04 Magni Guard](C04-Magni-Guard-PBP-Index.md) | 8 | 601 | May 2026 | Dec 2026 |
 | [C04b Magni Watch](C04b-Magni-Watch-PBP-Index.md) | 15 | 1,720 | Mar 2025 | May 2026 |
-| [C05 Grand Explorers](C05-Grand-Explorers-PBP-Index.md) | 28 | 1,578 | Aug 2024 | Nov 2026 |
-| [C06 Kibwe](C06-Kibwe-PBP-Index.md) | 32 | 5,116 | Apr 2024 | Nov 2026 |
-| [C07 Hopeful End Times](C07-Hopeful-End-Times-PBP-Index.md) | 26 | 2,303 | Aug 2024 | Nov 2026 |
+| [C05 Grand Explorers](C05-Grand-Explorers-PBP-Index.md) | 29 | 1,645 | Aug 2024 | Dec 2026 |
+| [C06 Kibwe](C06-Kibwe-PBP-Index.md) | 33 | 5,366 | Apr 2024 | Dec 2026 |
+| [C07 Hopeful End Times](C07-Hopeful-End-Times-PBP-Index.md) | 27 | 2,349 | Aug 2024 | Dec 2026 |
 | [C08 Theria](C08-Theria-PBP-Index.md) | 10 | 757 | Sep 2025 | Aug 2026 |
-| [C09 Metal City](C09-Metal-City-PBP-Index.md) | 14 | 1,010 | Sep 2025 | Nov 2026 |
-| [C10 The Junction](C10-The-Junction-PBP-Index.md) | 4 | 49 | Aug 2026 | Nov 2026 |
-| [C11 Dark Pockets](C11-Dark-Pockets-PBP-Index.md) | 6 | 457 | Mar 2026 | Nov 2026 |
-| [C99 Tongs Testing](C99-Tongs-Testing-PBP-Index.md) | 3 | 6 | Sep 2026 | Nov 2026 |
+| [C09 Metal City](C09-Metal-City-PBP-Index.md) | 15 | 1,104 | Sep 2025 | Dec 2026 |
+| [C10 The Junction](C10-The-Junction-PBP-Index.md) | 5 | 94 | Aug 2026 | Dec 2026 |
+| [C11 Dark Pockets](C11-Dark-Pockets-PBP-Index.md) | 7 | 478 | Mar 2026 | Dec 2026 |
+| [C99 Tongs Testing](C99-Tongs-Testing-PBP-Index.md) | 3 | 8 | Sep 2026 | Nov 2026 |
 
 ## Everything, month by month
 
 The same transcripts read across campaigns instead of down one, which is how a month actually happened.
 
+- **Dec 2026** - [C00](C00-Riddleport-PBP-2026-12.md) · [C01](C01-Doomsday-Funtime-PBP-2026-12.md) · [C04](C04-Magni-Guard-PBP-2026-12.md) · [C05](C05-Grand-Explorers-PBP-2026-12.md) · [C06](C06-Kibwe-PBP-2026-12.md) · [C07](C07-Hopeful-End-Times-PBP-2026-12.md) · [C09](C09-Metal-City-PBP-2026-12.md) · [C10](C10-The-Junction-PBP-2026-12.md) · [C11](C11-Dark-Pockets-PBP-2026-12.md)
 - **Nov 2026** - [C00](C00-Riddleport-PBP-2026-11.md) · [C01](C01-Doomsday-Funtime-PBP-2026-11.md) · [C04](C04-Magni-Guard-PBP-2026-11.md) · [C05](C05-Grand-Explorers-PBP-2026-11.md) · [C06](C06-Kibwe-PBP-2026-11.md) · [C07](C07-Hopeful-End-Times-PBP-2026-11.md) · [C09](C09-Metal-City-PBP-2026-11.md) · [C10](C10-The-Junction-PBP-2026-11.md) · [C11](C11-Dark-Pockets-PBP-2026-11.md) · [C99](C99-Tongs-Testing-PBP-2026-11.md)
 - **Oct 2026** - [C00](C00-Riddleport-PBP-2026-10.md) · [C01](C01-Doomsday-Funtime-PBP-2026-10.md) · [C04](C04-Magni-Guard-PBP-2026-10.md) · [C05](C05-Grand-Explorers-PBP-2026-10.md) · [C06](C06-Kibwe-PBP-2026-10.md) · [C07](C07-Hopeful-End-Times-PBP-2026-10.md) · [C09](C09-Metal-City-PBP-2026-10.md) · [C10](C10-The-Junction-PBP-2026-10.md) · [C11](C11-Dark-Pockets-PBP-2026-10.md) · [C99](C99-Tongs-Testing-PBP-2026-10.md)
 - **Sep 2026** - [C00](C00-Riddleport-PBP-2026-09.md) · [C01](C01-Doomsday-Funtime-PBP-2026-09.md) · [C04](C04-Magni-Guard-PBP-2026-09.md) · [C05](C05-Grand-Explorers-PBP-2026-09.md) · [C06](C06-Kibwe-PBP-2026-09.md) · [C07](C07-Hopeful-End-Times-PBP-2026-09.md) · [C09](C09-Metal-City-PBP-2026-09.md) · [C10](C10-The-Junction-PBP-2026-09.md) · [C99](C99-Tongs-Testing-PBP-2026-09.md)
