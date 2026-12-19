@@ -5,11 +5,12 @@
 {#generated-banner}
 
 
-**28 month(s)**, **1,578 messages** archived by the PathWarsNudge bot.
+**29 month(s)**, **1,645 messages** archived by the PathWarsNudge bot.
 
 | Month | Messages | Dates covered | Voices |
 |---|---:|---|---|
-| [Nov 2026](C05-Grand-Explorers-PBP-2026-11.md) | 2 | 2026-11-10 → 2026-11-10 | Path Wars |
+| [Dec 2026](C05-Grand-Explorers-PBP-2026-12.md) | 59 | 2026-12-01 → 2026-12-13 | Path Wars, Ryo Yamakawa, Anthony NegetZ, Anthony NegetZ (@MrNegetZ)… |
+| [Nov 2026](C05-Grand-Explorers-PBP-2026-11.md) | 10 | 2026-11-10 → 2026-11-29 | Path Wars |
 | [Oct 2026](C05-Grand-Explorers-PBP-2026-10.md) | 16 | 2026-10-01 → 2026-10-21 | Anthony NegetZ, Path Wars, Buffet Raider, Ryo Yamakawa… |
 | [Sep 2026](C05-Grand-Explorers-PBP-2026-09.md) | 44 | 2026-09-04 → 2026-09-29 | Path Wars, Laetheron, Cannon McMahon, Buffet Raider… |
 | [Aug 2026](C05-Grand-Explorers-PBP-2026-08.md) | 124 | 2026-08-01 → 2026-08-26 | Laetheron, Buffet Raider, Cannon McMahon, Path Wars… |
