@@ -2,128 +2,130 @@
 
 > The timeline.
 >> - Anything that happens across any campaign run by the Path Wars collective is canon across all the campaigns.
->> - This means in practice that an event that happens in Crimson Throne (4708 AR) has canonically happened in the 
-past of campaigns set in the future such as Doomsday Funtime (4709 AR → 4710 AR onwards).
+>> - A campaign in the past cannot benefit from a campaign set in the future.
 
-## Table of Contents.
+## Chronological Timeline of In-World Starting Dates.
 
-> Overview.
->> Below is a timeline that shows what campaign happens when chronologically. 
-> The chronological aspect of the campaign is important 
-when determining if specific events have happened and for the purpose of unlocked items.
->> A campaign in the past cannot benefit from a campaign set in the future.
+### 4669 AR.
 
-## Chronological Timeline of In-World (Golarion) Starting Dates.
+> Riddleport #1 (C00). 4669 AR.
+>> - [C00-Riddleport.md](../C00-Riddleport/C00-Riddleport.md).
+>> - Started 2024-12-24.
+>> - Current play: tournament night at the Silver Succubi. The in-game day is not recorded.
 
-## 4669 AR.
-
-> Riddleport #1. 4669 AR.
->> - [C01-Riddleport.md](../C00-Riddleport/C00-Riddleport.md).
->> - Started: 2024-December-24th.
-
-## 4700 AR.
+### 4700 AR.
 
 > Etran's Folly #3. 4700 AR.
->> - Campaign #3. Starts and Ends in 4700 AR.
+>> - Campaign #3. Starts and ends in 4700 AR.
 >> - Completed in 2021.
 >> - [C03-Etran's-Folly.md](../Other-campaigns/C03-Etran's-Folly.md)
 
 > The Other Important Events.
->> - The events of Kingmaker and Wrath of the Righteous take place during 4700 AR as well. 
->> - Due to the events of Wrath of The Righteous, Nocticula is now the Redeemer, and Shamira, The Demon Lord of Seduction and Lost Dreams, is now the God of Lust and Succubi.
+>> - The events of Kingmaker and Wrath of the Righteous take place during 4700 AR as well.
+>> - Due to the events of Wrath of The Righteous, Nocticula is now the Redeemer, and Shamira, the Demon Lord of Seduction and Lost Dreams, is now the God of Lust and Succubi.
 
-## 4707 AR.
+### 4707 AR.
 
 > The Grand Explorers #5. 4707 AR.
 >> - [C05-The-Grand-Explorers.md](../C05-The-Grand-Explorers/C05-The-Grand-Explorers.md).
->> - Campaign #5. Year 1. IRL Start Date = 5th April 2023. 
->> - This starts before the events of Crimson Throne in 4709 AR.
->> - The Grand Explorers has a 3-year time skip, putting the rest of the campaign in 4,710 AR.
->> - Started in 4707, it is now set in 4710 AR.
+>> - Campaign #5. Year 1. IRL start date = 5 April 2023.
+>> - Starts before the events of Crimson Throne in 4708 AR.
+>> - A three-year time skip puts the rest of the campaign in 4710 AR.
 
-## **4708 AR.**
+### 4708 AR.
 
 > Crimson Throne #2. 4708 AR.
 >> - [C02-The-Crimson-Throne.md](../Other-campaigns/C02-The-Crimson-Throne.md).
->> - 103 sessions. 
->> - Started and Ended in 4708 AR.
+>> - Complete. Started and ended in 4708 AR.
 
-## **4709.**
-
-> Doomsday Funtime #1. 4709 AR.
->> - [C01-Doomsday-Funtime.md](../C01-Doomsday-Funtime/C01-Doomsday-Funtime.md).
->> - Campaign #1. Starts in 4710 AR. Ends in 4719 AR.
->> - 230+ sessions!
+### 4709 AR.
 
 > Kibwe #6. 4709 AR.
 >> - [C06-Kibwe.md](../C06-Kibwe/C06-Kibwe.md).
->> - 22nd April 2023.
+>> - Started 22 April 2023.
+>> - Active.
 
-## **4710 AR.**
+### 4710 AR.
+
+> Doomsday Funtime #1. 4710 AR, current.
+>> - [C01-Doomsday-Funtime.md](../C01-Doomsday-Funtime/C01-Doomsday-Funtime.md).
+>> - Campaign #1. Started in 2018/2019. Active.
+>> - The page's planned endpoint is 4719 AR. Play has not reached it.
 
 > Magni Guard #4. 4710 AR.
->> - [C04-Agents-of-Magni-Guard.md](../C04-The-Magni-Guard/C04-Magni-Guard.md)
+>> - [C04-Magni-Guard.md](../C04-The-Magni-Guard/C04-Magni-Guard.md).
+>> - Active.
 
 > The Grand Explorers #5. 4710 AR.
->> - [C05-The-Grand-Explorers.md](../C05-The-Grand-Explorers/C05-The-Grand-Explorers.md)
->> - April 5th, 2023 (correct year?). 
->> - Campaign #5. 
->> - Started in 4707 AR. 
->> - 4710 AR is the year that the grand explorers continue post-3 year time skip.
+>> - [C05-The-Grand-Explorers.md](../C05-The-Grand-Explorers/C05-The-Grand-Explorers.md).
+>> - Active after the three-year time skip.
+>> - The current Nighthold arc has no recorded Golarion date.
 
-> Doomsday Funtime #1. 4710 AR. Current year.
+> Hopeful End-Times #7. Starfinder 2e, not Golarion.
+>> - [C07-Hopeful-end-times.md](../C07-The-Hopeful-End-Times/C07-Hopeful-end-times.md).
+>> - Little Akiton. Active.
 
-> Starfinder #7. 4710 AR.
->> - [C07-Starfinder-2e.md](../C07-The-Hopeful-End-Times/C07-Hopeful-end-times.md).
->> - Started: 2024-August-26th.
+### Other settings and undated campaigns.
 
-## 4719 AR.
+> Theria #8.
+>> - [C08-Theria.md](../C08-Theria/C08-Theria.md).
+>> - Separate world; not on the Golarion timeline. Dormant since 2026-05-05.
 
-> Doomsday Funtime #1. 4719 AR.
->> - [C01-Doomsday-Funtime.md](../C01-Doomsday-Funtime/C01-Doomsday-Funtime.md).
->> - Campaign #1. 
->> - Ends in 4719 AR. 
->> - Started in 4709 AR.
+> Metal City #9.
+>> - [C09-Metal-City.md](../C09-Metal-City-Stargazing/C09-Metal-City.md).
+>> - Aballon, Starfinder setting; not on the Golarion timeline. Active.
+
+> The Junction #10.
+>> - [C10-Special.md](../Other-campaigns/C10-Special.md).
+>> - 112,026 AF; separate setting. Setup, no players.
+
+> Dark Pockets #11.
+>> - [C11-Dark-Pockets.md](../C11-Dark-Pockets/C11-Dark-Pockets.md).
+>> - Golarion. The current in-game year is not recorded. Active.
 
 ## IRL Campaign Start Dates Chronological Timeline.
 
 > Doomsday Funtime, campaign 1.
 >> - [C01-Doomsday-Funtime.md](../C01-Doomsday-Funtime/C01-Doomsday-Funtime.md).
->> - Campaign #1. 2018/2019 → Current year (2025).
+>> - 2018/2019 to ongoing (2026).
 
 > Crimson Throne, campaign 2.
 >> - [C02-The-Crimson-Throne.md](../Other-campaigns/C02-The-Crimson-Throne.md).
->> - Campaign #2. 2019 → 2023.
+>> - 2019 to 2023.
 
 > Etran's Folly, campaign 3.
 >> - [C03-Etran's-Folly.md](../Other-campaigns/C03-Etran's-Folly.md).
->> - Completed 2021. 
->> - Campaign #3. 2020 → 2020. This took 1 day.
->> - This campaign was completed twice, once in 2020/2021 over many sessions and once as a one shot in 2021.
+>> - 2020 to 2021. Completed twice, once over many sessions and once as a one shot.
 
-> Edge-watch, campaign 4.
->> - [C04-Agents-of-Magni-Guard.md](../C04-The-Magni-Guard/C04-Magni-Guard.md).
->> - Campaign #4. 2022 → Ongoing.
+> Magni Guard, campaign 4.
+>> - [C04-Magni-Guard.md](../C04-The-Magni-Guard/C04-Magni-Guard.md).
+>> - 2022 to ongoing.
 
 > The Grand Explorers #5.
 >> - [C05-The-Grand-Explorers.md](../C05-The-Grand-Explorers/C05-The-Grand-Explorers.md).
->> - Started April 5th.
->> - Maybe in 2020/2021?
+>> - Started 5 April 2023.
 
-> Kibwe #6. 4709 AR.
+> Kibwe #6.
 >> - [C06-Kibwe.md](../C06-Kibwe/C06-Kibwe.md).
->> - Started: 22nd April 2023.
+>> - Started 22 April 2023.
 
-> Starfinder #7. 4710 AR.
->> - [C07-Starfinder-2e.md](../C07-The-Hopeful-End-Times/C07-Hopeful-end-times.md).
->> - Started: 2024-August-26th.
+> Hopeful End-Times #7.
+>> - [C07-Hopeful-end-times.md](../C07-The-Hopeful-End-Times/C07-Hopeful-end-times.md).
+>> - Started 26 August 2024.
+
+> C08 to C11.
+>> - Start dates are not recorded on this page. See the individual campaign pages.
 
 ## Campaign List.
 
 1. Doomsday Funtime. Ongoing.
-2. Crimson Thrones. Complete.
+2. Crimson Throne. Complete.
 3. Etran's Folly. Complete.
-4. Edge-watch. Ongoing.
-5. The Grand Explorers. Ongoing. 
+4. Magni Guard. Ongoing.
+5. The Grand Explorers. Ongoing.
 6. Kibwe. Ongoing.
-7. Starfinder. Ongoing.
+7. Hopeful End-Times. Ongoing.
+8. Theria. Dormant since 2026-05-05.
+9. Metal City. Ongoing.
+10. The Junction. Setup, no players.
+11. Dark Pockets. Ongoing.

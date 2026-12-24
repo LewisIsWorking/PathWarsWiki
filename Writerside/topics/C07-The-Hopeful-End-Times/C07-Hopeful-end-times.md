@@ -30,7 +30,7 @@ Start typing here...
 
 ## NOTES: Long adventure 1/2: The Birthday Scream. Level 1 -> 4.
 
-> Ongoing notes.
+> Notes.
 >> - The party took a salvage job from a vesk called Julz.
 >> - The party got into a lift, and the lift plummeted down to the "ghost levels".
 
@@ -44,7 +44,17 @@ Start typing here...
 
 ## NOTES: Short adventure 4/4: Shimmer-stone. Level 15.
 
-## Current party.
+## Current situation (2026-12-07).
+
+> Little Akiton, night, outside AbadarCorp Golden Vault Branch #9.
+>> - Nikk-Nakk's charity heist. A cleaning drone reached the warehouse door, a tall android called Felix killed it, and the door opened.
+>> - The branch runs a skeleton crew; backup is about 20 minutes away.
+
+## Current party (2026-12-07).
+
+> Active: Lai (@Saiminaminah), Livy (@MrNegetZ), Rune (@RyoYamakawa), Detonator (@Salaezar_PW), Felix Cited (@FelixCited). Roneles (Horia) is also on the roster and has no recent post. Nikk-Nakk is an NPC.
+
+> Earlier roster (2025-2026).
 
 @MrNegetZ (me) is playing ★Super idol Livy★ a networked android mystic(rhythm)/operative (skirmisher).
 
@@ -62,7 +72,7 @@ Bruce you are playing Chua Datafang a Ysoki alchemist/witchwarper.
 
 @Askarans is playing Mausbert Gouda an Ysoki Envoy (Hotshot) / Psychic (Unbound Emotion).
 
-## Ongoing notes.
+## Earlier notes (Sarcophagus fight, superseded 2026-12-07).
 
 > Combat!
 >> - Encounter name = Sarcophagus, boxes and 2 x Giant Dust Weevil. 

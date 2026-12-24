@@ -5,6 +5,10 @@ IRL start date = 5th April 2023.
 The campaign started in 4707 AR.
 After the 3-year time gap, the year is 4710 AR.
 
+> Current status (2026-12-07).
+>> - The Nighthold, the shadow part of the First World. The party is in a clearing in the thorned black forest.
+>> - A bird-like creature with empty sockets hangs on a branch; bodies lie between the trees, and something crouches behind each one when not looked at. The bird has initiative. No player has posted in November or December.
+
 ## What is the Grand Explorers Campaign?
 
 The grand explorers are a group of adventures hired by the Adventuring Society of Absalom.
@@ -55,7 +59,7 @@ V1.
 
 ## When does this take place in the Golarion timeline?
 
-This campaign takes place in 4708.
+The campaign began in 4707 AR. The page's three-year time gap puts the present in 4710 AR. The current Nighthold arc has no recorded Golarion date; treat 4710 AR as the campaign frame, not as a dated scene.
 
 This campaign starts shortly after the end of Crimson Throne.
 
@@ -64,6 +68,8 @@ The linked page below will help to explain this.
 [Cross-campaign-timeline.md](../Cross-campaign-lore/Cross-campaign-timeline.md)
 
 ## Party Member People List.
+
+> Signup list; this is not a current roster.
 
 Craig.
 
@@ -79,16 +85,16 @@ IQuain.
 
 ## The Current Main Character List.
 
-> Aekold Black-Steel = Horia.
->> - Aekold' sister is played by Eimer.
->> - Fighter & Ranger.
+> Current roster (2026-12-07).
+>> - Alitheia = Buffet Raider.
+>> - Twilight = Laetheron (@StorybookRhizome).
+>> - Cyrus = Ryo Yamakawa.
+>> - Rubel = Anthony NegetZ.
+>> - Aekold Black-Steel = Horia (no posts recorded in October or later).
+>> - Anaiel Black-Steel = GM NPC. Gunslinger & Witch-warper.
 
-> Anaiel Black-Steel = Eimer.
->> - The sister of Aekold Black-Steel.
->> - Gunslinger & Witch-warper. 
-
-> Kantral = Matrixiukas.
->> - ?
+> Not in the current roster.
+>> - Kantral = Matrixiukas. Departure not recorded.
 
 ## The AFK Main Characters.
 

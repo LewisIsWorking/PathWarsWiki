@@ -174,7 +174,7 @@ The slime became bigger, stronger, glowing with white flame. The dwarf's corpse 
 
 ---
 
-## Current Party Roster
+## Party Roster at This Point
 
 | # | Character            | Player  | Status |
 |---|----------------------|---------|--------|
@@ -189,7 +189,7 @@ The slime became bigger, stronger, glowing with white flame. The dwarf's corpse 
 
 ---
 
-## Current Status
+## Status at This Point
 
 **Location:** Inside Kibwe - Merchant Street  
 **Situation:** Kieran is attempting to calm the triceratops (rolled 25 Nature). A White Flame Slime has formed and threatens the party.

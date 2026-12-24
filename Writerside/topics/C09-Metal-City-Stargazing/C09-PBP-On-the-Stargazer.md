@@ -20,7 +20,7 @@ BEEP. BEEP. BEEP. BEEP.
 
 ### The Alert
 
-**Arctus** glanced up from tinkering with nearby machinery, drifted over to the screen, and raised a limb to press it.
+**Arktos** glanced up from tinkering with nearby machinery, drifted over to the screen, and raised a limb to press it.
 
 **Damon** approached the screen, curious about the alert.
 
@@ -32,7 +32,7 @@ The screen blared both audio and text:
 
 The ship's protections were active and working well.
 
-**Arctus:** *"Oh dear, oh dear. The risk seems minimal. Is there any course of action anyone cares to pursue?"*
+**Arktos:** *"Oh dear, oh dear. The risk seems minimal. Is there any course of action anyone cares to pursue?"*
 
 The ship shook from a laser cannon blast. The screen updated: **"0 damage received."**
 
@@ -40,11 +40,11 @@ The pirate ship continued to blast the force fields. The ship shook lightly. Eno
 
 **Damon:** *"Either we just dispose of them, or get right past them. It's not like they can do anything to us in the first place, and I don't really care what we choose to do."*
 
-**Arctus:** *"I don't suppose these pirates are ones for diplomacy?"*
+**Arktos:** *"I don't suppose these pirates are ones for diplomacy?"*
 
 **Holis**, grumbling as he sat up, one hand scratching his head, one his belly, two stretched outward in a yawn: *"Perhaps someone could open a channel and tell them to piss off?"*
 
-**Arctus:** *"I suppose this hypothesis is worth testing."* He fiddled with the comms system, attempting to hail the attacking pirates.
+**Arktos:** *"I suppose this hypothesis is worth testing."* He fiddled with the comms system, attempting to hail the attacking pirates.
 
 ---
 
@@ -76,7 +76,7 @@ Anything easily removable had been plundered.
 
 **Joo-Dee** stirred at the words "missing organs," snapping awake in fear. She checked her prosthetics. Her arm and leg were gone. But her eye remained; the pirates hadn't risked extreme harm removing it. She looked about the brig. *"What happened? I felt the ship shake from some sort of an attack, then some sort of high-frequency signal must have incapacitated me shortly after."*
 
-**Arctus** let out a grumble. *"I will be very displeased if they broke any of my tools."*
+**Arktos** let out a grumble. *"I will be very displeased if they broke any of my tools."*
 
 ---
 
@@ -98,7 +98,7 @@ The portal closed.
 
 **Joo-Dee:** *"What in Weydan's travels just happened!?"* She shunted herself into the closest corner away from the inexplicable horror.
 
-**Arctus** perked up. *"A rather curious phenomenon. I wonder by what mechanism the partial transmutation occurred... If only I still had access to my lab."*
+**Arktos** perked up. *"A rather curious phenomenon. I wonder by what mechanism the partial transmutation occurred... If only I still had access to my lab."*
 
 ---
 
@@ -124,44 +124,44 @@ The cleaning bot could not handle the corpse. Going near it caused its circuitry
 
 ---
 
-### Ooofy
+### Oofy
 
 A figure stepped through. Not the cleaning bot. Taller. Broader. Mismatched plating across the chassis, one arm original factory spec, the other a crude weld-job that hung slightly too long. A dome-shaped sensor array for a head, single row of optical sensors glowing dull amber. A cleaning rag tucked into a belt loop next to a ring of keycards.
 
-Behind Ooofy, a pirate lingered in the corridor. Armed. Laser pistol drawn. Bored expression.
+Behind Oofy, a pirate lingered in the corridor. Armed. Laser pistol drawn. Bored expression.
 
-Ooofy looked at the corpse. Then at the cleaning bot. Then at the restrained party. A mechanical sigh, servos whirring like exhaustion.
+Oofy looked at the corpse. Then at the cleaning bot. Then at the restrained party. A mechanical sigh, servos whirring like exhaustion.
 
 *"Great. More mess."*
 
 *"Oh. You're all awake. Whatever. Probably will be more mess to clean up. I don't remember one of your friends being a cat man. How did they explode like that?"*
 
-Ooofy crouched beside the corpse, poking at the red slime. Amber optics flickered.
+Oofy crouched beside the corpse, poking at the red slime. Amber optics flickered.
 
 *"This isn't normal residue. This is transmutative. Partial polymorphic collapse. Fascinating. FASCINATING. I wonder if I could... No. No, I shouldn't. That's not my job. I'm just a cleaner."*
 
-Ooofy caught themselves. Stood back up. Grabbed the cleaning rag.
+Oofy caught themselves. Stood back up. Grabbed the cleaning rag.
 
 *"I mean. Gross. Very gross. I'll mop it up."*
 
 The pirate in the corridor snorted: *"Just clean it, tincan. And check their restraints while you're at it."*
 
-Ooofy's optics dimmed for just a moment.
+Oofy's optics dimmed for just a moment.
 
 *"...Yes. Of course."*
 
-Ooofy turned to the group.
+Oofy turned to the group.
 
 ---
 
 ### Status: Ongoing
 
-> Escape in progress. Ooofy is in the brig. Keycards visible.
+> Escape in progress. Oofy is in the brig. Keycards visible.
 >> - Party still restrained. Keycard required for release.
 >> - Cleaning bot short-circuited near Bones's corpse (Scream energy interference).
->> - Ooofy (sentient automaton, pirate crew) now present with keycard ring. Pirate escort in the corridor.
->> - Ooofy slipped into technical analysis of the corpse before catching themselves. Potential leverage.
->> - Joo-Dee was attempting to scoot through the door before Ooofy arrived.
+>> - Oofy (sentient automaton, pirate crew) now present with keycard ring. Pirate escort in the corridor.
+>> - Oofy slipped into technical analysis of the corpse before catching themselves. Potential leverage.
+>> - Joo-Dee was attempting to scoot through the door before Oofy arrived.
 >> - Ryo's character: stowaway, location TBD (Stargazer or pirate ship). Integration pending VC discussion.
 >> - James/Zip: not yet introduced.
 

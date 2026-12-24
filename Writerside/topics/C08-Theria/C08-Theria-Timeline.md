@@ -1,5 +1,7 @@
 # C08 Theria: Timeline
 
+> This generated timeline stops at 11 May 2026. The last player post is 25 Aug 2026. Later play is summarized on the C08 campaign page; it is not a current-status page.
+
 Where the party went, in order. Each outer box is an area, and each box inside it is a room or spot the party spent time in.
 
 - 🗓️ **IRL** is measured from the first post there to the first post at the next place.

@@ -16,8 +16,9 @@
 
 ## The Party
 
-> Current Group:
->> - @StorybookRhizome = **Arctus**. Tinkerer and scientist. Floats. Has a personal lab and robot dog LUKA. Analytical, dry wit.
+> Current Group (signed roster; only the four marked active are posting):
+>> - Currently active (2026-12-07): **Arktos** (@StorybookRhizome), **Diabla "Bella" Alzarin** (@exspiravit_1), **Zels** (@RyoYamakawa), **Trinity** (@Salaezar_PW).
+>> - @StorybookRhizome = **Arktos**. Tinkerer and scientist. Floats. Has a personal lab and robot dog LUKA. Analytical, dry wit.
 >> - @Ravnos1 = **Holis**. Multi-limbed. Holographic eidolon (knight form). Summoner. VR visor. Sleeps constantly.
 >> - @Linksanelf2006 = **Joo-Dee**. Augmented with prosthetics (arm, leg, eye). Follower of Weydan. Born on Akiton, worked on Aballon for Professor Tier-99.
 >> - @Aiiden101 = **Damon**. Mostly organic body. Quick-tempered, pragmatic. Skilled marksman.
@@ -25,7 +26,7 @@
 >> - @exspiravit_1 = **Diabla "Bella" Alzarin**.
 >> - @RyoYamakawa = **Zels**. Rejoined 2026-11-09.
 >> - Cobalt Quail = **Kae-Vo (The Kaepra-Voliax Symposium)**. Merged barathu collective. Telepathic. Temporal arcana. Was in a separate cell.
->> - Activity (as of 2026-07-01): 1/6 active in the last 30 days. All players listed above are signed to the campaign; several are currently quiet/slow to post rather than departed. Recruiting to bring active numbers back up. [TODO: if any of the above have formally left, name them and they'll move to Former.]
+>> - Activity (2026-07-01, historical): 1/6 active in the previous 30 days. The current active line above is the 2026-12-07 record. The rest were quiet or slow at that date rather than departed. Recruiting to bring active numbers back up.
 
 > Former:
 >> - ~~@Askarans = Antoine/Anthony. No longer playing.~~
@@ -35,8 +36,8 @@
 >> - **James** = **Zip**. Scittermander mystic. Aspiring musician. Planet-hops by sneaking aboard ships.
 
 > Key NPCs:
->> - **Professor Tier-99**. Robot academic on Aballon. Funded Joo-Dee's early augmentations. The party's boss; they were en route to dinner with him when captured.
->> - **Ooofy**. Sentient automaton. Pirate crew forced into cleaning duty. Wants to be an engineer. Helped the party escape the brig. Reads engineering journals in secret.
+>> - **Professor Tier-99**. Robot academic on Aballon. Funded Joo-Dee's early augmentations. The party was meeting him for dinner when the campaign opened.
+>> - **Oofy**. Sentient automaton. Pirate crew forced into cleaning duty. Wants to be an engineer. Helped the party escape the brig. Reads engineering journals in secret.
 
 ---
 
@@ -50,10 +51,10 @@
 >> - The Scream is the source of the Starfinder group's power (dual-class origin).
 >> - 1 week later: party woke in the Stargazer's brig, restrained with keycard-locked bonds.
 >> - Pirates plundered anything easily removable (Joo-Dee's prosthetic arm and leg taken, eye left).
->> - Ooofy freed the party. Dekker killed. Party armed and moving through the ship.
+>> - Oofy freed the party. Dekker killed. Party armed and moving through the ship.
 >> - The party cleared the Stargazer room by room and fought Captain Vex Ashburn (see C09-Intro-Combat-Captain-Vex-Ashburn.md).
 >> - Oofy was changed by the Scream (2026-10-13) and asked to join the crew. Arktos and Bella said yes (2026-10-21/22).
->> - Current status (2026-10-28): **The Stargazer is at Aballon. Oofy is leading the party to dinner with Professor Tier-99.**
+>> - Current status (2026-12-07): **The party is inside the Fogline Café in downgrid Striving. Professor Tier-99 is dead. The Holo Professor asked them to solve the murder. A laser destroyed the projector, and a cloaked figure fled into downgrid.**
 
 > Stage 2. Murder in Metal City.
 

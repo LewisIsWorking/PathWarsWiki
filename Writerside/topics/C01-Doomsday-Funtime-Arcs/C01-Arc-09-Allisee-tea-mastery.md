@@ -281,7 +281,7 @@ A vertical stone tablet shows a bar chart of the votes (runestone activations) o
 
 > The leader of the Heroes of Sandpoint. You pick more than one person & you can vote for yourself if you wish.
 
-> Current party members:
+> Party members at Session 256:
 >> - 01: Allisee Tra-Umna: Planar Pact-maker, Crafting Sage of the Sovereign Court. @MrNegetZ
 >> - 02: Carnon. @Mossssssssssssssssssssssssss
 >> - 03: Haku Stormfan: member of the Concordance of Elements. @Askarans

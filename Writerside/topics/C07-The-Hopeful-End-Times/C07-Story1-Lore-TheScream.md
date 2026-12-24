@@ -89,4 +89,4 @@
 >> - The cargo manifest checked out: food, parts, and medical supplies. Nothing illegal.
 >> - Spicy Sweet demanded someone sign for the shipment and told them to tell Manee she owes hazard pay.
 
-> The party is currently at Dock 3 preparing to transport the cargo back to Manee Moonpuncher.
+> At this point in Story 1, the party is at Dock 3 preparing to transport the cargo back to Manee Moonpuncher.

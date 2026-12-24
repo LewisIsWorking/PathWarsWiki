@@ -1,5 +1,7 @@
 # C00 Riddleport: Timeline
 
+> This generated timeline stops at 22 Oct 2026. Later play is summarized on the C00 campaign page; it is not a current-status page.
+
 Where the party went, in order. Each outer box is an area, and each box inside it is a room or spot the party spent time in.
 
 - 🗓️ **IRL** is measured from the first post there to the first post at the next place.

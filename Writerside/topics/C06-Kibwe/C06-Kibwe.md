@@ -96,16 +96,16 @@ Each main character has a connection to Curse Breaker that manifests as:
 
 ## Party Roster
 
-### Current Active Party
+### Current Party (2026-12-07)
 
 | Character            | Player         | Class/Build |
 |----------------------|----------------|-------------|
 | Daichi Kenshin       | Anthony        | -           |
 | Fierce Leopard Cyrus | Ryo            | -           |
-| Kieran               | Tyler          | -           |
 | Lorn                 | Horia          | -           |
-| Master Cho Kobo      | Bruce (Ravnos) | -           |
 | Tarsus Longstaff     | Buffet Raider  | -           |
+| Zerius               | Alastair Tan   | -           |
+| Ji Yun               | @Thien_Ming    | inactive    |
 
 **GM-Piloted:** Tal'lysae (transformed human, red flame slime form).
 
@@ -116,6 +116,13 @@ Each main character has a connection to Curse Breaker that manifests as:
 | Akwa         | -      | Left the campaign.               |
 | Bashevis     | -      | Taralu dwarf cleric. Absorbed by White Flame Slime. Spirit destroyed. |
 | Leilani Kana | Eimer  | Left the campaign.               |
+
+### Not in the Current Roster
+
+| Character       | Player         | Status |
+|-----------------|----------------|--------|
+| Kieran          | Tyler          | Not in the current roster; departure not recorded. |
+| Master Cho Kobo | Bruce (Ravnos) | Not in the current roster; departure not recorded. |
 
 ### Original Party (Session 1)
 
@@ -128,7 +135,9 @@ Each main character has a connection to Curse Breaker that manifests as:
 
 ---
 
-## Session Summaries
+## Early Session Summaries
+
+> These cover the early sessions only. Later play is in the C06 timeline and the current status below.
 
 ### Session #1 (April 2023)
 - Met with the Nex diplomat
@@ -196,7 +205,7 @@ See [Kibwe Play-by-Post Log](C06-Part1-Outside-the-walls.md) for detailed sessio
 - **Padraig Dream-Soup:** Forge-Born Dwarf, known for his clan's Dream Soup that restored morale to deep miners.
 
 ### Antagonists
-- **Theron (Nyamat Mshwe):** Captured by the party, thrown through the portal to Kibwe, currently with the party, bound and under guard by Ademe.
+- **Theron (Nyamat Mshwe):** Captured by the party and thrown through the portal to Kibwe. Last recorded bound and under guard by Ademe; his current whereabouts are not recorded.
 - Various demon cultists of Holy Xatramba
 
 ---
@@ -214,9 +223,9 @@ Even with Curse Breaker's intervention, affected humans may be permanently chang
 
 ---
 
-## Current Status
+## Current Status (2026-12-07)
 
-**Location:** Inside Kibwe - En route to the Temple of the Sun.
+**Location:** The Reflection Room, Temple of the Sun.
 **Part:** 3/3.
-**Objective:** Reach the Temple of the Sun, defeat Paga Nikohian and allow Eda/Cursebreaker to complete her ritual.
-**Immediate Situation:** The party has defeated the White Flame Merchant Slime. Fierce Leopard experienced a vision of an alien armada. Master Cho Kobo has joined the party. Kieran has bonded with a triceratops named Dimitri. The party has reached a watchtower where exhausted Nexian mages are running a failing ritual to stabilize the curse. The party must decide whether to help or push on to the temple.
+**Objective:** Stop the curse and fight through the temple's inner chambers.
+**Immediate Situation:** Round 2 of combat. Jitte is dead; Dr. Nutty remains. Fierce Leopard has persistent acid damage and is inside Zerius's wall of force. Tal'Lysae's rifle is unloaded. Less than 12 seconds have passed. Five PCs still have to act: Lorn, Zerius, Ji Yun, Tarsus and Daichi.

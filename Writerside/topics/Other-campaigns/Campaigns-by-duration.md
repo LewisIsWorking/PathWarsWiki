@@ -1,15 +1,23 @@
 # Campaigns-by-duration
 
-Start typing here...
+> Status on 2026-12-07, from the corrected campaign record.
 
-> Done.
->> - C3~Etran's Folly. 1 Session.
->> - C2~Crimson Throne. 102 Sessions.
+> Complete.
+>> - C2 Crimson Throne.
+>> - C3 Etran's Folly.
 
-> Ongoing. 
->> - This is an ESTIMATION of what order each campaign will finish and what year they will finish in.
->> - C6~Kibwe. Finish during 2025. 1 session on voice. PBP started 2024-April-28th. PBP Finished 2025-???.
->> - C7~Star finder. Finish 2026+. Level 1 -> 15.
->> - C4~Agents-of-Magni-Guard. Finish = 2026+. Level 1 -> 20.
->> - C5~Grand Explorers. Finish = 2026+. Level 1 -> 20.
->> - C1~Doomsday Funtime. Finish: 2027+. Level 1 -> 20+.
+> Ongoing.
+>> - C00 Riddleport.
+>> - C01 Doomsday Funtime.
+>> - C04 Magni Guard.
+>> - C05 Grand Explorers.
+>> - C06 Kibwe.
+>> - C07 Hopeful End-Times.
+>> - C09 Metal City.
+>> - C11 Dark Pockets.
+
+> Dormant.
+>> - C08 Theria. No GM post since 2026-05-05; last player post 2026-08-25.
+
+> Setup.
+>> - C10 The Junction. No players yet; last GM post 2026-12-01.

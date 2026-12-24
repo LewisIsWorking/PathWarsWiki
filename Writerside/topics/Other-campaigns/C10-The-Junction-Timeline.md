@@ -1,5 +1,7 @@
 # C10 The Junction: Timeline
 
+> This generated timeline stops at 14 Oct 2026. The current GM post is 1 Dec 2026, 15:00 in An Fás; no player has posted since 30 Aug 2026. See C10-Special.
+
 Where the party went, in order. Each outer box is an area, and each box inside it is a room or spot the party spent time in.
 
 - 🗓️ **IRL** is measured from the first post there to the first post at the next place.

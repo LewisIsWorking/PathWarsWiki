@@ -1,63 +1,61 @@
 # Links-to-campaigns.md
 
 Layout.
-- Session count: X.
-- Started: X.
+- Status.
+- Started.
 
 For a look at how things roughly fit together:
 - [Path-wars-timeline.md](../Cross-campaign-lore/Cross-campaign-timeline.md)
 
-## #1: Doomsday funtime.
+## C00: Riddleport.
 - Status: ongoing.
-- Session count: 211+.
-- Started: 2018. 
-- Restarted: 2022.
-- [campaign-1-the-doomsday-funtime-story.md](../C01-Doomsday-Funtime-Arcs/C01-Doomsday-funtime-128-to-200.md)
-- [Campaign-1-doomsday-funtime-201-plus.md](../C01-Doomsday-Funtime-Arcs/C01-Doomsday-funtime-201-plus.md)
-
-## #1: Riddleport.
-- Status: ongoing.
-- Level 1.
-- https://github.com/LewisIsWorking/PathWarsWiki/blob/main/Writerside/topics/C00-Riddleport/C00-Riddleport.md
-
-## #2: Curse of the Crimson Throne. COMPLETE!
-- Status: complete.
-- Session count: 99.
-- Started: 2020ish?
-- https://github.com/LewisIsWorking/PathWarsWiki/blob/main/Writerside/topics/Other-campaigns/C02-The-Crimson-Throne.md
-
-## #3. Etran's Folly.
-- Status: complete.
-- Session count: 1.
-- Started: 2021.
-- https://github.com/LewisIsWorking/PathWarsWiki/blob/main/Writerside/topics/Other-campaigns/C03-Etran%27s-Folly.md
-
-## #4. Agents of Magni Watch.
-- Status: PAUSED.
-- Session count: 2.
-- Started 2023.
-- https://github.com/LewisIsWorking/PathWarsWiki/blob/main/Writerside/topics/C04-The-Magni-Guard/C04-Magni-Guard.md
-
-## #5. The Grand Explorers.
-- Status: ongoing.
-- Session count: play by post.
-- Started 2023.
-- Length: long term.
-- https://github.com/LewisIsWorking/PathWarsWiki/blob/main/Writerside/topics/C05-The-Grand-Explorers/C05-The-Grand-Explorers.md
-
-## #6. Kibwe.
-- Status: ongoing.
-- Session count: play by post.
-- Started 2023.
-- Length: short.
-- https://github.com/LewisIsWorking/PathWarsWiki/blob/main/Writerside/topics/C06-Kibwe/C06-Kibwe.md
-
-## #7. Starfinder.
-- Status: ongoing.
-- Session count: play by post.
-- Started: 2025.
-- Length: long term.
-- NO DOCUMENTATION YET.
 - Level 2.
-- Started at level 1.
-- https://github.com/LewisIsWorking/PathWarsWiki/blob/main/Writerside/topics/C07-The-Hopeful-End-Times/C07-Hopeful-end-times.md
+- [C00-Riddleport.md](../C00-Riddleport/C00-Riddleport.md)
+
+## C01: Doomsday Funtime.
+- Status: ongoing.
+- Started: 2018. Part 2 restarted at Session 128.
+- [C01-Doomsday-Funtime.md](../C01-Doomsday-Funtime/C01-Doomsday-Funtime.md)
+
+## C02: Curse of the Crimson Throne.
+- Status: complete.
+- [C02-The-Crimson-Throne.md](C02-The-Crimson-Throne.md)
+
+## C03: Etran's Folly.
+- Status: complete.
+- [C03-Etran's-Folly.md](C03-Etran's-Folly.md)
+
+## C04: Magni Guard.
+- Status: ongoing.
+- [C04-Magni-Guard.md](../C04-The-Magni-Guard/C04-Magni-Guard.md)
+
+## C05: The Grand Explorers.
+- Status: ongoing.
+- Started: 2023.
+- [C05-The-Grand-Explorers.md](../C05-The-Grand-Explorers/C05-The-Grand-Explorers.md)
+
+## C06: Kibwe.
+- Status: ongoing.
+- Started: 2023.
+- [C06-Kibwe.md](../C06-Kibwe/C06-Kibwe.md)
+
+## C07: Hopeful End-Times.
+- Status: ongoing.
+- Started: 2024-08-26.
+- [C07-Hopeful-end-times.md](../C07-The-Hopeful-End-Times/C07-Hopeful-end-times.md)
+
+## C08: Theria.
+- Status: dormant since 2026-05-05.
+- [C08-Theria.md](../C08-Theria/C08-Theria.md)
+
+## C09: Metal City.
+- Status: ongoing.
+- [C09-Metal-City.md](../C09-Metal-City-Stargazing/C09-Metal-City.md)
+
+## C10: The Junction.
+- Status: setup; no players yet.
+- [C10-Special.md](C10-Special.md)
+
+## C11: Dark Pockets.
+- Status: ongoing.
+- [C11-Dark-Pockets.md](../C11-Dark-Pockets/C11-Dark-Pockets.md)

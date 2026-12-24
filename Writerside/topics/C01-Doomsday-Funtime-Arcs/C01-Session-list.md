@@ -1,5 +1,6 @@
 # C1~Session-list
-Start typing here...
+
+> This list is incomplete: it stops at Session 236. Later sessions are recorded in the C01 timeline and campaign page, not here.
 
 1. ## Session 1.
 2. ## Session 2.

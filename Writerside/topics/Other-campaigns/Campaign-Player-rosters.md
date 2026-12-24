@@ -1,13 +1,19 @@
 # Campaign~Player-rosters.
 
+> Historical roster log. The current-table sections for active campaigns are reconciled to 2026-12-07; older entries record who played, not who is active now.
+
 Campaign List.
-1. DF.
-2. CT.
-3. EF.
-4. Agents of Magni-Guard.
+1. Doomsday Funtime.
+2. Crimson Throne.
+3. Etran's Folly.
+4. Magni Guard.
 5. The Grand Explorers.
 6. Kibwe.
-7. StarFinder.
+7. Hopeful End-Times.
+8. Theria.
+9. Metal City.
+10. The Junction.
+11. Dark Pockets.
 
 ## List of all DF players (current and gone).
 
@@ -25,9 +31,11 @@ Campaign List.
 12. 012 = Axo & Jessy = Plethryn & San Silver-fall. INACTIVE.
 13. 013 = Sherfield = Lire. INACTIVE.
 14. 014 = Gus = Kaito. INACTIVE.
-15. 015 = Askaran Ottergryph @Askarans | #1 Haku | #4 Scrit = Haku Stormfan = ACTIVE.
-16. 016 = Cortez James |#1 Infinite Fang @Infinitexfang ACTIVE.
-17. 017 = rezmarsiel @Rez_Marsiel = #1 Mortigus Stonewall = ACTIVE.
+15. 015 = Askaran Ottergryph @Askarans | #1 Haku | #4 Scrit = Haku Stormfan = NOT IN CURRENT ENCOUNTER.
+16. 016 = Cortez James |#1 Infinite Fang @Infinitexfang = NOT IN CURRENT ENCOUNTER.
+17. 017 = rezmarsiel @Rez_Marsiel = #1 Mortigus Stonewall = NOT IN CURRENT ENCOUNTER.
+18. 018 = Thea = Melody. ACTIVE.
+19. 019 = Marco = Vladimir. ACTIVE; player binding unconfirmed.
 
 ## DF Player Membership Log
 
@@ -53,73 +61,97 @@ Campaign List.
 
 ## #1. Doomsday Funtime.
 
-- 6/6.
+- 6 at the current table.
 
-> Here:
+> Current table (2026-12-07):
 >> 1. 001 = Horia = Selenor = @Nemesiux.
 >> 2. 002 = Anthony = Allisee = @MrNegetZ.
 >> 3. 010 = Ross = Carnon = @Mossssssssssssssssssssssssss.
->> 4. 015 = Askaran Ottergryph @Askarans | #1 Haku | #4 Scrit = Haku Stormfan = @Askarans.
->> 5. 016 = Cortez James |#1 Infinite Fang = @Infinitexfang.
->> 6. 017 = rezmarsiel @Rez_Marsiel = #1 Mortigus Stonewall.
+>> 4. Thea = Melody = @Theaitetus.
+>> 5. Lewis = Cardigan = GM.
+>> 6. Marco = Vladimir = @mrc_f00. Player binding unconfirmed.
+
+> Not in the current encounter: Haku (@Askarans), Infinite Fang (@Infinitexfang), Mortigus (@Rez_Marsiel). Their current campaign status is not recorded.
 
 ## #2. Crimson Throne. FINISHED!
 ## #3. Etran's Folly. FINISHED!
-## #4. Agents of Magni-Guard.
+## #4. Magni Guard.
 
-- 6/6.
+> Current table (2026-12-07):
+>> 1. Joseph = Avelik = @Granoborn.
+>> 2. Ryo = Kitt = @RyoYamakawa.
+>> 3. Cannon = Nadya = @ArtyArtillery.
+>> 4. Chase = Báyakan = @ChaseDarkthorne.
+>> 5. Alastair = Steele = @altan19931993.
+>> 6. Volf = Rex. No posts since October.
+>> 7. Changer = GM NPC.
 
-> Here:
->> 1. Eimer = Zilde EvenGuard = @HistoricallyInaccurate.
->> 2. Anthony = Unknown character name = @MrNegetZ. 
->> 3. Cannon. @ArtyArtillery 
->> 4. Anthony #2. @Revan1734 
->> 5. Horia. @Nemesiux 
->> 6. Sherfield. @jay94rn
+> Earlier players: Eimer, Anthony, Horia, Sherfield. Their current participation is not recorded.
 
-## #5. Grand explorers.
+## #5. Grand Explorers.
 
-- 5/6.
+> Current table (2026-12-07):
+>> 1. Buffet Raider = Alitheia.
+>> 2. @StorybookRhizome = Twilight (Laetheron).
+>> 3. @RyoYamakawa = Cyrus.
+>> 4. @MrNegetZ = Rubel.
+>> 5. @Nemesiux = Aekold Black-Steel. No posts recorded in October or later.
+>> 6. Anaiel Black-Steel = GM NPC.
 
-> Here:
->> 1. Anthony = Rubel = @MrNegetZ.
->> 2. Eimer = Anaiel Black-Steel = Fetchling nephilim Gunslinger-WitchWarper= @HistoricallyInaccurate.
->> 3. Horia = Aekold Black-Steel = Fetchling Fighter Ranger = @Nemesiux.
->> 4. Ryo = Cyrus = Bard Champion = @RyoYamakawa.
->> 5. Cannon McMahon = Illiani = Monk Psychic = @ArtyArtillery.
-
-> Gone:
->> - Rebecca.
->> - Craig.
->> - Paddy.
->> - Lance.
+> Earlier players: Eimer, Cannon McMahon, Rebecca, Craig, Paddy, Lance. Kantral (Matrixiukas) is not in the current roster.
 
 ## #6. Kibwe.
 
-- 7/6.
+> Current table (2026-12-07):
+>> 1. @MrNegetZ = Daichi Kenshin.
+>> 2. @RyoYamakawa = Fierce Leopard.
+>> 3. @Nemesiux = Lorn.
+>> 4. @buffetraider = Tarsus Longstaff.
+>> 5. @altan19931993 = Zerius.
+>> 6. @Thien_Ming = Ji Yun. Inactive.
+>> 7. Tal'Lysae = GM NPC.
 
-> Here:
->> 1. Anthony = Daichi = @MrNegetZ.
->> 2. Ryo. @RyoYamakawa.
->> 3. Buffer Raider = @buffetraider. 
->> 4. Issac = @errror01.
->> 5. Horia = @Nemesiux. 
->> 6. Eimer = Leilani Kana = Hobbit Sorcerer Bard = @HistoricallyInaccurate. 
->> 7. Sherfield = @jay94rn.
+> Not in the current roster: Kieran (Tyler), Master Cho Kobo (Bruce/Ravnos), Eimer (Leilani Kana), Issac, Sherfield. Departures not recorded.
+> Earlier players: Rebecca, Lorcan, Ryan.
 
-> Gone:
->> - Rebecca.
->> - Lorcan.
->> - Ryan.
+## #7. Hopeful End-Times (Starfinder 2e).
 
-## #7. StarFinder.
+> Current table (2026-12-07):
+>> 1. @MrNegetZ = Livy.
+>> 2. @Saiminaminah = Lai.
+>> 3. @RyoYamakawa = Rune.
+>> 4. @Salaezar_PW = Detonator.
+>> 5. @FelixCited = Felix Cited.
+>> 6. Nikk-Nakk = GM NPC.
 
-> 6/6.
+> Also on the roster: Horia = Roneles. No recent post.
+> Earlier players: Revan, JB Ram, Astra724, Jayson Jolin.
 
-> Here:
->> 1. Horia = Roneles = @Nemesiux.
->> 2. Anthony = Livy = @MrNegetZ.
->> 3. Revan | Anthony (not french) Lysae = Chua Data-fang = @Revan1734.
->> 4. JB Ram | Kaeda = @Jbram_2002.
->> 5. Billy Helps CosmosOfTheEndless = @Astra724.
->> 6. Jayson Jolin.
+## #8. Theria.
+
+> Dormant since 2026-05-05. Last player post 2026-08-25.
+>> - Oscar = Heron.
+>> - @Ravnos1 = Bereket Sisay.
+>> - @ArtyArtillery = Húxiān.
+>> - @ChaseDarkthorne = Quacksalver.
+
+## #9. Metal City.
+
+> Active.
+>> - @StorybookRhizome = Arktos.
+>> - @exspiravit_1 = Bella.
+>> - @RyoYamakawa = Zels.
+>> - @Salaezar_PW = Trinity.
+>> - Oofy = GM NPC.
+
+## #10. The Junction.
+
+> Setup; no players yet.
+>> - In-game: 112,026 AF, 15:00 in An Fás. Last GM post 2026-12-01; no player post since 2026-08-30.
+
+## #11. Dark Pockets.
+
+> Active.
+>> - @NitNatty = Feyre.
+>> - Lewis = Tal'Lysae.
+>> - The wiki also lists Ger, Atticus, Nariya, Mr Serious, Rino, Malia and Safrah; current participation not recorded.

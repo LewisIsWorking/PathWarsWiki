@@ -1,5 +1,7 @@
 # C09 Metal City: Timeline
 
+> This generated timeline stops at 22 Oct 2026. Later play is summarized on the C09 campaign page; it is not a current-status page.
+
 Where the party went, in order. Each outer box is an area, and each box inside it is a room or spot the party spent time in.
 
 - 🗓️ **IRL** is measured from the first post there to the first post at the next place.
@@ -79,9 +81,9 @@ flowchart TD
 - 14 Nov: Chua said bounties were just one way of making money.
 - 23 Dec: GM stated the party was aboard the ship.
 - 16 Jan: An alert popped up on screen.
-- 16 Jan: Arctus pressed the screen.
+- 16 Jan: Arktos pressed the screen.
 - 17 Jan: The ship shook from a laser cannon blast.
-- 20 Jan: Arctus tried to hail the attacking pirates.
+- 20 Jan: Arktos tried to hail the attacking pirates.
 - 20 Jan: All passed out.
 - 21 Jan: Holis checked the ship for missing items.
 
@@ -110,13 +112,13 @@ flowchart TD
 - 16 Feb: Cleaning robot freed the party and returned their gear.
 - 24 Feb: Combat against Dekker started with the players going first.
 - 01 Mar: Dekker died from Damon's shot and the corpse was torn apart.
-- 01 Mar: Arctus estimated fewer than ten pirates remained on board.
+- 01 Mar: Arktos estimated fewer than ten pirates remained on board.
 - 01 Mar: Oofy explained they were in room 1 and described the ship layout.
 - 05 Mar: Arktos confirmed the corpse was caught mid-transmutation into an ooze.
 - 05 Mar: The party looted weapons, armor, grenades and a communicator.
 - 11 Mar: Joo-Dee opened the cell doors and freed Chik and Kae-Vo.
-- 06 Apr: Ooofy perked up and asked to be interviewed. [↗](https://t.me/Path_Wars/107171/142849)
-- 06 Apr: Ooofy asked Holis about sponsorship. [↗](https://t.me/Path_Wars/107171/142850)
+- 06 Apr: Oofy perked up and asked to be interviewed. [↗](https://t.me/Path_Wars/107171/142849)
+- 06 Apr: Oofy asked Holis about sponsorship. [↗](https://t.me/Path_Wars/107171/142850)
 
 ### 2.2 Rec Room
 
@@ -126,7 +128,7 @@ flowchart TD
 
 **Events**
 
-- 06 Apr: Ooofy sent a long-range distress call. [↗](https://t.me/Path_Wars/107171/142873)
+- 06 Apr: Oofy sent a long-range distress call. [↗](https://t.me/Path_Wars/107171/142873)
 - 06 Apr: A hostile ship hit The Stargazer. [↗](https://t.me/Path_Wars/107171/142877)
 - 06 Apr: Four pirates burst into the rec room and demanded passage to the pods. [↗](https://t.me/Path_Wars/107171/142882)
 - 19 Apr: Damon blasted the head off a Nova Pirate. [↗](https://t.me/Path_Wars/107171/146030)

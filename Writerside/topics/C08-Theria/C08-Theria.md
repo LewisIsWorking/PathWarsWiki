@@ -9,11 +9,11 @@
 >> - **GM**: Tyler Link
 >> - **System**: PF2e
 >> - **Format**: Play-by-Post on Telegram
->> - **Status**: Active
+>> - **Status**: Dormant since 2026-05-05 (last GM post); last player post 2026-08-25.
 
 ## The Party
 
->> - **Heron** (played by Carnon)
+>> - **Heron** (played by Oscar)
 >> - **Bereket Sisay** (played by Bruce / Ravnos1)
 >> - **Húxiān** (played by Cannon McMahon), joined Chapter 10
 >> - **Quacksalver** (played by Chase Darkthorne), joined Chapter 9
@@ -41,4 +41,4 @@
 >> 17. [The Burning Village](Theria-Ch17-The-Burning-Village.md): two waves of orc raiders, finding Wrenwick and Samara.
 >> 18. [The Cleansing Flame](Theria-Ch18-The-Cleansing-Flame.md): a funeral pyre, a white plume on the horizon.
 >> 19. [The Orchard Village](Theria-Ch19-The-Orchard-Village.md): meeting the old man and Dura.
->> 20. [The Defense Plan](Theria-Ch20-The-Defense-Plan.md): preparation for the raid. *(in progress)*
+>> 20. [The Defense Plan](Theria-Ch20-The-Defense-Plan.md): preparation for the raid. The raid has not been played.

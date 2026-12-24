@@ -4,7 +4,7 @@
 
 ### The Campaign
 
-Doomsday Fun-time began in 2018 and has run for over 266 sessions, making it the longest-running campaign in the Path Wars universe. 
+Doomsday Fun-time began in 2018, making it the longest-running campaign in the Path Wars universe. 
 
 Set primarily in 4710 AR, the campaign follows a party of heroes based out of Sandpoint and Magnimar as they uncover an apocalyptic conspiracy threatening to bring about the end of the world itself. 
 
@@ -13,6 +13,12 @@ What started as local adventures dealing with goblins and ancient ruins has evol
 The campaign is divided into two major parts: Part 1 (Sessions 1-127) established the foundation through six major story arcs, while Part 2 (Session 128 onward) saw a campaign restart with an almost entirely new party-only Cardigan continues from the original group. 
 
 The new heroes inherited the "Heroes of Magnimar" mantle and escalated the stakes to cosmic proportions.
+
+> Current status (2026-12-07).
+>> - This page tells the story through Session 266. The historical sections below are not the live table.
+>> - Current play: Day 4/30, 23:15, in the dungeon under Greywall Prison near Raven Grow. The party is in the "Chopper!" encounter, Round 1.
+>> - Current party: Selenor, Allisee, Carnon, Melody, Cardigan and Vladimir (player binding unconfirmed). Katmidlar is not in the current encounter.
+>> - Later sessions and current levels are on the C01 timeline and the Foundry sheets; this page's Session 266 numbers are historical.
 
 ---
 
@@ -405,7 +411,9 @@ At the Cathedral of Abadar, the party agreed to wait until more members can cast
 
 ### The Heroes
 
-#### Current Party (Session 266)
+#### Party at Session 266 (historical)
+
+> This roster and these levels are from Session 266. They are not the current table; see the current status note at the top of this page.
 
 **Cardigan** - Cleric, Level 13 (GM-controlled)
 The sole survivor from Part 1's original party. 
@@ -438,7 +446,7 @@ Over 100+ sessions, Selenor has accumulated:
 - **History:** Survived radioactive-magical cancer (DC35), adopted Lorn (a monster Selenor used necromancy to change into a skeleton to save his soul from a dark binding), mother was Lady Andaisin
 - **Powers:** Eternal Warden abilities (harm charges, bind undead, aerial scavenger form), Chronicler lore abilities gained from Tony Spark at the Creation Forge
 
-**Current Appearance:** 
+**Appearance at Session 266:** 
 Selenor cuts a striking figure-Danufair the grey-flamed rabbit perches on one shoulder while The Blood Toad (containing the Deck of Harrowed Tales) sits on the other. Three sin shards (Pride, Greed, Lust) float around him, along with the Final Spell fragment manifesting as a butterfly. 
 
 His necrotic arm (since Session 189) and the death tattoo on his right hand mark his daemonic bargain. 
@@ -674,7 +682,7 @@ Collected cards from Amar's legacy. Each grants passive abilities and activated 
 | The Vision              | -         | Allisee       | +2 Identify Magic; master-level Recall Knowledge 1/day     |
 | The Carnival            | -         | Infinite Fang | Party-wide buff (specifics in progress)                    |
 
-The Deck of Harrowed Tales currently resides inside the blood toad on Selenor's shoulder.
+At Session 266, the Deck of Harrowed Tales resides inside the blood toad on Selenor's shoulder.
 
 #### Other Significant Items
 - **Final Spell (1/3):** Manifests as a butterfly that floats around Selenor. Obtained at the Pillars of the Sun. Nefreti Clepati at the All Seeing Eye Temple in Sothis can unlock its full potential.
@@ -692,7 +700,7 @@ The Deck of Harrowed Tales currently resides inside the blood toad on Selenor's 
 ### Active Quests
 
 #### Main Quest: The Fifth Horseman
-The doomsday of the campaign's title. The Fifth Horseman is coming, bringing the apocalypse. The Horsemen are attacking multiple worlds simultaneously. As of Session 266, the party seeks to progress with the JEWELED SAGES to unlock hidden memories and knowledge.
+The doomsday of the campaign's title. The Fifth Horseman is coming, bringing the apocalypse. The Horsemen are attacking multiple worlds simultaneously. As of Session 266 (historical), the party seeks to progress with the JEWELED SAGES to unlock hidden memories and knowledge.
 
 #### The Jeweled Ritual
 Amenopheus of the Jewelled Sages requires help completing the "One Thousand Steps" ritual to restore lost memories. 
@@ -793,7 +801,7 @@ Selenor's contract with Death was retroactively signed during Crimson Throne eve
 
 ---
 
-### Current Status (Session 266)
+### Status at Session 266 (historical)
 
 **Date:** Rova 10th, 4710 AR (evening)
 **Location:** Cathedral of Abadar, Magnimar

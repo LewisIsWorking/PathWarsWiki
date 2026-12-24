@@ -3,6 +3,10 @@
 - It was originally intended to be a 1 Player to 1 GM campaign.
 - It is now a 6-player play by post.
 
+> Current status (2026-12-07).
+>> - Upstairs in the Minkaian Trade House, Dockway, Magnimar. Rekarek the kobold holds the top of the stairs with a pick and crossbows aimed down at the squad.
+>> - The hostages are above. Doopa drank Nadya's vial and fled around a corner.
+
 ## What is the Magni-Guard?
 
 > The Heroes of Magnimar are the powerful heroes who deal with extreme threats...
@@ -14,9 +18,9 @@
 
 ## Progress.
 
-> Fraction completed
->> - 1/20 or 5%
->> - They have completed 1 out of 20 total items in the campaign.
+> Fraction completed (2026-12-07).
+>> - 1/20 or 5%.
+>> - Book 1 Chapter 1 is complete; Book 1 Chapter 2 is in progress.
 
 > Finished.
 >> - B1: C1.
@@ -42,7 +46,7 @@
 >> - B6: C2.
 >> - B6: C3.
 
-## Ongoing notes.
+## Location notes.
 
 > Overview.
 >> - The mayor of Magnimar has established a new elite policing division: Magni-Guard.

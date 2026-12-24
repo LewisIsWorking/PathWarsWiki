@@ -125,7 +125,7 @@ The ritual requires the following skills from different characters:
 
 Dhira explained that if the party takes over as primary casters, the difficulty increases but the timeframe shortens considerably.
 
-### Current Status
+### Status at This Point
 
 The party is deciding. Responses so far:
 - Kieran agrees with Ademe but wants to find a way to help both.

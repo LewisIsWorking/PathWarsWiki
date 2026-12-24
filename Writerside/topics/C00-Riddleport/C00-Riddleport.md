@@ -1,8 +1,13 @@
-# C01-Riddleport
+# C00 Riddleport
 
 > Current level: Level 2.
 
-> Main characters.
+> Current arc (2026-12-07).
+>> - Tournament night at the Silver Succubi. The party is inside the Kiss the Succubus tournament on soul contracts.
+>> - A one-eyed woman and 4 players are watching the room. Jorrik warned Max and tapped toward the back door.
+>> - Current roster: Max (@Caecgirl), Rax (@RyoYamakawa), Rin (@altan19931993), Necrila (@Nemesiux); Ryder, Anxious and Filiaur are also in the arc.
+
+> Temple-arc characters (2025-09-10).
 >> - Cardigan Green. Dragon Blooded Gnome, Eldamon trainer & dragon blessed sorcerer.
 >> - Lenma Moonshine. Winter Cat-folk, Monk & Chalice Thaumaturge.
 >> - Necrila. Human nephilim, Fighter & justice champion.

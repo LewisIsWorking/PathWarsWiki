@@ -1,4 +1,4 @@
-# C09-Arctus
+# C09-Arktos
 
 > Campaign: C09 Metal City Stargazers.
 >> - Player: @StorybookRhizome.
@@ -6,8 +6,8 @@
 
 ## Background
 
-Arctus is a tinkerer, scientist, and self-described engineer.
-Arctus floats rather than walks.
+Arktos is a tinkerer, scientist, and self-described engineer.
+Arktos floats rather than walks.
 Analytical, dry wit, impatient when progress stalls.
 Has a personal lab (confirmed to exist on the Stargazer).
 Accompanied by a robot dog called LUKA.
@@ -15,12 +15,12 @@ Accompanied by a robot dog called LUKA.
 ## Key Moments
 
 > The Scream.
->> - Arctus was knocked unconscious along with the rest of the crew.
+>> - Arktos was knocked unconscious along with the rest of the crew.
 >> - Woke in the brig concerned about the state of their tools.
 
-> Ooofy.
->> - Arctus expressed interest in "picking Ooofy's circuits" about engineering matters.
->> - Ooofy responded with hope: "Later. Yes. Later."
+> Oofy.
+>> - Arktos expressed interest in "picking Oofy's circuits" about engineering matters.
+>> - Oofy responded with hope: "Later. Yes. Later."
 
 > Bones Analysis (Crafting 22, Critical Success).
 >> - Confirmed the red substance is biological matter in arrested polymorphic transmutation.

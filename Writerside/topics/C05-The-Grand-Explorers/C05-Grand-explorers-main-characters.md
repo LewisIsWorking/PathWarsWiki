@@ -1,6 +1,7 @@
 # C5~Grand-explorers-main-characters
 
-Start typing here...
+> Current party (2026-12-07): Alitheia, Twilight, Cyrus, Rubel, Aekold, Anaiel (GM NPC). See the campaign page for players.
+> The sheet below is Aekold's original level 1 build, kept as a historical record. Current levels are on the Foundry sheets.
 
 ## Aekold BlackSteel
 

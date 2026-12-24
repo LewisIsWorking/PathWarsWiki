@@ -22,7 +22,7 @@ When the party entered the city, they found:
 
 ---
 
-## Current Encounter: The Irate Dinosaur
+## Encounter at This Point: The Irate Dinosaur
 
 **Location:** Wide merchant street
 
