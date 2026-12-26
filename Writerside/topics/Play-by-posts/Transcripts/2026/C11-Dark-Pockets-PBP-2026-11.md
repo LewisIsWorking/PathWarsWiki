@@ -121,3 +121,119 @@ Will you craft before we go, or are you ready to ssstep through?"
 *@NitNatty*
 *@cmavb*
 *@JackGrah*
+
+### 📅 Friday, Nov 13
+
+**Path Wars** *(GM)* · 02:52 · [↗](https://t.me/Path_Wars/1242/3301)
+*@NitNatty*
+*@cmavb*
+*@JackGrah*
+
+Tal'Lysae drifts between you and the gateway, and the shapes inside her turn to face each of you in turn:
+
+"Remember why we came, little onesss.
+
+The Baron made his deals, and the town paid for them.
+
+Feyre'sss hours were taken too."
+
+**Path Wars** *(GM)* · 02:52 · [↗](https://t.me/Path_Wars/1242/3302)
+Tal'Lysae:
+
+"Whatever isss behind thisss gateway, we end it.
+
+And then we come back out."
+
+**Path Wars** *(GM)* · 02:52 · [↗](https://t.me/Path_Wars/1242/3303)
+The Grief Glass pulses in its slot.
+
+Beside Nariya, the Shadow Dagger's edge catches no light at all.
+
+## Week 47 (Nov 16–Nov 22)
+
+### 📅 Tuesday, Nov 17
+
+**Path Wars** *(GM)* · 18:49 · [↗](https://t.me/Path_Wars/1242/3311)
+@NitNatty @cmavb @JackGrah
+
+Quick check, can we carry on with the gateway here in PbP?
+
+I would love to do another live session...
+
+## Week 48 (Nov 23–Nov 29)
+
+### 📅 Monday, Nov 23
+
+**Path Wars** *(GM)* · 01:30 · [↗](https://t.me/Path_Wars/1242/3321)
+*@NitNatty*
+*@cmavb*
+*@JackGrah*
+
+The basement of Baron Steven's manor is colder than it should be.
+
+Old wine racks line the walls, most of them empty. Your candles gutter in a draught that comes from nowhere.
+
+At the far end stands the gateway, the Grief Glass set into its broken slot.
+
+**Path Wars** *(GM)* · 01:32 · [↗](https://t.me/Path_Wars/1242/3322)
+Far above you, a dozen floors and more of stone away, the manor carries on without you.
+
+Somewhere up there, the Baron sits in his study with the door shut. His wife puts their son to bed.
+
+Down here, none of it reaches you. Only the draught, and your own breathing.
+
+**Path Wars** *(GM)* · 01:33 · [↗](https://t.me/Path_Wars/1242/3323)
+Beyond the manor walls, night has come to River Way.
+
+Doors are barred early now. 
+
+Behind them, people cough: the thick, wet cough of tallowthroat.
+
+Fresh notices are nailed up in the square. 
+
+More names.
+*(edited)*
+
+### 📅 Monday, Nov 23
+
+**Path Wars** *(GM)* · 01:41 · [↗](https://t.me/Path_Wars/1242/3324)
+In the fetchling quarter, the everburning lamps are turned off.
+
+The town blames the fetchlings for the sickness. The fetchlings keep to the dark.
+
+On the richer streets, every everburning lamp is turned on, and stays on all night.
+
+**Path Wars** *(GM)* · 01:42 · [↗](https://t.me/Path_Wars/1242/3325)
+Down here, the Grief Glass pulses in its slot, slow as a heartbeat.
+
+Tal'Lysae:
+
+"Every night we wait, the town losssesss another name.
+
+Whatever feedsss on River Way isss on the other ssside."
+
+### 📅 Sunday, Nov 29
+
+**Path Wars** *(GM)* · 05:56 · [↗](https://t.me/Path_Wars/1242/3331)
+*@NitNatty*
+*@cmavb*
+*@JackGrah*
+
+The gateway is ready whenever you are...
+
+If you want to go through here in PbP, reply with what your character does first, and we'll carry on from there.
+
+If you would rather play it live, tell me a night that suits you, and the next session we can open the session by going through the Dark Pocket Portal to the other side.
+
+
+---
+
+## 📊 Month Summary
+
+- **Total messages:** 21 (21 GM, 0 player)
+- **Unique posters:** 1
+- **Active days:** 7/30
+- **Words written:** ~716
+
+**Most active:**
+- Path Wars: 21 messages
