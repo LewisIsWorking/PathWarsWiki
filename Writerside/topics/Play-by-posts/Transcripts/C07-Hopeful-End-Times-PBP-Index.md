@@ -5,11 +5,12 @@
 {#generated-banner}
 
 
-**26 month(s)**, **2,303 messages** archived by the PathWarsNudge bot.
+**27 month(s)**, **2,349 messages** archived by the PathWarsNudge bot.
 
 | Month | Messages | Dates covered | Voices |
 |---|---:|---|---|
-| [Nov 2026](C07-Hopeful-End-Times-PBP-2026-11.md) | 10 | 2026-11-03 → 2026-11-07 | Path Wars, Terra |
+| [Dec 2026](C07-Hopeful-End-Times-PBP-2026-12.md) | 19 | 2026-12-01 → 2026-12-11 | Path Wars, Terra, Salaezar, Felix Cited… |
+| [Nov 2026](C07-Hopeful-End-Times-PBP-2026-11.md) | 37 | 2026-11-03 → 2026-11-30 | Path Wars, Terra, Anthony NegetZ, Ryo Yamakawa… |
 | [Oct 2026](C07-Hopeful-End-Times-PBP-2026-10.md) | 16 | 2026-10-01 → 2026-10-20 | Path Wars, Terra, Anthony NegetZ, Horia Constantinescu |
 | [Sep 2026](C07-Hopeful-End-Times-PBP-2026-09.md) | 69 | 2026-09-01 → 2026-09-27 | Anthony NegetZ, Terra, Path Wars, Ryo Yamakawa |
 | [Aug 2026](C07-Hopeful-End-Times-PBP-2026-08.md) | 180 | 2026-08-05 → 2026-08-31 | Anthony NegetZ, Terra, Path Wars, Horia Constantinescu… |
