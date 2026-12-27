@@ -9,11 +9,33 @@ Focus spell
 
 The spell has the effect of an Aerial Form of the same level except the appearance of the bird is that of a scavenger bird.
 
-## Bleeding harm.
+## Blood Shackle.
 
-When you cast harm on 1 or more living creatures, you can give up some of the damage dice. For every 2 dice you give up, the harm also deals 1d10 persistent bleed damage.
+When you cast harm, you can give up some of the damage dice. For every 2 dice you give up, the harm also deals 1d10 persistent bleed damage.
 
-Example: an 8d10 harm can become 4d10 void damage and 2d10 persistent bleed damage.
+The bleed follows the normal bleed rules. It works on living creatures that need blood, and on undead that can bleed, such as vampires. It does nothing to creatures that have no blood or are immune to bleed, such as skeletons and ghosts.
+
+You can target an unwilling undead with this. It takes only the bleed, and the harm doesn't heal it.
+
+The bleed uses the same Fortitude save as the harm: none on a critical success, half on a success, full on a failure, double on a critical failure.
+
+### Blood Tether.
+
+While a creature is bleeding from this, a stream of blood called a Blood Tether joins it to you.
+
+- Range: up to 1,000 ft (300 m). Past that, the Blood Tether snaps.
+- Tracking: when you use the Blood Tether to Track the bleeding creature, you automatically succeed.
+- It works both ways: the bleeding creature always knows where you are, and anyone who can see the Blood Tether can follow it to you.
+- You can end the bleed as a free action on your turn.
+- The Blood Tether can't be cut, and it doesn't hold either of you in place. It vanishes when the bleed ends.
+
+### Examples.
+
+- Against a bandit, an 8d10 harm can become 4d10 void damage and 2d10 persistent bleed damage.
+- Against a vampire, give up all 8 dice for 4d10 persistent bleed damage.
+- Against a skeleton, the bleed does nothing and no Blood Tether forms.
+- The bleeding bandit runs and hides. You follow the Blood Tether straight to the hiding place, with no roll.
+- The bleeding bandit surrenders, so you end the bleed on your turn.
 
 ## Bind the undead.
 Uses 1 harm.
@@ -79,3 +101,12 @@ If you know the target's given name or true name, the degree of success on its s
 >> - Cost: new. Every 2 damage dice you give up become 1d10 persistent bleed damage. Before, the page only said the damage could change to bleed.
 >> - Target: new. It only works on living creatures.
 >> - Example added.
+>> - Blood Shackle: new name. It was called Bleeding harm.
+>> - Blood Shackle, target: was living creatures only, now any creature that can bleed, including some undead.
+>> - Blood Shackle, unwilling undead: new. You can target them. They take only the bleed and aren't healed.
+>> - Blood Shackle, save: new. The bleed uses the harm's Fortitude save.
+>> - Blood Tether: new. A stream of blood joins you to each creature bleeding from Blood Shackle, up to 1,000 ft (300 m).
+>> - Blood Tether, tracking: new. You automatically succeed when you use it to Track the bleeding creature.
+>> - Blood Tether, drawback: new. The bleeding creature always knows where you are, and anyone who can see the Blood Tether can follow it to you.
+>> - Blood Tether, ending the bleed: new. You can end the bleed as a free action on your turn.
+>> - Blood Shackle, examples: was 1, now 5.
