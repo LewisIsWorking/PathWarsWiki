@@ -9,8 +9,11 @@ Focus spell
 
 The spell has the effect of an Aerial Form of the same level except the appearance of the bird is that of a scavenger bird.
 
-## Bleeding harm
-The eternal warden can change his harm damage to be bleed damage (persistent?)
+## Bleeding harm.
+
+When you cast harm on 1 or more living creatures, you can give up some of the damage dice. For every 2 dice you give up, the harm also deals 1d10 persistent bleed damage.
+
+Example: an 8d10 harm can become 4d10 void damage and 2d10 persistent bleed damage.
 
 ## Bind the undead.
 Uses 1 harm.
@@ -71,3 +74,8 @@ If you know the target's given name or true name, the degree of success on its s
 >> - Flat-footed is now called off-guard. The effect is the same.
 >> - Name rule: now needs the target's given name or true name. Titles and nicknames don't count.
 >> - Not changed: 1 charge of harm, spell 4, the Will save, the -2 circumstance penalty, and 1 round, 1 minute or 10 minutes.
+>> - Bleeding harm: rewritten. The page didn't say how much bleed it deals, or whether the bleed is persistent.
+>> - Bleed: it is persistent bleed damage.
+>> - Cost: new. Every 2 damage dice you give up become 1d10 persistent bleed damage. Before, the page only said the damage could change to bleed.
+>> - Target: new. It only works on living creatures.
+>> - Example added.
