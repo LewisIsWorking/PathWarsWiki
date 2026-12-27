@@ -39,41 +39,35 @@ Like 1 diplomacy chance.
 
 USES 1 CHARGE OF HARM.
 
-Nightmare
-Spell 4
-Concentrate
-Divine
-Exploration
-Illusion
-Manipulate
-Mental
-Cast 10 minutes.
+Spell 4  
+Traits: Concentrate, Divine, Illusion, Manipulate, Mental  
+Cast: 3 actions  
+Requirements: You are not blinded or dazzled.  
+Target: 1 creature you can see, that is not concealed or invisible to you  
+Defense: Will  
+Duration: varies
 
-Range planetary; Targets 1 creature you know by name
-Defense = Will; 
-Duration = 1 day.
+The target experiences waking nightmares. The target is off-guard and takes a -2 circumstance penalty to attacks, checks and saves.
 
-You send disturbing nightmares to your target. 
+Critical Success: The target is unaffected and is temporarily immune for 1 week.  
+Success: 1 round.  
+Failure: 1 minute.  
+Critical Failure: 10 minutes.
 
-The next time the target falls asleep, it must attempt a Will save. 
+If you know the target's given name or true name, the degree of success on its save is one worse than the result of its roll. Titles and nicknames don't count.
 
-If you know the target only by name and have never met them, the target gets a +4 circumstance bonus to the Will save.
+## Change log.
 
-The target experiences waking nightmares.
-
-They get the flat-footed condition.
-
-They get a –2 circumstance penalty on attacks, checks and saves for:
-- 1 round on a successful save.
-- 1 minute on a failure.
-- 10 minutes on a critical failure.
-
-If you know the target's name, the degree of success on its save is one worse than the result of its roll.
-
-Critical Success The target suffers no adverse effects and is temporarily immune for 1 week.
-
-Success The target experiences the nightmares but suffers no adverse effects other than unpleasant memories.
-
-Failure The target experiences the nightmares and awakens.
-
-Critical Failure The target experiences the nightmares, awakens Fatigued, and is until it is no longer Fatigued.
+> 27/12/2026.
+>> - Void Nightmare: rewritten. The page mixed the normal Nightmare spell with the Eternal Warden's version. Only the warden's version is left.
+>> - Cast: was 10 minutes, now 3 actions, so it can be used in combat.
+>> - Traits: Exploration removed.
+>> - Requirements: new. You can't cast it while blinded or dazzled.
+>> - Range: was planetary, now removed. The spell works on sight instead.
+>> - Target: was 1 creature you know by name, now 1 creature you can see, that is not concealed or invisible to you.
+>> - Duration: was 1 day, now varies with the save.
+>> - Removed: the save when the target next falls asleep, and the +4 bonus to the save if you have never met the target.
+>> - Removed: the second list of save results, including fatigued on a critical failure. It contradicted the first list.
+>> - Flat-footed is now called off-guard. The effect is the same.
+>> - Name rule: now needs the target's given name or true name. Titles and nicknames don't count.
+>> - Not changed: 1 charge of harm, spell 4, the Will save, the -2 circumstance penalty, and 1 round, 1 minute or 10 minutes.
