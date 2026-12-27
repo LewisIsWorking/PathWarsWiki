@@ -87,7 +87,7 @@ Target: 1 creature you can see, that is not concealed or invisible to you
 Defense: Will  
 Duration: varies
 
-The target experiences waking nightmares. The target is off-guard and takes a -2 circumstance penalty to attacks, checks and saves.
+The target experiences waking nightmares. The target is off-guard and takes a -2 status penalty to attacks, checks and saves.
 
 Critical Success: The target is unaffected and is temporarily immune for 1 week.  
 Success: 1 round.  
@@ -144,3 +144,4 @@ While the nightmare lasts, the target hears a warden's footsteps and jangling ke
 >> - Quotes: new, for Void Embers, Gallows Crow, Grave Sentence, Prison Parley and Void Nightmare.
 >> - Void Nightmare, drawback: new. While it lasts, the target has an imprecise sense of you within 1,000 ft (300 m), the same range as the Blood Tether. You can be hidden from the target, but not undetected.
 >> - Void Nightmare, examples: new. There are 5.
+>> - Void Nightmare, penalty: was a -2 circumstance penalty, now a -2 status penalty. It no longer stacks with other status penalties, such as frightened.
