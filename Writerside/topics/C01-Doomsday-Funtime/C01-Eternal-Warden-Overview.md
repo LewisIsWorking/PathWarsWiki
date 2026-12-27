@@ -1,10 +1,16 @@
 # C1~Eternal-warden-overview
 
-## Harm charges
-The eternal warden receives charges of harm similarly to a cleric's divine font.
-The charges are equal to the warden's highest rank of spell slot (similarly to a staff?).
+## Void Embers.
 
-## Aerial form (Scavenger bird).
+> "Every soul I lock away leaves an ember. I have never let one go to waste..."
+
+Void Embers are the eternal warden's charges of harm. The warden receives them similarly to a cleric's divine font.
+The Void Embers are equal to the warden's highest rank of spell slot (similarly to a staff?).
+
+## Gallows Crow.
+
+> "The gallows feed many wings. Tonight they carry mine..."
+
 Focus spell
 
 The spell has the effect of an Aerial Form of the same level except the appearance of the bird is that of a scavenger bird.
@@ -39,8 +45,11 @@ While a creature is bleeding from this, a stream of blood called a Blood Tether 
 - The bleeding bandit runs and hides. You follow the Blood Tether straight to the hiding place, with no roll.
 - The bleeding bandit surrenders, so you end the bleed on your turn.
 
-## Bind the undead.
-Uses 1 harm.
+## Grave Sentence.
+
+> "Death was not your release. It was only your transfer to me..."
+
+Uses 1 Void Ember.
 
 Will Save.
 
@@ -56,7 +65,9 @@ Fail = 10 minutes of control.
 
 Critical Failure = 24 hours of control.
 
-## Diplomat of the grave.
+## Prison Parley.
+
+> "Speak, dead one. Even the condemned are owed a hearing..."
 
 +2 Circumstance bonus to diplomacy against undead.
 Undead will generally give the eternal warden a chance to reason with them.
@@ -64,7 +75,9 @@ Like 1 diplomacy chance.
 
 ## Void Nightmare.
 
-USES 1 CHARGE OF HARM.
+> "Close your eyes or keep them open. The cell is the same either way..."
+
+USES 1 VOID EMBER.
 
 Spell 4  
 Traits: Concentrate, Divine, Illusion, Manipulate, Mental  
@@ -114,3 +127,8 @@ If you know the target's given name or true name, the degree of success on its s
 >> - Blood Shackle, examples: was 1, now 5.
 >> - Blood Shackle, quote: new.
 >> - Blood Tether, range: past 1,000 ft (300 m) the bleed now ends too. Before, the page only said the Blood Tether snaps.
+>> - Void Embers: new name. They were called harm charges. Void Nightmare and Grave Sentence now say they use 1 Void Ember. The cost is the same.
+>> - Gallows Crow: new name. It was called Aerial form (Scavenger bird). The rules are the same.
+>> - Grave Sentence: new name. It was called Bind the undead. The rules are the same.
+>> - Prison Parley: new name. It was called Diplomat of the grave. The rules are the same.
+>> - Quotes: new, for Void Embers, Gallows Crow, Grave Sentence, Prison Parley and Void Nightmare.
