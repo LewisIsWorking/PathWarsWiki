@@ -11,6 +11,8 @@ The spell has the effect of an Aerial Form of the same level except the appearan
 
 ## Blood Shackle.
 
+> "You can't escape my hunger in this life, as you cannot escape the void in your next life..."
+
 When you cast harm, you can give up some of the damage dice. For every 2 dice you give up, the harm also deals 1d10 persistent bleed damage.
 
 The bleed follows the normal bleed rules. It works on living creatures that need blood, and on undead that can bleed, such as vampires. It does nothing to creatures that have no blood or are immune to bleed, such as skeletons and ghosts.
@@ -110,3 +112,4 @@ If you know the target's given name or true name, the degree of success on its s
 >> - Blood Tether, drawback: new. The bleeding creature always knows where you are, and anyone who can see the Blood Tether can follow it to you.
 >> - Blood Tether, ending the bleed: new. You can end the bleed as a free action on your turn.
 >> - Blood Shackle, examples: was 1, now 5.
+>> - Blood Shackle, quote: new.
