@@ -25,7 +25,7 @@ The bleed uses the same Fortitude save as the harm: none on a critical success, 
 
 While a creature is bleeding from this, a stream of blood called a Blood Tether joins it to you.
 
-- Range: up to 1,000 ft (300 m). Past that, the Blood Tether snaps.
+- Range: up to 1,000 ft (300 m). If you and the bleeding creature are ever farther apart than that, the Blood Tether snaps and the bleed ends.
 - Tracking: when you use the Blood Tether to Track the bleeding creature, you automatically succeed.
 - It works both ways: the bleeding creature always knows where you are, and anyone who can see the Blood Tether can follow it to you.
 - You can end the bleed as a free action on your turn.
@@ -113,3 +113,4 @@ If you know the target's given name or true name, the degree of success on its s
 >> - Blood Tether, ending the bleed: new. You can end the bleed as a free action on your turn.
 >> - Blood Shackle, examples: was 1, now 5.
 >> - Blood Shackle, quote: new.
+>> - Blood Tether, range: past 1,000 ft (300 m) the bleed now ends too. Before, the page only said the Blood Tether snaps.
