@@ -4,20 +4,20 @@ name: Sync HP and Stamina logs
 #
 # Lewis, 2026-10-17: "Tongs should record all HP and stamina changes, with
 # dates and reasons." Tongs Browser posts each change on a player character
-# to the server, and GET api/pathwars/campaigns/<code>/hp-history returns them.
+# to the server, and GET api/pathwars/campaigns/<code>/hp-history returns them
+# with no credentials, so this PULLS and needs no secret. It writes only to
+# its own repository, with the built-in GITHUB_TOKEN.
 #
-# PAUSED 2026-12-31: the hourly timer is off. Lewis ruled on 2026-11-12 that
-# HP history is players only, so since 2026-11-25 the server answers 401 to
-# this signed-out read and every run failed. This wiki is public, so signing
-# in would publish what that ruling closed. To resume, settle that first,
-# give the read a sign-in, and put the schedule back under "on:":
-#   schedule:
-#     - cron: '35 * * * *'   # hourly
+# Lewis, 2026-12-31: the HP history is public again, on this wiki. From
+# 2026-11-25 it was players only on the server, so every run got a 401.
 #
 # The server is the source of truth. Every <code>-HP-And-Stamina-Log.md,
 # topics/HP-And-Stamina-Logs/ and hp-logs.tree are generated and overwritten.
 
 on:
+  schedule:
+    # Hourly: a disputed HP drop is asked about during the game, not days later.
+    - cron: '35 * * * *'
   workflow_dispatch:
 
 concurrency:
