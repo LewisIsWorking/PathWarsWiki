@@ -11,6 +11,9 @@
 >> - Ancestry Paragon.
 >> - Free Archetype (from level 2).
 >> - Skill Paragon (confirmed for World #2 campaigns).
+>> - Stamina (no-limit version). Take a Breather and Rally don't cost a Resolve Point.
+>> - Two free bonus feats that come with Stamina: Encouraging Words and Steel Your Resolve.
+>> - Details, and the rules every World #2 campaign shares: [Official-paizo-variant-rules.md](Official-paizo-variant-rules.md)
 
 ---
 
@@ -59,3 +62,11 @@
 > Stage 2. Murder in Metal City.
 
 > Stage 3. SF2e Society scenarios.
+
+---
+
+## Change log.
+
+> 31/12/2026.
+>> - Variant Rules: added Stamina (no-limit version) and its two free feats. Metal City already used them, but this page didn't say so.
+>> - Variant Rules: added a link to the variant rules page.
