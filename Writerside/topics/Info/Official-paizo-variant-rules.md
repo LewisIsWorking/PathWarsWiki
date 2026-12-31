@@ -59,6 +59,10 @@ Format = Rule Name - Sub-Rule - Status - Link
 - Status: Optional.
 - https://pf2easy.com/index.php?id=7744&name=Ancestry_Paragon
 
+## Feats and Features = Skill Paragon
+- World 2 Status: Confirmed.
+- Source: GM Core pg. 87.
+
 ## Feats and Features = Simplified Ancestries
 - Status: Optional
 - https://pf2easy.com/index.php?id=7747&name=Simplified_Ancestries
@@ -102,3 +106,8 @@ Format = Rule Name - Sub-Rule - Status - Link
 ## Hero Point Deck
 - Status: Required.
 This is done via the foundry character sheet interface, where you can draw and trade cards.
+
+## Change log.
+
+> 31/12/2026.
+>> - Added Skill Paragon. It was already confirmed for World #2 campaigns on the Metal City page, but was missing here.
