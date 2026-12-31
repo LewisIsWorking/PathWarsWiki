@@ -4,7 +4,11 @@ name: Checks
 # silently stopping the twice-daily transcript and hourly HP syncs. Every
 # sync test and the em-dash guard run over the whole scripts tree.
 on:
+  # ready_for_review is not a default type. auto-merge-own-prs.yml merges when
+  # Checks finishes on a PR that is not a draft, and its own ready_for_review
+  # trigger fails at startup, so a draft marked ready was never merged.
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
   push:
     branches: [main]
 
