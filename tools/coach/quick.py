@@ -7,7 +7,7 @@ Built to answer in seconds while the Master Duel timer runs. Run through ./quick
        --field "Rikka Princess"         cards already on your field
        --droll / --darklaw / --cactus   situation flags (shown against each line's conditions)
        --late   late game: allow lines that assume cards already gone from the Deck (deckGone)
-       --deck RikkaM1                   default PredaRikka
+       --deck RikkaM1                   default PredaRikkaRD (29 Dec 2026)
   ./quick check my_line.cue           check one pasted line (file, or - for stdin); prints it ready to send
   ./quick show "Line C"               print a saved line's steps (any part of its name)
   ./quick card bp "dark law"          card text, offline from the cache (short names work)
@@ -132,7 +132,7 @@ def known_names():
         names = set()
         for f in ("cards.cue", "decks.cue"):
             names |= set(re.findall(r'^\s*"((?:[^"\\]|\\.)+)":\s*[{0-9]', open(os.path.join(LC, f)).read(), re.M))
-        names = {n.replace('\\"', '"') for n in names} - {"PredaRikka", "PredaRikka (Dancepione)", "RikkaM1"}
+        names = {n.replace('\\"', '"') for n in names} - {"PredaRikkaRD", "PredaRikka", "PredaRikka (Dancepione)", "RikkaM1"}
         opp = os.path.join(HERE, "opponents.txt")
         if os.path.exists(opp):
             names |= {l.strip() for l in open(opp) if l.strip() and not l.startswith("#")}
@@ -324,7 +324,7 @@ def recheck(lines_by_name, deck):
 
 def cmd_find(argv):
     rest, flags, opts = parse_flags(argv, {"--droll", "--darklaw", "--cactus", "--late", "--all"}, {"--field", "--deck"})
-    deck = opts.get("--deck", ["PredaRikka"])[0]
+    deck = opts.get("--deck", ["PredaRikkaRD"])[0]
     hand, errs = {}, []
     for a in split_cards(rest):
         n, err = resolve(a)
@@ -489,7 +489,7 @@ def cmd_card(argv):
 
 def all_card_names():
     names = set(re.findall(r'^\s*"((?:[^"\\]|\\.)+)":\s*[{0-9]', open(os.path.join(LC, "cards.cue")).read() + open(os.path.join(LC, "decks.cue")).read(), re.M))
-    names = {n.replace('\\"', '"') for n in names} - {"PredaRikka", "PredaRikka (Dancepione)", "RikkaM1"}
+    names = {n.replace('\\"', '"') for n in names} - {"PredaRikkaRD", "PredaRikka", "PredaRikka (Dancepione)", "RikkaM1"}
     opp = os.path.join(HERE, "opponents.txt")
     names |= {l.strip() for l in open(opp) if l.strip() and not l.startswith("#")}
     return sorted(names)

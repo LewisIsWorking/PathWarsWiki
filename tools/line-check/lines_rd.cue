@@ -1,0 +1,152 @@
+package lines
+
+import "list"
+
+// Lines for PredaRikkaRD (29 Dec 2026 list: no Cactus Bouncer, Fusion Substitute in). All from card text, 2 Jan 2027.
+
+_subHalf: [
+	{card: "Predaplant Longinephila", action: "normal_summon", zone: "hand"},
+	{card: "Predaplant Longinephila", action: "effect", effect: "search", fromDeck: ["Predaprimitive"]},
+	{card: "Predaprimitive", action: "activate", zone: "hand", effect: "activate", lock: "plant_or_dragon", fromDeck: ["Predaplant Byblisp", "Instant Fusion"]},
+	{card: "Predaplant Byblisp", action: "effect", zone: "gy", effect: "search", fromDeck: ["Predaplant Lilizard"]},
+	{card: "Predaplant Lilizard", action: "special_summon", zone: "hand", effect: "summon_self", fromDeck: ["Fusion Substitute"], note: "add Fusion Substitute (it counts as Polymerization)"},
+	{card: "Instant Fusion", action: "activate", zone: "hand", effect: "activate", summons: "Predaplant Ambulomelides", note: "pay 1000 LP"},
+	{card: "Predaplant Ambulomelides", action: "effect", effect: "search", fromDeck: ["Predaprimitive"], note: "spare for next turn"},
+	{card: "Fusion Substitute", action: "activate", zone: "hand", effect: "activate", consumes: ["Predaplant Ambulomelides", "Predaplant Lilizard"], summons: "Predaplant Dragostapelia", note: "put Dragostapelia in the Extra Monster Zone"},
+]
+
+lines: "RD 1st: Longinephila + Black Princess (Fusion Substitute)": {
+	source: "Claude, 2 Jan 2027, sample hand from Lewis's deck view, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Predaplant Longinephila", "Rikka Black Princess"]
+	steps: list.Concat([_subHalf, [
+		{card: "Rikka Black Princess", action: "special_summon", zone: "hand", effect: "summon_self", lock: "plant"},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", consumes: ["Predaplant Longinephila"], summons: "Mudan the Rikka Fairy", fromDeck: ["Mudan the Rikka Fairy"]},
+	], [for s in _rikkaTail if s.card != "Sacred Tree Beast, Hyperyton" {s}], [
+		{card: "Fusion Substitute", action: "effect", zone: "gy", effect: "recycle", note: "banish it, return Ambulomelides from the GY to the Extra Deck, draw 1"},
+		{card: "Sacred Tree Beast, Hyperyton", action: "effect", effect: "attach", note: "chain to Fusion Substitute: attach a Spell from the GY (Predaprimitive)"},
+	]])
+	end: {mmz: _tailEnd, emz: ["Predaplant Dragostapelia"]}
+}
+
+// Predaprimitive / Instant Fusion alone: the old proven ending needed Cactus. The Normal Summon is now free for
+// Longinephila, which leads into F4's Jasmine ending.
+_f4End: list.Concat([[
+	{card: "Predaplant Ambulomelides", action: "effect", effect: "tribute", consumes: ["Predaplant Ambulomelides"], summons: "Predaplant Longinephila#2", fromDeck: ["Predaplant Longinephila"]},
+	{card: "Predaplant Bal Teah", action: "synchro", zone: "extra", consumes: ["Predaplant Longinephila#2", "Predaplant Lilizard"], note: "Extra Monster Zone"},
+	{card: "Predaplant Bal Teah", action: "effect", effect: "revive", summons: "Predaplant Lilizard"},
+	{card: "Predaplant Lilizard", action: "effect", effect: "draw"},
+	{card: "Predaplant Longinephila#2", action: "effect", zone: "gy", effect: "gy", note: "banish: Predator Counter on Bal Teah"},
+	{card: "Predaplant Byblisp", action: "special_summon", zone: "gy", effect: "revive", note: "into a zone Jasmine will point to"},
+	{card: "Aromaseraphy Jasmine", action: "link", zone: "extra", consumes: ["Predaplant Bal Teah", "Predaplant Lilizard"], note: "Extra Monster Zone"},
+	{card: "Aromaseraphy Jasmine", action: "effect", effect: "tribute", consumes: ["Predaplant Byblisp"], summons: "Rikka Black Princess", fromDeck: ["Rikka Black Princess"]},
+	{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", consumes: ["Predaplant Longinephila"], summons: "Mudan the Rikka Fairy", fromDeck: ["Mudan the Rikka Fairy"]},
+], _rikkaTail])
+
+lines: "RD 1st: Predaprimitive alone": {
+	source: "Claude, 2 Jan 2027, from card text (F4 ending, no Cactus)"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Predaprimitive"]
+	steps: list.Concat([[
+		{card: "Predaprimitive", action: "activate", zone: "hand", effect: "activate", lock: "plant_or_dragon", fromDeck: ["Predaplant Byblisp", "Instant Fusion"]},
+		{card: "Predaplant Byblisp", action: "effect", zone: "gy", effect: "search", fromDeck: ["Predaplant Lilizard"]},
+		{card: "Instant Fusion", action: "activate", zone: "hand", effect: "activate", summons: "Predaplant Ambulomelides", note: "pay 1000 LP"},
+		{card: "Predaplant Ambulomelides", action: "effect", effect: "search", fromDeck: ["Predaplant Longinephila"]},
+		{card: "Predaplant Longinephila", action: "normal_summon", zone: "hand"},
+		{card: "Predaplant Longinephila", action: "effect", effect: "search", fromDeck: ["Predaprimitive"], note: "spare for next turn"},
+		{card: "Predaplant Lilizard", action: "special_summon", zone: "hand", effect: "summon_self", fromDeck: ["Fusion Substitute"], note: "add Fusion Substitute; keep it"},
+	], _f4End])
+	end: {mmz: _tailEnd, emz: ["Aromaseraphy Jasmine"]}
+}
+
+lines: "RD 1st: Instant Fusion alone": {
+	source: "Claude, 2 Jan 2027, from card text (F4 ending, no Cactus)"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Instant Fusion"]
+	steps: list.Concat([[
+		{card: "Instant Fusion", action: "activate", zone: "hand", effect: "activate", summons: "Predaplant Ambulomelides", note: "pay 1000 LP"},
+		{card: "Predaplant Ambulomelides", action: "effect", effect: "search", fromDeck: ["Predaplant Longinephila"]},
+		{card: "Predaplant Longinephila", action: "normal_summon", zone: "hand"},
+		{card: "Predaplant Longinephila", action: "effect", effect: "search", fromDeck: ["Predaprimitive"]},
+		{card: "Predaprimitive", action: "activate", zone: "hand", effect: "activate", lock: "plant_or_dragon", fromDeck: ["Predaplant Byblisp", "Super Polymerization"], note: "add Super Poly for their turn"},
+		{card: "Predaplant Byblisp", action: "effect", zone: "gy", effect: "search", fromDeck: ["Predaplant Lilizard"]},
+		{card: "Predaplant Lilizard", action: "special_summon", zone: "hand", effect: "summon_self", fromDeck: ["Fusion Substitute"], note: "add Fusion Substitute; keep it"},
+	], _f4End])
+	end: {mmz: _tailEnd, emz: ["Aromaseraphy Jasmine"]}
+}
+
+// Fallback: Ash / Impermanence stops Longinephila (or Predaprimitive). She's still a Tribute on the field.
+lines: "RD 1st: Longinephila negated, Black Princess in hand": {
+	source: "Claude, 2 Jan 2027, F6 with Longinephila on the field"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Rikka Black Princess"]
+	startField: ["Predaplant Longinephila"]
+	steps: list.Concat([[
+		{card: "Rikka Black Princess", action: "special_summon", zone: "hand", effect: "summon_self", lock: "plant"},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", consumes: ["Predaplant Longinephila"], summons: "Mudan the Rikka Fairy", fromDeck: ["Mudan the Rikka Fairy"]},
+	], _rikkaTail])
+	end: mmz: _tailEnd
+}
+
+// 2 Jan 2027, room match vs Luke, going first: Petal, Lilizard, Glamour, Predaprimitive, Super Poly.
+_lukeHalf: [
+	{card: "Predaprimitive", action: "activate", zone: "hand", effect: "activate", lock: "plant_or_dragon", fromDeck: ["Predaplant Byblisp", "Instant Fusion"]},
+	{card: "Predaplant Byblisp", action: "effect", zone: "gy", effect: "search", fromDeck: ["Predaplant Longinephila"], note: "follow-up / Super Poly discard"},
+	{card: "Instant Fusion", action: "activate", zone: "hand", effect: "activate", summons: "Predaplant Ambulomelides", note: "pay 1000 LP"},
+	{card: "Predaplant Ambulomelides", action: "effect", effect: "search", fromDeck: ["Predaprimitive"], note: "spare for next turn"},
+	{card: "Predaplant Lilizard", action: "special_summon", zone: "hand", effect: "summon_self", fromDeck: ["Fusion Substitute"], note: "add Fusion Substitute"},
+	{card: "Fusion Substitute", action: "activate", zone: "hand", effect: "activate", consumes: ["Predaplant Ambulomelides", "Predaplant Lilizard"], summons: "Predaplant Dragostapelia", note: "Extra Monster Zone"},
+]
+_petalIn: [
+	{card: "Rikka Petal", action: "normal_summon", zone: "hand"},
+	{card: "Rikka Petal", action: "effect", effect: "take", sendsToGY: true, lock: "plant", fromDeck: ["Rikka Black Princess"], note: "send Black Princess"},
+	{card: "Rikka Black Princess", action: "special_summon", zone: "gy", effect: "summon_self", lock: "plant"},
+	{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", consumes: ["Rikka Petal"], summons: "Mudan the Rikka Fairy", fromDeck: ["Mudan the Rikka Fairy"]},
+]
+
+lines: "RD 1st: Predaprimitive + Petal + Lilizard + Glamour": {
+	source: "Claude, 2 Jan 2027, vs Luke, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Predaprimitive", "Rikka Petal", "Predaplant Lilizard", "Rikka Glamour"]
+	steps: list.Concat([_lukeHalf, _petalIn, [for s in _rikkaTail if s.card != "Sacred Tree Beast, Hyperyton" {s}], [
+		{card: "Rikka Glamour", action: "activate", zone: "hand", effect: "activate", fromDeck: ["Rikka Black Princess"], note: "no Tribute: add Black Princess #3 for next turn"},
+		{card: "Sacred Tree Beast, Hyperyton", action: "effect", effect: "attach", note: "chain to Glamour: attach Predaprimitive (Spell)"},
+		{card: "Fusion Substitute", action: "effect", zone: "gy", effect: "recycle", note: "return Ambulomelides, draw 1"},
+	]])
+	end: {mmz: _tailEnd, emz: ["Predaplant Dragostapelia"]}
+}
+
+// Droll in response to Byblisp's search: no more adds, but sends, sets and Deck summons still work.
+lines: "RD 1st: same hand, Droll after Predaprimitive": {
+	source: "Claude, 2 Jan 2027, vs Luke, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Predaprimitive", "Rikka Petal", "Predaplant Lilizard"]
+	drollFrom: 2
+	steps: [
+		{card: "Predaprimitive", action: "activate", zone: "hand", effect: "activate", lock: "plant_or_dragon", fromDeck: ["Predaplant Byblisp", "Instant Fusion"]},
+		{card: "Instant Fusion", action: "activate", zone: "hand", effect: "activate", summons: "Predaplant Ambulomelides", note: "pay 1000 LP"},
+		{card: "Predaplant Lilizard", action: "special_summon", zone: "hand", effect: "summon_self"},
+		{card: "Predaplant Ambulomelides", action: "effect", effect: "tribute", consumes: ["Predaplant Ambulomelides"], summons: "Predaplant Longinephila", fromDeck: ["Predaplant Longinephila"]},
+		{card: "Predaplant Bal Teah", action: "synchro", zone: "extra", consumes: ["Predaplant Longinephila", "Predaplant Lilizard"], note: "Extra Monster Zone"},
+		{card: "Predaplant Bal Teah", action: "effect", effect: "revive", summons: "Predaplant Lilizard"},
+		{card: "Predaplant Longinephila", action: "effect", zone: "gy", effect: "gy", note: "Predator Counter on Bal Teah"},
+		{card: "Predaplant Byblisp", action: "special_summon", zone: "gy", effect: "revive", note: "under Jasmine's arrow"},
+		{card: "Aromaseraphy Jasmine", action: "link", zone: "extra", consumes: ["Predaplant Bal Teah", "Predaplant Lilizard"], note: "Extra Monster Zone"},
+		{card: "Aromaseraphy Jasmine", action: "effect", effect: "tribute", consumes: ["Predaplant Byblisp"], summons: "Rikka Black Princess", fromDeck: ["Rikka Black Princess"]},
+		{card: "Rikka Petal", action: "normal_summon", zone: "hand"},
+		{card: "Rikka Petal", action: "effect", effect: "take", sendsToGY: true, lock: "plant", fromDeck: ["Hellebore the Rikka Fairy"], note: "send Hellebore"},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", consumes: ["Rikka Petal"], summons: "Mudan the Rikka Fairy", fromDeck: ["Mudan the Rikka Fairy"]},
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Mudan the Rikka Fairy", "Rikka Black Princess"]},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Princess"], attach: ["Rikka Princess"]},
+		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Queen Strenna"]},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
+	]
+	end: {mmz: ["Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Hellebore the Rikka Fairy"], emz: ["Aromaseraphy Jasmine"]}
+}

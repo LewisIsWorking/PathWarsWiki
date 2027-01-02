@@ -221,6 +221,16 @@ Every line here passes the line checker (`tools/line-check/lines_going2nd.cue`).
 
 Every line here passes the line checker (`tools/line-check`). Full steps on the [Rikka](Rikka.md) page. Live: `tools/coach/quick find <hand>` picks the line and prints its steps (see `tools/coach/README.md`).
 
+**Current list (PredaRikkaRD, 29 Dec 2026) has no Cactus Bouncer.** Any row below that ends on Cactus fails; use these first (steps: [Rikka](Rikka.md), "PredaRikkaRD"):
+
+| Going 1st, hand has | Line | End board | Status |
+| --- | --- | --- | --- |
+| Longinephila + Black Princess | **RD1** | Teardrop, Hyperyton (Monster + Spell), Sacred Queen Strenna, Primrose, Dragostapelia, Sheet | UNTESTED |
+| Predaprimitive | **RD2** | Teardrop, Hyperyton, Sacred Queen Strenna, Primrose, Jasmine, Sheet | UNTESTED |
+| Instant Fusion | **RD3** | As RD2, plus Super Poly in hand | UNTESTED |
+| Longinephila or Dracaena | **F4** | As RD2 | UNTESTED |
+| Petal, Glamour, Mudan, or Black Princess + a Plant | **Line 1, F5, F8, F6** | See below | Line 1 proven |
+
 **Going 1st with PredaRikka: use this block first** (full steps: [Rikka: Going first lookup table](Rikka.md); or run `quick find <hand>`). Top row that matches wins.
 
 | Going 1st, hand has | Line | End board | Status |
