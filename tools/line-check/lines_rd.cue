@@ -360,3 +360,39 @@ lines: "RD 1st: Moonlit Waters alone (no Cactus)": {
 	]
 	end: {mmz: ["Sacred Tree Beast, Hyperyton", "Teardrop the Rikka Queen"], emz: ["Rikka Sacred Queen Strenna"]}
 }
+
+// 2 Jan 2027 vs Natasha, turn 2. On their turn Droll + Primrose (chained to their own Tribute) put Hellebore out, and
+// Primrose + Hellebore made Teardrop (in a MAIN zone, so Jasmine can have the Extra Monster Zone). Hellebore was detached.
+lines: "Natasha turn 2: Ophrys + Lilizard with Teardrop already out, lethal into an open field": {
+	source: "Claude, 2 Jan 2027, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Predaplant Ophrys Scorpio", "Predaplant Lilizard"]
+	deckGone: {"Primrose the Rikka Fairy Duo": 1, "Hellebore the Rikka Fairy": 1, "Droll & Lock Bird": 1}
+	startField: ["Teardrop the Rikka Queen"]
+	steps: [
+		{card: "Predaplant Ophrys Scorpio", action: "normal_summon", zone: "hand"},
+		{card: "Predaplant Ophrys Scorpio", action: "effect", effect: "summon_predap", fromHand: ["Predaplant Lilizard"], summons: "Predaplant Longinephila", fromDeck: ["Predaplant Longinephila"], note: "send Lilizard (or a spare monster you drew)"},
+		{card: "Predaplant Longinephila", action: "effect", effect: "search", fromDeck: ["Predaprimitive"]},
+		{card: "Predaprimitive", action: "activate", zone: "hand", effect: "activate", lock: "plant_or_dragon", fromDeck: ["Predaplant Byblisp", "Super Polymerization"]},
+		{card: "Predaplant Byblisp", action: "effect", zone: "gy", effect: "search", fromDeck: ["Predaplant Longinephila"], note: "Tribute fodder for Black Princess"},
+		{card: "Predaplant Bal Teah", action: "synchro", zone: "extra", consumes: ["Predaplant Ophrys Scorpio", "Predaplant Longinephila"]},
+		{card: "Predaplant Bal Teah", action: "effect", effect: "revive", summons: "Predaplant Lilizard"},
+		{card: "Predaplant Lilizard", action: "effect", effect: "draw"},
+		{card: "Predaplant Longinephila", action: "effect", zone: "gy", effect: "gy", counter: "Predaplant Bal Teah"},
+		{card: "Predaplant Byblisp", action: "special_summon", zone: "gy", effect: "revive"},
+		{card: "Aromaseraphy Jasmine", action: "link", zone: "extra", consumes: ["Predaplant Bal Teah", "Predaplant Lilizard"], note: "Extra Monster Zone, pointing at Byblisp"},
+		{card: "Aromaseraphy Jasmine", action: "effect", effect: "tribute", consumes: ["Predaplant Byblisp"], summons: "Rikka Black Princess", fromDeck: ["Rikka Black Princess"]},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", fromHand: ["Predaplant Longinephila#2"], summons: "Mudan the Rikka Fairy", fromDeck: ["Mudan the Rikka Fairy"]},
+		{card: "Mudan the Rikka Fairy", action: "effect", effect: "search", fromDeck: ["Rikka Konkon"]},
+		{card: "Rikka Konkon", action: "activate", zone: "hand", effect: "activate"},
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Mudan the Rikka Fairy", "Rikka Black Princess"]},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Princess"], attach: ["Rikka Princess"]},
+		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Queen Strenna"]},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
+		{card: "Teardrop the Rikka Sacred Queen", action: "xyz", zone: "extra", rankUp: true, consumes: ["Teardrop the Rikka Queen"]},
+	]
+	end: {mmz: ["Teardrop the Rikka Sacred Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Hellebore the Rikka Fairy"], emz: ["Aromaseraphy Jasmine"]}
+	lethal: {lp: 8000, attackers: ["Teardrop the Rikka Sacred Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Aromaseraphy Jasmine"]}
+}
