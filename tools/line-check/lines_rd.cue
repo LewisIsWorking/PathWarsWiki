@@ -259,3 +259,65 @@ lines: "Luke going 2nd: Konkon Tributes Magician, Teardrop Tributes Skull Archfi
 	end: {mmz: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Primrose the Rikka Fairy Duo", "Mudan the Rikka Fairy"], emz: ["Rikka Sacred Queen Strenna"]}
 	lethal: {lp: 8000, attackers: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Mudan the Rikka Fairy"], bonus: {"Teardrop: Skull Archfiend Tributed": 200}}
 }
+
+// Same turn after Impermanence negated Petal. Mudan, Princess, Longinephila in hand finish it anyway.
+lines: "Luke going 2nd: Petal negated by Impermanence, still lethal": {
+	source: "Claude, 2 Jan 2027, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Mudan the Rikka Fairy", "Rikka Princess", "Predaplant Longinephila", "Super Polymerization", "Droll & Lock Bird"]
+	startField: ["Rikka Petal"]
+	oppField: ["Magician of Dark Chaos - Black Chaos", "Skull Archfiend of Chaos"]
+	steps: [
+		{card: "Mudan the Rikka Fairy", action: "special_summon", zone: "hand", effect: "summon_self", consumes: ["Rikka Petal"], note: "Attack Position"},
+		{card: "Mudan the Rikka Fairy", action: "effect", effect: "search", fromDeck: ["Rikka Konkon"]},
+		{card: "Rikka Konkon", action: "activate", zone: "hand", effect: "activate"},
+		{card: "Rikka Konkon", action: "effect", effect: "set", lock: "plant", fromDeck: ["Rikka Moonlit Waters"]},
+		{card: "Rikka Moonlit Waters", action: "activate", zone: "field", effect: "activate", lock: "extra_plant_xyz", consumes: ["opp:Magician of Dark Chaos - Black Chaos"], fromDeck: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"], note: "add Primrose, send Hellebore"},
+		{card: "Rikka Princess", action: "special_summon", zone: "hand", effect: "summon_self", lock: "plant"},
+		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Princess"]},
+		{card: "Primrose the Rikka Fairy Duo", action: "special_summon", zone: "hand", effect: "tribute_trigger", summons: "Rikka Black Princess", fromDeck: ["Rikka Black Princess"], lock: "plant"},
+		{card: "Teardrop the Rikka Queen", action: "xyz", zone: "extra", consumes: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"]},
+		{card: "Teardrop the Rikka Queen", action: "effect", effect: "tribute", detach: 1, consumes: ["opp:Skull Archfiend of Chaos"]},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", fromHand: ["Predaplant Longinephila"], summons: "Mudan the Rikka Fairy#2", fromDeck: ["Mudan the Rikka Fairy"]},
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Mudan the Rikka Fairy#2", "Rikka Black Princess"]},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Black Princess"], attach: ["Rikka Black Princess"]},
+		{card: "Teardrop the Rikka Sacred Queen", action: "xyz", zone: "extra", rankUp: true, consumes: ["Teardrop the Rikka Queen"], note: "on top of Teardrop"},
+		{card: "Teardrop the Rikka Sacred Queen", action: "effect", effect: "send_tribute", detach: 2, consumes: ["Rikka Queen Strenna"], note: "send Mind Shuffle + the set card, Tribute Rikka Queen Strenna"},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
+	]
+	end: {mmz: ["Teardrop the Rikka Sacred Queen", "Sacred Tree Beast, Hyperyton", "Mudan the Rikka Fairy"], emz: ["Rikka Sacred Queen Strenna"]}
+	lethal: {lp: 8000, attackers: ["Teardrop the Rikka Sacred Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Mudan the Rikka Fairy"]}
+}
+
+// Needs the client to offer Magician as material (Lewis thinks it does; EDOPro scripts skip unaffected monsters).
+lines: "Luke going 2nd: Petal negated, Super Poly both DARKs into Starving Venom, lethal": {
+	source: "Claude, 2 Jan 2027, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Mudan the Rikka Fairy", "Rikka Princess", "Predaplant Longinephila", "Super Polymerization", "Droll & Lock Bird"]
+	startField: ["Rikka Petal"]
+	oppField: ["Magician of Dark Chaos - Black Chaos", "Skull Archfiend of Chaos"]
+	steps: [
+		{card: "Super Polymerization", action: "activate", zone: "hand", effect: "activate", fromHand: ["Droll & Lock Bird"], consumes: ["opp:Magician of Dark Chaos - Black Chaos", "opp:Skull Archfiend of Chaos"], summons: "Starving Venom Fusion Dragon"},
+		{card: "Mudan the Rikka Fairy", action: "special_summon", zone: "hand", effect: "summon_self", consumes: ["Rikka Petal"], note: "Attack Position"},
+		{card: "Mudan the Rikka Fairy", action: "effect", effect: "search", fromDeck: ["Rikka Konkon"]},
+		{card: "Rikka Konkon", action: "activate", zone: "hand", effect: "activate"},
+		{card: "Rikka Konkon", action: "effect", effect: "set", lock: "plant", fromDeck: ["Rikka Moonlit Waters"]},
+		{card: "Rikka Moonlit Waters", action: "activate", zone: "field", effect: "activate", lock: "extra_plant_xyz", fromDeck: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"], note: "add Primrose, send Hellebore"},
+		{card: "Rikka Princess", action: "special_summon", zone: "hand", effect: "summon_self", lock: "plant"},
+		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Princess"]},
+		{card: "Primrose the Rikka Fairy Duo", action: "special_summon", zone: "hand", effect: "tribute_trigger", summons: "Rikka Black Princess", fromDeck: ["Rikka Black Princess"], lock: "plant"},
+		{card: "Teardrop the Rikka Queen", action: "xyz", zone: "extra", consumes: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"]},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", fromHand: ["Predaplant Longinephila"], summons: "Mudan the Rikka Fairy#2", fromDeck: ["Mudan the Rikka Fairy"]},
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Mudan the Rikka Fairy#2", "Rikka Black Princess"]},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Black Princess"], attach: ["Rikka Black Princess"]},
+		{card: "Teardrop the Rikka Sacred Queen", action: "xyz", zone: "extra", rankUp: true, consumes: ["Teardrop the Rikka Queen"], note: "on top of Teardrop"},
+		{card: "Teardrop the Rikka Sacred Queen", action: "effect", effect: "send_tribute", detach: 2, consumes: ["Rikka Queen Strenna"], note: "send Mind Shuffle + the set card, Tribute Rikka Queen Strenna"},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
+	]
+	end: {mmz: ["Teardrop the Rikka Sacred Queen", "Sacred Tree Beast, Hyperyton", "Mudan the Rikka Fairy", "Rikka Sacred Queen Strenna"], emz: ["Starving Venom Fusion Dragon"]}
+	lethal: {lp: 8000, attackers: ["Starving Venom Fusion Dragon", "Teardrop the Rikka Sacred Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Mudan the Rikka Fairy"]}
+}
