@@ -156,7 +156,7 @@ lines: "RD 1st: Droll after Byblisp's search (Ophrys + Daredevil)": {
 	source: "Claude, 2 Jan 2027, vs Luke, from card text"
 	status: "untested"
 	deck:   "PredaRikkaRD"
-	hand: ["Instant Fusion", "Rikka Petal", "Predaplant Lilizard"]
+	hand: ["Instant Fusion", "Rikka Petal", "Predaplant Lilizard", "Predaplant Longinephila"]
 	deckGone: {"Predaprimitive": 1, "Predaplant Byblisp": 1}
 	startLocks: ["plant_or_dragon"]
 	drollFrom: 1
@@ -175,7 +175,7 @@ lines: "RD 1st: Droll after Byblisp's search (Ophrys + Daredevil)": {
 		{card: "Rikka Petal", action: "normal_summon", zone: "hand", note: "under Jasmine's arrow"},
 		{card: "Rikka Petal", action: "effect", effect: "take", sendsToGY: true, lock: "plant", fromDeck: ["Hellebore the Rikka Fairy"], note: "send Hellebore"},
 		{card: "Aromaseraphy Jasmine", action: "effect", effect: "tribute", consumes: ["Rikka Petal"], summons: "Rikka Black Princess", fromDeck: ["Rikka Black Princess"]},
-		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", consumes: ["Aromaseraphy Jasmine"], summons: "Primrose the Rikka Fairy Duo", fromDeck: ["Primrose the Rikka Fairy Duo"]},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", fromHand: ["Predaplant Longinephila"], summons: "Primrose the Rikka Fairy Duo", fromDeck: ["Primrose the Rikka Fairy Duo"], note: "Tribute the Longinephila in hand (Lewis's improvement): Jasmine stays as Tribute fodder"},
 		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Predaplant Daredevil", "Rikka Black Princess"]},
 		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Princess"], attach: ["Rikka Princess"]},
 		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Queen Strenna"]},
@@ -183,5 +183,5 @@ lines: "RD 1st: Droll after Byblisp's search (Ophrys + Daredevil)": {
 		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
 		{card: "Teardrop the Rikka Queen", action: "xyz", zone: "extra", consumes: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"]},
 	]
-	end: mmz: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna"]
+	end: {mmz: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna"], emz: ["Aromaseraphy Jasmine"]}
 }
