@@ -38,6 +38,8 @@ cards: {
 	"Predaplant Ophrys Scorpio": {kind: "monster", race: "Plant", attr: "DARK", level: 3, effects: ["summon_predap"], atk: 1200} // on Normal/Special Summon: send 1 monster from hand to the GY, summon a Predaplant from the Deck
 	"Ghost Ogre & Snow Rabbit": {kind: "monster", race: "Psychic", attr: "LIGHT", level: 3, tuner: true, effects: ["destroy"], atk: 0}
 	"Nibiru, the Primal Being": {kind: "monster", race: "Rock", attr: "LIGHT", level: 11, effects: ["summon_self"], atk: 3000}
+	"Magician of Dark Chaos - Black Chaos": {kind: "monster", race: "Spellcaster", attr: "DARK", level: 8, effects: ["recover", "banish"], atk: 2800} // Ritual. Unaffected by your activated effects unless they target it; their Spells/Traps can't be destroyed or banished (sending is fine)
+	"Skull Archfiend of Chaos": {kind: "monster", race: "Fiend", attr: "DARK", level: 6, effects: ["summon_self", "search"], atk: 2500} // sent to GY: sends a Ritual Spell, adds its Ritual Monster
 	"Super Polymerization": {kind: "spell", effects: ["activate"], notOpt: ["activate"]}
 	"Polymerization": {kind: "spell", effects: ["activate"], notOpt: ["activate"]}
 	"Predaplant Ambulomelides": {frame: "fusion", kind: "monster", race: "Plant", attr: "DARK", level: 5, effects: ["search", "tribute"], addEffects: ["search"], atk: 1000}

@@ -223,3 +223,39 @@ lines: "Dancepione: 4 Plants + Mudan or Black Princess in GY, Hellebore in GY ->
 	]
 	end: {mmz: ["Rikka Sacred Queen Strenna", "Sacred Tree Beast, Hyperyton", "Hellebore the Rikka Fairy"], emz: ["Sylvan Dancepione"]}
 }
+
+// 2 Jan 2027, game 2 vs Luke, going second. Luke: Magician of Dark Chaos + Skull Archfiend of Chaos, Mind Shuffle,
+// 2 sets (one is Infinite Impermanence), no hand. Magician is unaffected by activated effects that don't target it, and
+// fusion scripts skip unaffected monsters, so Super Poly can't use it: Konkon Tributes it as a cost instead.
+// Moonlit Tributes Petal, so Impermanence can't target a Rikka monster from there on.
+lines: "Luke going 2nd: Konkon Tributes Magician, Teardrop Tributes Skull Archfiend, lethal": {
+	source: "Claude, 2 Jan 2027, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Predaprimitive", "Rikka Petal", "Mudan the Rikka Fairy", "Rikka Princess", "Droll & Lock Bird"]
+	oppField: ["Magician of Dark Chaos - Black Chaos", "Skull Archfiend of Chaos"]
+	steps: [
+		{card: "Predaprimitive", action: "activate", zone: "hand", effect: "activate", lock: "plant_or_dragon", fromDeck: ["Predaplant Byblisp", "Super Polymerization"]},
+		{card: "Predaplant Byblisp", action: "effect", zone: "gy", effect: "search", fromDeck: ["Predaplant Longinephila"]},
+		{card: "Rikka Petal", action: "normal_summon", zone: "hand"},
+		{card: "Rikka Petal", action: "effect", effect: "take", sendsToGY: true, lock: "plant", fromDeck: ["Rikka Black Princess"]},
+		{card: "Rikka Black Princess", action: "special_summon", zone: "gy", effect: "summon_self", lock: "plant"},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", fromHand: ["Predaplant Longinephila"], summons: "Mudan the Rikka Fairy#2", fromDeck: ["Mudan the Rikka Fairy"], note: "Tribute Longinephila from the hand"},
+		{card: "Mudan the Rikka Fairy#2", action: "effect", effect: "search", fromDeck: ["Rikka Konkon"]},
+		{card: "Rikka Konkon", action: "activate", zone: "hand", effect: "activate"},
+		{card: "Rikka Konkon", action: "effect", effect: "set", lock: "plant", fromDeck: ["Rikka Moonlit Waters"]},
+		{card: "Mudan the Rikka Fairy", action: "special_summon", zone: "hand", effect: "summon_self", consumes: ["opp:Magician of Dark Chaos - Black Chaos"], note: "Attack Position"},
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Mudan the Rikka Fairy#2", "Rikka Black Princess"]},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Black Princess"], attach: ["Rikka Black Princess"]},
+		{card: "Rikka Moonlit Waters", action: "activate", zone: "field", effect: "activate", lock: "extra_plant_xyz", consumes: ["Rikka Petal"], fromDeck: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"]},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
+		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Queen Strenna"]},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton"},
+		{card: "Primrose the Rikka Fairy Duo", action: "special_summon", zone: "hand", effect: "tribute_trigger", summons: "Rikka Black Princess#2", fromDeck: ["Rikka Black Princess"], lock: "plant"},
+		{card: "Primrose the Rikka Fairy Duo", action: "effect", effect: "level", setLevel: {"Rikka Black Princess#2": 8}},
+		{card: "Teardrop the Rikka Queen", action: "xyz", zone: "extra", consumes: ["Rikka Black Princess#2", "Hellebore the Rikka Fairy"]},
+		{card: "Teardrop the Rikka Queen", action: "effect", effect: "tribute", detach: 1, consumes: ["opp:Skull Archfiend of Chaos"]},
+	]
+	end: {mmz: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Primrose the Rikka Fairy Duo", "Mudan the Rikka Fairy"], emz: ["Rikka Sacred Queen Strenna"]}
+	lethal: {lp: 8000, attackers: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Mudan the Rikka Fairy"], bonus: {"Teardrop: Skull Archfiend Tributed": 200}}
+}
