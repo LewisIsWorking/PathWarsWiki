@@ -351,7 +351,7 @@ lines: "RD 1st: Moonlit Waters alone (no Cactus)": {
 		{card: "Primrose the Rikka Fairy Duo", action: "effect", effect: "level", setLevel: {"Hellebore the Rikka Fairy": 6}},
 		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Mudan the Rikka Fairy", "Hellebore the Rikka Fairy"], note: "Extra Monster Zone"},
 		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Black Princess"], attach: ["Rikka Black Princess#2"], note: "attach BLACK PRINCESS"},
-		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Queen Strenna"]},
+		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Queen Strenna"], setLevel: {"Hellebore the Rikka Fairy": 8}, note: "leaving the field reset her to Level 8"},
 		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton"},
 		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
 		{card: "Rikka Glamour", action: "activate", zone: "field", effect: "activate", fromDeck: ["Rikka Princess"], note: "no Tribute: add Rikka Princess, keep her in hand"},
