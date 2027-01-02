@@ -486,3 +486,26 @@ lines: "Natasha turn 2 (played): Normal Summoned Longinephila instead of Ophrys"
 	end: {mmz: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy", "Rikka Sacred Queen Strenna", "Sacred Tree Beast, Hyperyton"], emz: ["Aromaseraphy Jasmine"]}
 	lethal: {lp: 8000, attackers: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy", "Rikka Sacred Queen Strenna", "Sacred Tree Beast, Hyperyton", "Aromaseraphy Jasmine"]}
 }
+
+// Jasmine Tributed Hellebore (not Byblisp), so Hellebore is in the GY: she revives by Tributing Rikka Queen Strenna.
+lines: "Natasha turn 2 (played): ending with Hellebore in the GY, Byblisp on field": {
+	source: "Claude, 2 Jan 2027, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Predaplant Longinephila", "Super Polymerization"]
+	deckGone: {"Hellebore the Rikka Fairy": 1, "Primrose the Rikka Fairy Duo": 1, "Predaplant Byblisp": 1, "Rikka Konkon": 1, "Rikka Black Princess": 1, "Mudan the Rikka Fairy": 1, "Predaprimitive": 1}
+	startField: ["Mudan the Rikka Fairy#2", "Rikka Black Princess#2", "Primrose the Rikka Fairy Duo", "Predaplant Byblisp", "Aromaseraphy Jasmine", "Rikka Konkon", "Rikka Moonlit Waters"]
+	steps: [
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Mudan the Rikka Fairy#2", "Rikka Black Princess#2"]},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Princess"], attach: ["Rikka Princess"]},
+		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Queen Strenna"]},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
+		{card: "Teardrop the Rikka Queen", action: "xyz", zone: "extra", consumes: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"]},
+		{card: "Rikka Moonlit Waters", action: "activate", zone: "field", effect: "activate", lock: "extra_plant_xyz", consumes: ["Predaplant Byblisp"], fromDeck: ["Mudan the Rikka Fairy", "Rikka Black Princess"], note: "add Mudan, send Black Princess"},
+		{card: "Rikka Black Princess", action: "special_summon", zone: "gy", effect: "summon_self", lock: "plant"},
+		{card: "Mudan the Rikka Fairy", action: "special_summon", zone: "hand", effect: "summon_self", consumes: ["Rikka Black Princess"]},
+	]
+	end: {mmz: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Mudan the Rikka Fairy"], emz: ["Aromaseraphy Jasmine"]}
+	lethal: {lp: 8000, attackers: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Mudan the Rikka Fairy", "Aromaseraphy Jasmine"], bonus: {"Teardrop: Byblisp + Black Princess Tributed": 400}}
+}
