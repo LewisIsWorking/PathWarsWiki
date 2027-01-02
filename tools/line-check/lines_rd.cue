@@ -292,3 +292,20 @@ lines: "Luke going 2nd: Petal negated by Impermanence, still lethal": {
 	lethal: {lp: 8000, attackers: ["Teardrop the Rikka Sacred Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Mudan the Rikka Fairy#2"]}
 }
 
+
+// Turn 4 of the same game. Luke: 1800 LP, Black Luster Soldier (3000, Attack, Special Summoned), Skull Archfiend, 3 face-down.
+// Venom gains the Soldier's 3000 (no target, so "unaffected" doesn't matter): 5800 into the Soldier = 2800 damage.
+// lp below is 1800 + the Soldier's 3000 ATK, because the attack goes into it.
+lines: "Luke turn 4: Super Poly Byblisp + Skull Archfiend, Venom hits Black Luster Soldier for 2800": {
+	source: "Claude, 2 Jan 2027, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Ash Blossom & Joyous Spring"]
+	startField: ["Predaplant Byblisp", "Super Polymerization"]
+	oppField: ["Skull Archfiend of Chaos"]
+	steps: [
+		{card: "Super Polymerization", action: "activate", zone: "field", effect: "activate", fromHand: ["Ash Blossom & Joyous Spring"], consumes: ["Predaplant Byblisp", "opp:Skull Archfiend of Chaos"], summons: "Starving Venom Fusion Dragon", note: "discard whatever you drew"},
+	]
+	end: {emz: ["Starving Venom Fusion Dragon"]}
+	lethal: {lp: 4800, attackers: ["Starving Venom Fusion Dragon"], bonus: {"Venom gains Black Luster Soldier's ATK": 3000}}
+}
