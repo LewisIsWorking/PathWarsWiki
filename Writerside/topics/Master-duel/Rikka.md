@@ -189,6 +189,7 @@ Errors in live advice this session; check these before sending a line:
 | 25 Nov 2026 | Sky Striker (ranked, ニノマエ) | 2nd | **Lost** (time limit, turn 4) | Sample Hand 7 into Zero + 4 sets. Moonlit (Mudan), Black Princess → Petal; **Widow Anchor** negated and stole Petal. Predaprimitive (Super Poly), Byblisp → Longinephila, Normal Summoned; Zero Tributed for Raye + Roze and destroyed it. Lilizard Tributed for Mudan; **Forbidden Crown** negated Mudan's search. Glamour (Tributing Byblisp) → Rikka Princess + Cactus. Ended Rikka Princess + Mudan, Super Poly set but **dead** (the Rikka locks were already on). Coaching mistakes: no full plan up front, told him to change a position he couldn't, implied Glamour/Moonlit must Tribute. Survived their turn 3; turn 4 **Widow Anchor** stole Petal, then Mudan, and the **duel clock ran out** (Lewis 10:14 used, them 9:13). Waiting on step-by-step coaching cost the time. |
 | 25 Nov 2026 | Ryuuku (ranked, Horus) | 1st | **Lost** | Sample Hand 8 (Dracaena, Mudan, Hellebore, Predaprimitive, Forbidden Droplet). Live line Tribute Summoned Mudan with Dracaena (spent the Normal Summon), Moonlit added Mudan #2, and **Rikka Queen Strenna got no material**. Ended Sacred Queen Strenna (0), Rikka Queen Strenna (0, can't float), Primrose, Rikka Princess, Byblisp, Konkon; hand Longinephila, Mudan, Hellebore, Super Poly, Droplet. No Teardrop, no Sheet, no Hyperyton. Better line under Sample Hand 8. Turn 5: 2500 LP, empty field into Imsety, Hapi, Duamutef, Obelisk, a 4300 Serpent/Scorpion, both Sarcophagi, Apophis + Canopic. Advice was Instant Fusion → Ambulomelides → Mudan → Cactus; Cactus doesn't stop attacks. No line survived (see "Turn 5 vs Ryuuku"). |
 | 2 Jan 2027 | Light and Darkness Ritual (room match, Luke, game 2) | 2nd | **Won** (turn 4) | PredaRikkaRD. Hand: Droll, Petal, Rikka Princess, Mudan, Predaprimitive, into Magician of Dark Chaos, Skull Archfiend of Chaos, Mind Shuffle and 2 sets. **Impermanence** hit Petal. Mudan Tributed her, then Konkon Tributed Magician and Teardrop Tributed Skull Archfiend. Rikka Princess negated Skull Archfiend's search. 6200 damage. Turn 3: Black Luster Soldier and Chaos Magical Hats; Lewis fell to 3500. Turn 4: **Super Poly** (Byblisp + Skull Archfiend) → **Starving Venom (Four Heavenly Dragons)**, the Soldier to 0 ATK, 2800 damage for game. |
+| 2 Jan 2027 | Horus (room match, Natasha) | 2nd | **Won** (turn 2) | PredaRikkaRD. Hand: Droll, Primrose, Ophrys Scorpio, Lilizard, Ghost Ogre. Planet Pathfinder Tributed itself for Walls of the Imperial Tomb: Lewis answered with **Droll**, then chained **Primrose** (any Tribute triggers her) → Primrose + Hellebore on **their** turn 1. Natasha Set 1 and passed. Turn 2 drew Longinephila: Predaprimitive, Bal Teah, Jasmine, Sacred Queen Strenna, Hyperyton, Teardrop, about 9000 into an open field. |
 
 ## PredaRikka (Lewis's second Rikka deck, 21 Nov 2026)
 
@@ -420,6 +421,14 @@ Moonlit is the first add, so use this against Droll players.
 8. Primrose + Hellebore → **Teardrop**.
 
 **End:** Hyperyton (Spell), Teardrop, Sacred Queen Strenna, Konkon, set Sheet, **Rikka Princess in hand**.
+
+### Droll + Primrose on their turn (won vs Natasha, 2 Jan 2027)
+- **Primrose triggers on any Tribute, including theirs.** Planet Pathfinder Tributes itself as a cost, so Primrose can chain from the hand on turn 1.
+- Chain **Droll** to the add and **Primrose** on top. Summon **Hellebore**: both are Level 8.
+- **In their Main Phase**, Primrose can Xyz both into **Teardrop**. Put her in a **Main Monster Zone** so Jasmine can use the Extra one.
+- If you don't Xyz, both can switch to Attack on your turn: **5200** before you play a card.
+- **PROVEN turn 2 ending:** Mudan + Black Princess → Sacred Queen Strenna → Rikka Queen Strenna (+ Rikka Princess). Hellebore from the GY Tributes her → **Hyperyton**. Primrose + Hellebore → **Teardrop**. With Jasmine that's 9200.
+- **To go further (UNTESTED, 10600):** Moonlit Waters Tributing Byblisp, Black Princess from the GY, then Mudan Tributing her. Lines: "Natasha turn 2" in `lines_rd.cue`.
 
 ### Sylvan Dancepione in PredaRikkaRD (researched 2 Jan 2027)
 

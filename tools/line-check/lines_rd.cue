@@ -509,3 +509,22 @@ lines: "Natasha turn 2 (played): ending with Hellebore in the GY, Byblisp on fie
 	end: {mmz: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Mudan the Rikka Fairy"], emz: ["Aromaseraphy Jasmine"]}
 	lethal: {lp: 8000, attackers: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Mudan the Rikka Fairy", "Aromaseraphy Jasmine"], bonus: {"Teardrop: Byblisp + Black Princess Tributed": 400}}
 }
+
+// What Lewis actually attacked with (about 9000 into an open field): steps 1 to 3 of the ending above. WON 2 Jan 2027.
+lines: "Natasha turn 2 (played, won): Hellebore revives off Rikka Queen Strenna, Teardrop + Hyperyton": {
+	source: "Lewis, 2 Jan 2027 (played, won)"
+	status: "proven"
+	deck:   "PredaRikkaRD"
+	deckGone: {"Hellebore the Rikka Fairy": 1, "Primrose the Rikka Fairy Duo": 1, "Rikka Black Princess": 1, "Mudan the Rikka Fairy": 1}
+	startField: ["Mudan the Rikka Fairy#2", "Rikka Black Princess#2", "Primrose the Rikka Fairy Duo", "Predaplant Byblisp", "Aromaseraphy Jasmine", "Rikka Konkon"]
+	steps: [
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Mudan the Rikka Fairy#2", "Rikka Black Princess#2"]},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Princess"], attach: ["Rikka Princess"]},
+		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Queen Strenna"]},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
+		{card: "Teardrop the Rikka Queen", action: "xyz", zone: "extra", consumes: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"]},
+	]
+	end: {mmz: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Predaplant Byblisp"], emz: ["Aromaseraphy Jasmine"]}
+	lethal: {lp: 8000, attackers: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Aromaseraphy Jasmine"]}
+}
