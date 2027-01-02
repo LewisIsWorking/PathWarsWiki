@@ -746,3 +746,50 @@ lines: "RD 1st vs Natasha: same hand without reviving Byblisp": {
 		emz: ["Rikka Sacred Queen Strenna"]
 	}
 }
+
+// vs Natasha, game 3, 2 Jan 2027, going second on turn 2: Droll, Longinephila, Ghost Ogre, Foolish Burial, Rikka Sheet.
+// Natasha: Gadget Trio (1300, Attack) and 1 Set card.
+lines: "RD 2nd vs Natasha: Longinephila + Foolish Burial + a discard, 10500": {
+	source: "Claude, 2 Jan 2027, vs Natasha, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Droll & Lock Bird", "Predaplant Longinephila", "Ghost Ogre & Snow Rabbit", "Foolish Burial", "Rikka Sheet"]
+	steps: [
+		{card: "Foolish Burial", action: "activate", zone: "hand", effect: "activate", fromDeck: ["Rikka Black Princess"], note: "send Black Princess"},
+		{card: "Predaplant Longinephila", action: "normal_summon", zone: "hand"},
+		{card: "Predaplant Longinephila", action: "effect", effect: "search", fromDeck: ["Predaprimitive"]},
+		{card: "Predaprimitive", action: "activate", zone: "hand", effect: "activate", lock: "plant_or_dragon", fromDeck: ["Predaplant Byblisp", "Instant Fusion"]},
+		{card: "Predaplant Byblisp", action: "effect", zone: "gy", effect: "search", fromDeck: ["Predaplant Lilizard"]},
+		{card: "Predaplant Lilizard", action: "special_summon", zone: "hand", effect: "summon_self", fromDeck: ["Fusion Substitute"]},
+		{card: "Instant Fusion", action: "activate", zone: "hand", effect: "activate", summons: "Predaplant Ambulomelides", note: "pay 1000 LP"},
+		{card: "Predaplant Ambulomelides", action: "effect", effect: "search", fromDeck: ["Predaprimitive"], note: "spare"},
+		{card: "Predaplant Ambulomelides", action: "effect", effect: "tribute", consumes: ["Predaplant Longinephila"], summons: "Predaplant Ophrys Scorpio", fromDeck: ["Predaplant Ophrys Scorpio"]},
+		{card: "Predaplant Ophrys Scorpio", action: "effect", effect: "summon_predap", fromHand: ["Droll & Lock Bird"], summons: "Predaplant Longinephila#2", fromDeck: ["Predaplant Longinephila"]},
+		{card: "Fusion Substitute", action: "activate", zone: "hand", effect: "activate", consumes: ["Predaplant Ambulomelides", "Predaplant Ophrys Scorpio"], summons: "Predaplant Dragostapelia", note: "Main Monster Zone, Attack"},
+		{card: "Predaplant Bal Teah", action: "synchro", zone: "extra", consumes: ["Predaplant Longinephila#2", "Predaplant Lilizard"], note: "Extra Monster Zone"},
+		{card: "Predaplant Bal Teah", action: "effect", effect: "revive", summons: "Predaplant Lilizard"},
+		{card: "Predaplant Lilizard", action: "effect", effect: "draw"},
+		{card: "Predaplant Longinephila", action: "effect", zone: "gy", effect: "gy", note: "banish: Predator Counter on Gadget Trio"},
+		{card: "Predaplant Byblisp", action: "special_summon", zone: "gy", effect: "revive"},
+		{card: "Aromaseraphy Jasmine", action: "link", zone: "extra", consumes: ["Predaplant Bal Teah", "Predaplant Lilizard"]},
+		{card: "Aromaseraphy Jasmine", action: "effect", effect: "tribute", consumes: ["Predaplant Byblisp"], summons: "Mudan the Rikka Fairy", fromDeck: ["Mudan the Rikka Fairy"]},
+		{card: "Mudan the Rikka Fairy", action: "effect", effect: "search", fromDeck: ["Rikka Moonlit Waters"]},
+		{card: "Rikka Black Princess", action: "special_summon", zone: "gy", effect: "summon_self", lock: "plant"},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", consumes: ["Aromaseraphy Jasmine"], summons: "Rikka Princess", fromDeck: ["Rikka Princess"]},
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Mudan the Rikka Fairy", "Rikka Black Princess"], note: "Extra Monster Zone, Attack"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Black Princess"], attach: ["Rikka Black Princess#2"]},
+		{card: "Rikka Moonlit Waters", action: "activate", zone: "hand", effect: "activate", consumes: ["Rikka Princess"], lock: "extra_plant_xyz", fromDeck: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"]},
+		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Queen Strenna"]},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton", note: "CL1, Attack"},
+		{card: "Primrose the Rikka Fairy Duo", action: "special_summon", zone: "hand", effect: "tribute_trigger", summons: "Rikka Black Princess#3", fromDeck: ["Rikka Black Princess"], lock: "plant", note: "CL2"},
+		{card: "Primrose the Rikka Fairy Duo", action: "effect", effect: "level", setLevel: {"Rikka Black Princess#3": 8}},
+		{card: "Teardrop the Rikka Queen", action: "xyz", zone: "extra", consumes: ["Rikka Black Princess#3", "Hellebore the Rikka Fairy"]},
+		{card: "Teardrop the Rikka Queen", action: "effect", effect: "tribute", consumes: ["opp:Gadget Trio"], detach: 1},
+		{card: "Teardrop the Rikka Sacred Queen", action: "xyz", zone: "extra", rankUp: true, consumes: ["Teardrop the Rikka Queen"], note: "detach 1: send the Set card"},
+	]
+	end: {
+		mmz: ["Predaplant Dragostapelia", "Sacred Tree Beast, Hyperyton", "Primrose the Rikka Fairy Duo", "Teardrop the Rikka Sacred Queen"]
+		emz: ["Rikka Sacred Queen Strenna"]
+	}
+	lethal: {lp: 8000, attackers: ["Predaplant Dragostapelia", "Sacred Tree Beast, Hyperyton", "Teardrop the Rikka Sacred Queen", "Rikka Sacred Queen Strenna"]}
+}
