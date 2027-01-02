@@ -185,3 +185,41 @@ lines: "RD 1st: Droll after Byblisp's search (Ophrys + Daredevil)": {
 	]
 	end: {mmz: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna"], emz: ["Aromaseraphy Jasmine"]}
 }
+
+// --- Sylvan Dancepione (arrows down-left + down-right, like Jasmine) ---
+// Her reliable half is the Level effect: two monsters under her arrows take the Level of a Plant in your GY.
+// Use her when Jasmine is already used or negated; otherwise Jasmine bridge needs one Plant fewer.
+lines: "Dancepione: 4 Plants + Hellebore or Primrose in GY -> Teardrop": {
+	source: "Claude, 2 Jan 2027, from card text (level use noted in Yusodus' MDM Rikka guide)"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: []
+	startField: ["Predaplant Lilizard", "Predaplant Byblisp", "Predaplant Ophrys Scorpio", "Predaplant Longinephila"]
+	deckGone: {"Predaplant Lilizard": 1, "Predaplant Byblisp": 1, "Predaplant Ophrys Scorpio": 1, "Predaplant Longinephila": 1, "Hellebore the Rikka Fairy": 1}
+	steps: [
+		{card: "Sylvan Dancepione", action: "link", zone: "extra", consumes: ["Predaplant Lilizard", "Predaplant Byblisp"], note: "Extra Monster Zone; the other two Plants sit under her arrows. Excavate 3 if it can't hurt you"},
+		{card: "Sylvan Dancepione", action: "effect", effect: "level", setLevel: {"Predaplant Ophrys Scorpio": 8, "Predaplant Longinephila": 8}, note: "target Hellebore or Primrose in the GY"},
+		{card: "Teardrop the Rikka Queen", action: "xyz", zone: "extra", consumes: ["Predaplant Ophrys Scorpio", "Predaplant Longinephila"]},
+		{card: "Teardrop the Rikka Sacred Queen", action: "xyz", zone: "extra", rankUp: true, consumes: ["Teardrop the Rikka Queen"], note: "on top of Teardrop"},
+	]
+	end: {mmz: ["Teardrop the Rikka Sacred Queen"], emz: ["Sylvan Dancepione"]}
+}
+
+lines: "Dancepione: 4 Plants + Mudan or Black Princess in GY, Hellebore in GY -> Hyperyton": {
+	source: "Claude, 2 Jan 2027, from card text (Dancepione can cheat out either Strenna: Yusodus' MDM Rikka guide)"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: []
+	startField: ["Predaplant Lilizard", "Predaplant Byblisp", "Predaplant Ophrys Scorpio", "Predaplant Longinephila"]
+	deckGone: {"Predaplant Lilizard": 1, "Predaplant Byblisp": 1, "Predaplant Ophrys Scorpio": 1, "Predaplant Longinephila": 1, "Hellebore the Rikka Fairy": 1, "Mudan the Rikka Fairy": 1}
+	steps: [
+		{card: "Sylvan Dancepione", action: "link", zone: "extra", consumes: ["Predaplant Lilizard", "Predaplant Byblisp"], note: "Extra Monster Zone. Don't excavate if Rikka Princess is still in the Deck and you need her"},
+		{card: "Sylvan Dancepione", action: "effect", effect: "level", setLevel: {"Predaplant Ophrys Scorpio": 6, "Predaplant Longinephila": 6}, note: "target Mudan or Black Princess in the GY"},
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Predaplant Ophrys Scorpio", "Predaplant Longinephila"]},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Princess"], attach: ["Rikka Princess"]},
+		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Queen Strenna"]},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
+	]
+	end: {mmz: ["Rikka Sacred Queen Strenna", "Sacred Tree Beast, Hyperyton", "Hellebore the Rikka Fairy"], emz: ["Sylvan Dancepione"]}
+}

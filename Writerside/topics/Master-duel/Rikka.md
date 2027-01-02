@@ -402,6 +402,27 @@ Opening hand vs Luke, going first, 2 Jan 2027 (Petal, Lilizard, Glamour, Predapr
 
 **Under Droll (after Predaprimitive's search):** Instant Fusion → Ambulomelides; Lilizard; Ambulomelides Tributes itself → Longinephila; Bal Teah; Lilizard back; Longinephila (GY) counter on Bal Teah; Byblisp revives; Jasmine; Jasmine Tributes Byblisp → Black Princess; Normal Summon Petal and send **Hellebore**; Black Princess Tributes Petal → Mudan; Sacred Queen Strenna → Rikka Queen Strenna (+ Rikka Princess); Hellebore Tributes Rikka Queen Strenna → Hyperyton + set Sheet. End: Hyperyton, Sacred Queen Strenna, Hellebore, Jasmine, Sheet.
 
+### Sylvan Dancepione in PredaRikkaRD (researched 2 Jan 2027)
+
+**What guides say:** Yusodus (MDM Rikka guide) calls her not needed for any combo, but worth a slot in every variant as a last resort with Xyz Monsters. FMProductions (Master I, Nov 2026) calls her a very risky gamble for when you have only 2 Plants and nothing else. Neither gives a PredaRikka combo with her.
+
+**Two uses**
+1. **Level change (reliable).** The two monsters under her arrows become the Level of a Plant in your GY. With **4 Plants**, Link 2 of them and keep 2 under her arrows:
+   - **Hellebore or Primrose in the GY** (Level 8) → **Teardrop** → **Teardrop the Rikka Sacred Queen**.
+   - **Mudan or Black Princess in the GY** (Level 6) → **Sacred Queen Strenna** → **Rikka Queen Strenna** (+ Rikka Princess) → Hellebore Tributes her → **Hyperyton** + set **Sheet**.
+2. **Excavate (gamble).** Excavate 3, summon up to 2 Plants, the rest go to the GY. It isn't an add, so **Droll doesn't stop it**.
+
+| When | Plants left | At least 1 Plant | 2 or more |
+| --- | --- | --- | --- |
+| Turn 1, 2 Plants in the opening hand | 13 of 37 | 74% | 28% |
+| End of the Luke combo, 2 Jan | 5 of 27 | 47% | 8% |
+
+**Use her when** Jasmine is used or negated, or you have exactly 2 Plants and nothing else. **Otherwise use Jasmine**, who needs only 3 Plants and picks the card. **Don't** Link her after Moonlit Waters, or excavate while you still need Primrose, Hellebore or Rikka Princess from the Deck. Excavated Plants can't be Link Material.
+
+The two Level lines pass the checker (`lines_rd.cue`, "Dancepione: ..."), both **UNTESTED**.
+
+Sources: [Yusodus' Rikka guide](https://www.masterduelmeta.com/articles/guides/rikka-yusodus), [FMProductions' list](https://www.masterduelmeta.com/top-decks/master-i/november-2026/rikka/fmproductions/YlPus/).
+
 ## Lewis's previous PredaRikka list (deck "PredaRikka | 2026-11-21", screenshot 25 Nov 2026)
 
 **Main Deck (45):**
