@@ -5,11 +5,13 @@
 {#generated-banner}
 
 
-**14 month(s)**, **1,010 messages** archived by the PathWarsNudge bot.
+**16 month(s)**, **1,107 messages** archived by the PathWarsNudge bot.
 
 | Month | Messages | Dates covered | Voices |
 |---|---:|---|---|
-| [Nov 2026](C09-Metal-City-PBP-2026-11.md) | 21 | 2026-11-07 → 2026-11-12 | Path Wars, Diabla "Bella" Alzarin, Ryo Yamakawa, Laetheron |
+| [Jan 2027](C09-Metal-City-PBP-2027-01.md) | 1 | 2027-01-02 → 2027-01-02 | Path Wars |
+| [Dec 2026](C09-Metal-City-PBP-2026-12.md) | 37 | 2026-12-01 → 2026-12-28 | Path Wars, Ryo Yamakawa, Laetheron, Salaezar… |
+| [Nov 2026](C09-Metal-City-PBP-2026-11.md) | 80 | 2026-11-07 → 2026-11-30 | Path Wars, Diabla "Bella" Alzarin, Ryo Yamakawa, Laetheron… |
 | [Oct 2026](C09-Metal-City-PBP-2026-10.md) | 14 | 2026-10-03 → 2026-10-22 | Diabla "Bella" Alzarin, Path Wars, Laetheron, Datfurryboi34 |
 | [Sep 2026](C09-Metal-City-PBP-2026-09.md) | 182 | 2026-09-04 → 2026-09-30 | Path Wars, Diabla "Bella" Alzarin, Laetheron, Minork Estra… |
 | [Aug 2026](C09-Metal-City-PBP-2026-08.md) | 81 | 2026-08-10 → 2026-08-26 | Path Wars, Laetheron, Minork Estra, Diabla "Bella" Alzarin… |

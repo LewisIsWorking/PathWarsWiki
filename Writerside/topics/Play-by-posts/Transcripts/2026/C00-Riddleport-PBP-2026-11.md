@@ -422,11 +422,12 @@ That costs 1 silver."
 **Path Wars** *(GM)* · 05:30 · [↗](https://t.me/Path_Wars/66154/189388)
 Jorrik rests one hand on the edge of the table, palm up, out of sight of the other players.
 
-Jorrik's other hand stays on mug, with the cloth sitting in the mug, idle now.
+Jorrik's other hand stays on the mug, with the cloth sitting in the mug, idle now.
 
 Jorrik's hands have a keen and swift deftness to them, a juggler or watchmaker's precision and skill.
 
 *@Caecgirl*
+*(edited)*
 
 ### 📅 Tuesday, Nov 10
 
@@ -552,3 +553,550 @@ He leans back slightly, keeping his voice low.
 Max gives the glass a thoughtful look.
 
 "Tell me, friend. Has anyone else been paying particular attention to our thirsty sailor?"
+
+### 📅 Friday, Nov 13
+
+**Path Wars** *(GM)* · 03:17 · [↗](https://t.me/Path_Wars/66154/189871)
+*@RyoYamakawa*
+
+Cardigan lets go of Rax's arm and shrugs:
+
+"Suit yourself."
+
+Cardigan walks around the gambling hall with her Eldamon, not a care in the world, mostly.
+
+**Path Wars** *(GM)* · 03:19 · [↗](https://t.me/Path_Wars/66154/189872)
+*@RyoYamakawa*
+
+Rax drifts between the tables, with Marlo always in sight.
+
+Chips click across the felt: copper hearts, silver teeth, gold eyes.
+
+Every time someone cashes in for a badge and heads for the stairs, the crowd around the big chest roars in excitement.
+
+### 📅 Saturday, Nov 14
+
+**Path Wars** *(GM)* · 10:25 · [↗](https://t.me/Path_Wars/66154/190126)
+*@altan19931993*
+
+Davy saw it.
+
+When the lamp light flickered, Rin's shadow stayed where it was for a heartbeat, pointing the wrong way across the floorboards.
+
+Then it swung round into place at Rin's feet, and it was just a shadow again... 
+For now...
+
+**Path Wars** *(GM)* · 10:27 · [↗](https://t.me/Path_Wars/66154/190127)
+Old Davy's one good eye narrows, and it stays on Rin's back as Rin walks into the noise of the hall:
+
+"Not good with lights.
+Hah.
+
+Neither is anything else that lives in the dark, lad."
+
+Davy's tone is warmish but Davy's eyes betray concern.
+
+**Path Wars** *(GM)* · 10:29 · [↗](https://t.me/Path_Wars/66154/190128)
+Davy leans towards Ryder without taking that eye off Rin, and speaks low under the clatter of the roulette wheel, no one else hears:
+
+"That one.
+Watch his shadow, not him.
+
+If it ever moves before he does, you come and get me.
+
+We can disable him easy enough but I'd rather stop him before he hurts anyone else, or himself."
+
+## Week 47 (Nov 16–Nov 22)
+
+### 📅 Tuesday, Nov 17
+
+**Path Wars** *(GM)* · 19:44 · [↗](https://t.me/Path_Wars/66154/190479)
+*@Nemesiux*
+
+Itchy hangs very still from the top of the cage, tail wrapped twice around the cage's bar.
+
+Itchy's grin is gone, and Itchy's amusement and curiosity at your conversation has pretty much ceased.
+
+**Path Wars** *(GM)* · 19:48 · [↗](https://t.me/Path_Wars/66154/190480)
+*@Nemesiux*
+
+Itchy answers in Infernal, inside of Necrila's mind.
+
+Itch sounds disgusted:
+
+"Cousins?
+You would call them my kin?
+
+Those are not my cousins, little mortal.
+
+Devils make deals, and devils keep them.
+
+Daemons only want everything dead, total doom, for all, us devils are included."
+
+### 📅 Tuesday, Nov 17
+
+**Horia Constantinescu** · 20:17 · [↗](https://t.me/Path_Wars/66154/190493)
+Necrila's eyes flash for a second with a grey flame-like effect before returning to their original colour.
+
+Necrila says, "I see. I apologize for thinking you were related. My father knows more about your kind than I do. I am merely a combat void shell."
+
+Necrila looks at Cardigan from a distance while speaking to Itchy and says, "My father is offering you a choice, imp crimelord. You can remain in this cage and wait for doom, or fulfil your duty as a devil and aid my father in restoring order to this planet.
+
+This ultimate truth will either save us or doom us.
+
+Either way, it is better than being caged and waiting for oblivion.
+
+You said you are older than this harbour. Were you perhaps alive during the Runelord Era? I feel you deserve a more respectful name than 'Itchy'.
+
+My father is already aiding another imp who lived during that era and served the Runelord of Greed, if I remember correctly.
+
+He believes their artefacts might help us overcome this calamity.
+
+You have plenty of time to think about it, Mister Imp."
+
+Necrila stares into Itchy's eyes with her soulless black gaze, giving him the unsettling feeling that he is looking into the eyes of a being that is neither alive nor dead. Her gaze seems almost to reach into his very soul.
+
+"I thank you for listening to me. I wish you the best."
+*(edited)*
+
+**Path Wars** *(GM)* · 20:20 · [↗](https://t.me/Path_Wars/66154/190495)
+*@Nemesiux*
+
+Itchy presses his face to the bars, and his voice goes sweet:
+
+"Your father.
+Who is he?
+What does he want in Magnimar?
+
+And you.
+Where did you get that accent?"
+
+**Path Wars** *(GM)* · 20:20 · [↗](https://t.me/Path_Wars/66154/190496)
+*@Nemesiux*
+
+Itchy taps a claw on a little brass plate by the cage door, covered in tiny scratched writing:
+
+"Allies sign things, you know.
+Nothing big.
+Your name, and one small favour, to be named later.
+
+Sign, and I'll tell you who in this hall is lying to Marlo.
+I know them all.
+
+Hehehe..."
+
+**Path Wars** *(GM)* · 20:20 · [↗](https://t.me/Path_Wars/66154/190497)
+*@Nemesiux*
+
+Down on the floor, Grudge glances up at the cage.
+
+Itchy blows Grudge a kiss, then looks back at Necrila and winks.
+
+### 📅 Tuesday, Nov 17
+
+**Horia Constantinescu** · 20:50 · [↗](https://t.me/Path_Wars/66154/190507)
+Necrila tilts her head as if his response seems childish to her. She grabs her cloak of heads and stares at the imp.
+
+"My father spent six months in Cheliax. He has dealt with your kind before. He befriended some of your kind and devoured those who lied to him. Should you ever seek to harm his children, he will punish you by turning you into a Void Fiend They are the most malicious of our kind to the point that, the divine has made sure few know their name.
+
+If it is a contract with this void shell that you seek, I must remind you that my alignment is Neutral Evil. I will not hesitate to break our contract should you act against my directives.
+
+"Name your terms, devil. Time is ticking, Mister 'Itchy'. Are you willing to gamble with fate and risk Oblivion by continuing to delay us, or are you finally going to take what we have said seriously and tell us the truth?
+
+We are not telling you a 'so-called truth' twice."
+
+There is plenty of time to think about what I told you.
+This is not about Marlo or who lies to him Itchy. 
+It is about why you choose to rot in this cage when you could do so much more.
+
+Necrila slowly walks away from Itchy. As she speaks, her voice shifts into a refined, aristocratic Infernal dialect, the kind heard only in Cheliax. The change is so profound that Itchy gets the unsettling impression that another being is speaking through Necrila.
+
+"I am offering you a choice, devil. A privilege that no other being in this reality would grant you. Do not squander it.
+
+Unlike my daughter, I have no use for imps who willingly choose to play the role of a caged pet.
+
+I have already struck a deal with your god. Whatever bargain you could offer pales in comparison.
+
+I am a reasonable being and I only seek to offer whatever help I can as an oracle to a divine being in need of assistance."
+*(edited)*
+
+### 📅 Wednesday, Nov 18
+
+**Alastair Tan** · 04:58 · [↗](https://t.me/Path_Wars/66154/190559)
+Rin lowers his head. "I'm sorry, I'll try to do better next time," he apologises.
+
+The shadow crosses his arms, still angled.
+*(edited)*
+
+### 📅 Wednesday, Nov 18
+
+**Path Wars** *(GM)* · 20:53 · [↗](https://t.me/Path_Wars/66154/190699)
+*@Caecgirl*
+
+Jorrik hears the little "oh" and grins, showing a single gold tooth:
+
+"Oh, is right.
+
+Now you're seeing it too."
+
+### 📅 Wednesday, Nov 18
+
+**Path Wars** *(GM)* · 21:10 · [↗](https://t.me/Path_Wars/66154/190713)
+*@Caecgirl*
+
+Jorrik taps the side of his nose:
+
+"Noticing things is the job, friend.
+You pour enough drinks in this place, you see everything.
+
+Anyone else watching him?
+Well, now.
+That's a second question, and I'm a working man.
+
+1 silver, and I'll tell you who he came in with, and who else has an eye on him."
+
+### 📅 Wednesday, Nov 18
+
+**Path Wars** *(GM)* · 21:21 · [↗](https://t.me/Path_Wars/66154/190714)
+*@Caecgirl*
+
+Jorrik's eyes drop to the red house seal on Miracle Max's wrist, then to the backpack:
+
+"New in town too, aren't you?
+I'd remember that beard.
+
+And Grudge let you keep the bag.
+Grudge doesn't let anyone keep anything.
+So what's in it, friend?
+Medicine, is it?"
+
+**Path Wars** *(GM)* · 21:22 · [↗](https://t.me/Path_Wars/66154/190721)
+*@Caecgirl*
+
+At the bar, the sailor lifts the full mug to his lips, counts to 5, and puts it down again.
+
+Jorrik's palm stays where it is, waiting for that silver.
+
+### 📅 Wednesday, Nov 18
+
+**Path Wars** *(GM)* · 22:45 · [↗](https://t.me/Path_Wars/66154/190754)
+*@Nemesiux*
+
+Itchy's eyes go wide for a blink:
+
+"What do you know of the Sin Lords, little mortal?
+
+Is your father one of those Cypher mages?
+
+Like the girl over there..."
+
+**Path Wars** *(GM)* · 22:45 · [↗](https://t.me/Path_Wars/66154/190755)
+*@Nemesiux*
+
+The grin comes back:
+
+"And how old do I look to have been around back then?
+
+Don't answer that.
+
+Hehehe..."
+
+### 📅 Wednesday, Nov 18
+
+**Path Wars** *(GM)* · 22:52 · [↗](https://t.me/Path_Wars/66154/190768)
+*@Nemesiux*
+
+Itchy tilts his head, curious and hooks one of his claws through the bars of his cage:
+
+"And this other imp...
+the one who served the Sin Lord of Greed.
+
+What is this imp's name?
+
+Where is your father keeping the imp...?
+
+I'd very much like to know who else is whispering in your father's ear... before I do..."
+
+**Path Wars** *(GM)* · 22:52 · [↗](https://t.me/Path_Wars/66154/190769)
+*@Nemesiux*
+
+Itchy giggles and taps the brass plate of his cage several times:
+
+"Keep calling me Itchy, Necrila. Hehehe."
+*(edited)*
+
+### 📅 Wednesday, Nov 18
+
+**Path Wars** *(GM)* · 23:01 · [↗](https://t.me/Path_Wars/66154/190777)
+*@altan19931993*
+
+Davy’s single eye drops from Rin’s bowed head to the floorboards.
+
+Davy crosses the hall slowly and stops just short of the shadow, careful not to step on it:
+
+“Don’t be sorry, lad.
+Just be straight with me.
+Is that you doing that?
+Or is it doing that on its own?”
+
+Davy doesn’t reach for his club, but his hand rests near it.
+
+Over by the roulette wheel, Davy glances once towards Ryder.
+*(edited)*
+
+### 📅 Wednesday, Nov 18
+
+**Loren** · 23:56 · [↗](https://t.me/Path_Wars/66154/190791)
+Miracle Max looks down at Jorrik's outstretched palm, then fishes a silver piece from his purse and places it in the waiting hand.
+
+"Well, I can't fault a man for charging for his services. Information is a valuable commodity, after all."
+
+He gives his backpack a fond pat.
+
+"Medicine, indeed. Remedies, tonics, experimental concoctions. A little something for whatever happens to ail you. You'd be surprised what a good potion can do. Sometimes even the mostly dead can make a comeback."
+
+His eyes drift briefly toward the sailor before returning to Jorrik.
+
+He keeps his voice low, "Now, about our friend at the bar. Who did he come in with, and who's keeping an eye on him?"
+*(edited)*
+
+### 📅 Thursday, Nov 19
+
+**Alastair Tan** · 03:26 · [↗](https://t.me/Path_Wars/66154/190841)
+Rin looks up for a moment, then shoots his gaze away before eye contact tingles the back of Davy's mind. 
+
+"He's got a lot of strong opinions. Mostly about food, generally about people who make mistakes because they've haven't thought things through because they don't have the... uh..."
+
+His voice trails off, before it's interrupted by Shadow's head popping out from the ground.
+
+"He means stupid people," said Shadow, grinning with pearly white 'teeth'.
+"Shadow, that's rude!" retorted Rin, pouting as he spun around.
+
+Shadow emerges entirely, rising up from the ground as if levitating straight from it.
+
+"Daddy here—"
+"DON'T CALL ME DADDY!" Rin shouts, covering his face with both hands, mortified.
+*(edited)*
+
+## Week 48 (Nov 23–Nov 29)
+
+### 📅 Monday, Nov 23
+
+**Fuzzy** · 01:38 · [↗](https://t.me/Path_Wars/66154/191838)
+"...man, paperwork to transfer ownership is such a DRAAAAG. Well, at least I'll get paid for the bar in... Uhh... 5 years or so. Yay. Bureaucracy."
+*(edited)*
+
+**Fuzzy** · 01:39 · [↗](https://t.me/Path_Wars/66154/191839)
+"I think this boredom took 5 years off my life."
+*(edited)*
+
+### 📅 Tuesday, Nov 24
+
+**Path Wars** *(GM)* · 04:00 · [↗](https://t.me/Path_Wars/66154/192627)
+*@Caecgirl*
+
+Miracle Max.
+
+Jorrik bites the coin, squints at it, and drops it into his apron.
+
+Jorrik:
+
+"Tonics, huh.
+
+Last bloke selling tonics in here woke up in the harbour.
+
+Not my doing.
+Just saying.
+
+A LOT of snake oil salesmen and dodgy alchemists in this city..."
+
+Jorrik smiles:
+
+"Then again, we ARE all pirates."
+
+And Jorrik laughs, lightening up a bit.
+
+### 📅 Tuesday, Nov 24
+
+**Path Wars** *(GM)* · 04:05 · [↗](https://t.me/Path_Wars/66154/192634)
+*@Caecgirl*
+
+Miracle Max.
+
+Jorrik leans in and lowers his voice:
+
+"Never seen him before tonight.
+
+He came in with 3 others.
+
+They signed the contract, they have played a few hands, and they stay close to a woman with one eye."
+
+Jorrik continues...
+
+### 📅 Tuesday, Nov 24
+
+**Path Wars** *(GM)* · 04:08 · [↗](https://t.me/Path_Wars/66154/192637)
+*@Caecgirl*
+
+Miracle Max.
+
+Jorrik nods at the sailor's stool:
+
+"Not one of them's finished a drink all night.
+
+In here, that's odd.
+
+And the one-eyed woman keeps looking over at him.
+
+Every time he shifts on that stool, she looks.
+
+Mighty strange. Mighty strange, indeed."
+
+### 📅 Tuesday, Nov 24
+
+**Path Wars** *(GM)* · 04:12 · [↗](https://t.me/Path_Wars/66154/192638)
+*@altan19931993*
+
+Rin.
+
+Davy watches the shadow rise off the floorboards.
+
+His hand tightens on his club, then slowly lets his grip go loose.
+
+Davy:
+
+"Right.
+
+So it talks.
+
+And it doesn't do what you tell the shadow to do..."
+
+**Path Wars** *(GM)* · 04:14 · [↗](https://t.me/Path_Wars/66154/192639)
+*@altan19931993*
+
+Rin.
+
+Davy:
+
+"Keep it off the tables while the games are on.
+
+If it touches the cards or the dice, the house will call it cheating.
+
+Then it's my job to throw you both out."
+
+Davy pulls out his pipe, relighting it:
+
+"I need to smoke after talking to you, go inside, don't be a bother or I won't be so nice."
+
+The old orc seems tired but lets you in, keeping his 1 eye on you...
+
+### 📅 Tuesday, Nov 24
+
+**Path Wars** *(GM)* · 04:55 · [↗](https://t.me/Path_Wars/66154/192646)
+*@fuzzystudios*
+
+Tater.
+
+You are now back at your desk in the corner of the hall.
+
+On the desk, the stack of forms hasn't got any shorter.
+
+...
+
+Across the hall, the front door swings open and Davy lets Rin in, pipe smoke drifting in after him.
+
+**Path Wars** *(GM)* · 04:55 · [↗](https://t.me/Path_Wars/66154/192647)
+*@fuzzystudios*
+
+Also...
+
+Welcome back to C00! 
+
+Which bar is Tater transferring to, and who to?
+
+### 📅 Tuesday, Nov 24
+
+**Path Wars** *(GM)* · 05:19 · [↗](https://t.me/Path_Wars/66154/192654)
+*@fuzzystudios*
+
+Tater.
+
+Bored, you look up from the forms and let your eyes wander the hall.
+
+At the bar, the sailor with the untouched mug is on the stool right beside the cashiers' cage now.
+
+His hand rests on the counter, a finger's width from the bars.
+
+### 📅 Tuesday, Nov 24
+
+**Fuzzy** · 06:39 · [↗](https://t.me/Path_Wars/66154/192685)
+Her own bar that was her livelihood before deciding to change career to adventuring
+
+### 📅 Tuesday, Nov 24
+
+**Loren** · 15:52 · [↗](https://t.me/Path_Wars/66154/192790)
+"Grudge made it clear that everything stays in the bag.  And being pirates doesnt make you a bad lot.  More interesting if you ask me."
+
+Miracle Max strokes his beard thoughtfully, glancing once more toward the sailor and then toward the one-eyed woman.
+
+"Four of them, eh? And not a drop between them. Either they're remarkably disciplined drinkers, or remarkably poor pirates."
+
+He gives Jorrik a knowing smile and settles back in his chair.
+
+"Well, I suppose I'll keep my eyes open. Funny how the people who aren't drinking in a pirate establishment tend to be the ones worth watching."
+
+He taps a finger against the glass.
+
+"Thanks for the tip, friend. Seems I've found myself in a rather interesting establishment."
+*(edited)*
+
+### 📅 Wednesday, Nov 25
+
+**Alastair Tan** · 14:32 · [↗](https://t.me/Path_Wars/66154/192936)
+"Can I... stay outside?" asks Rin.
+
+"What little Rin is saying is that he doesn't want to be near the gamblers. Because he feels bad whenever someone loses," said the shadow, tossing a coin he somehow acquired from Rin's pockets, "Even if it's the house."
+
+Rin nods.
+
+"And he makes people reconsider their life choices if he hangs out near the bar. And so do I." The shadow smirked, and then slipped the coin back into Rin's pockets.
+
+"I'll... go be in a quiet corner. Maybe where people sit and try not to cry about things they've lost."
+
+## Week 49 (Nov 30–Dec 06)
+
+### 📅 Monday, Nov 30
+
+**Path Wars** *(GM)* · 08:23 · [↗](https://t.me/Path_Wars/66154/193519)
+*@fuzzystudios*
+
+Tater.
+
+Your own bar.
+Now gone...
+Those years of your life...
+
+A drink and a rag exchanged for the risky but more profitable life of adventure!
+
+...
+
+Over at the bar, the sailor's finger now rests against the bars of the cashiers' cage.
+
+Across the hall, the woman with one eye stands up from her table.
+
+
+---
+
+## 📊 Month Summary
+
+- **Total messages:** 82 (61 GM, 21 player)
+- **Unique posters:** 7
+- **Active days:** 15/30
+- **Words written:** ~5,289
+
+**Most active:**
+- Path Wars: 61 messages
+- Loren: 8 messages
+- Alastair Tan: 4 messages
+- Horia Constantinescu: 3 messages
+- Fuzzy: 3 messages
