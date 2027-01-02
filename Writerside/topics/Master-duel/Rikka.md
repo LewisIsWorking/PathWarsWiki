@@ -345,7 +345,64 @@ Mudan Tributes Rikka Princess (Konkon) → Konkon sets Moonlit → Moonlit: Prim
 **Final vs-Natasha PredaRikka (45, 22 Nov 2026):** Droll 2, Petal 1, Byblisp 1, Longinephila 2, Dracaena 3, Maxx "C" 1, Ash 3, Lilizard 1, Cactus Bouncer 1, Rikka Princess 1, Fuwalos 1, Meowls 2, Mudan 2, Black Princess 3, Hellebore 1, Primrose 1, Instant Fusion 1, Glamour 2, Triple Tactics Talent 1 (was Thrust), Predaprimitive 3, Moonlit Waters 3, Konkon 1, Super Poly 2, Forbidden Droplet 1, Evenly Matched 1, Rikka Sheet 1, Dominus Impulse 3.
 Monte Carlo (200k hands): brick going 1st 5.1%; going 2nd 2.5%; going 2nd with a Super Poly / Droplet route 86.6%; at least one hand trap for her turn 80.7%.
 
-## Lewis's current PredaRikka list (deck "PredaRikka | 2026-11-21", screenshot 25 Nov 2026)
+## PredaRikkaRD: Lewis's current list (29 Dec 2026)
+
+Deck "PredaRikkaRD | 2026-12-29", from the deck view on 2 Jan 2027. The checker and `quick find` now use this list by default.
+
+**Main Deck (42):**
+- **Monsters (24):** Droll & Lock Bird 2, Rikka Petal 1, Predaplant Byblisp 1, Predaplant Longinephila 2, Princess Dracaena 1, Maxx "C" 1, Ghost Ogre 1, Predaplant Ophrys Scorpio 1, Ash Blossom 3, Predaplant Lilizard 1, Rikka Princess 1, Mudan 2, Rikka Black Princess 3, Hellebore 1, Primrose 1, Nibiru 2.
+- **Spells (13):** Foolish Burial 1, Instant Fusion 1, Fusion Substitute 1, Rikka Glamour 1, Triple Tactics Talent 1, Predaprimitive 3, Rikka Moonlit Waters 2, Rikka Konkon 1, Super Polymerization 2.
+- **Traps (5):** Infinite Impermanence 3, Rikka Sheet 1, Dominus Impulse 1.
+
+**Extra Deck (15):** Ambulomelides, Garura, Daredevil, Dragostapelia, Starving Venom, Bal Teah, Rikka Queen Strenna, Kanzashi, Sacred Queen Strenna, Teardrop ×2, Hyperyton, Teardrop the Rikka Sacred Queen, Jasmine, **Sylvan Dancepione** (no Mudragon).
+
+**What changed for the lines**
+- **No Cactus Bouncer.** F1, F3, F7, the proven Predaprimitive line, Line C and Hand 6 all used Cactus and fail as written. Moonlit Waters alone has no checked line in this list yet.
+- **Still pass:** Line 1 (Petal), F4, F5, F6, F8, F9 (without Cactus), F10, and most going-second breaks.
+- **No Mudragon:** the two Mudragon lines (Elfnote, Sky Striker) fail. Garura-first still works.
+- **Fusion Substitute is always treated as "Polymerization".** Lilizard's add finds it, and so does Predaprimitive. The older "dead text" notes don't apply to this list.
+
+All lines below are **UNTESTED** and pass the checker (`tools/line-check/lines_rd.cue`).
+
+### RD1: Longinephila + Black Princess (Dragostapelia)
+1. **Normal Summon Longinephila:** add **Predaprimitive**. Predaprimitive: send **Byblisp**, add **Instant Fusion**. Byblisp: add **Lilizard**.
+2. Special Summon **Lilizard**: add **Fusion Substitute**.
+3. **Instant Fusion** → **Ambulomelides** (adds a spare Predaprimitive).
+4. **Fusion Substitute:** Ambulomelides + Lilizard → **Dragostapelia**, in the **Extra Monster Zone**.
+5. Special Summon **Black Princess** from hand. Tribute **Longinephila** → **Mudan**.
+6. **R**, steps 1 to 6, but don't attach with Hyperyton yet.
+7. **Fusion Substitute (GY):** banish it, return Ambulomelides to the Extra Deck, draw 1. Chain **Hyperyton**: attach **Predaprimitive** (a Spell).
+
+**End:** Teardrop, Hyperyton (Monster + Spell), Sacred Queen Strenna, Primrose, Dragostapelia, Konkon, set Sheet; Rikka Princess in GY.
+
+**If Longinephila or Predaprimitive is negated:** go straight to step 5, then **R**. You only lose Dragostapelia.
+
+### RD2: Predaprimitive alone
+1. **Predaprimitive:** send **Byblisp**, add **Instant Fusion**. Byblisp: add **Lilizard**.
+2. **Instant Fusion** → **Ambulomelides**: add **Longinephila**. **Normal Summon Longinephila** (adds a spare Predaprimitive).
+3. Special Summon **Lilizard** (add Fusion Substitute, keep it).
+4. **F4**, Longinephila version, from "Ambulomelides Tributes itself".
+
+**End:** as F4.
+
+### RD3: Instant Fusion alone
+1. **Instant Fusion** → **Ambulomelides**: add **Longinephila**. **Normal Summon Longinephila:** add **Predaprimitive**.
+2. **Predaprimitive:** send **Byblisp**, add **Super Poly** (hold it). Byblisp: add **Lilizard**.
+3. As RD2 from step 3.
+
+### RD4: Predaprimitive + Petal + Lilizard (+ Glamour)
+Opening hand vs Luke, going first, 2 Jan 2027 (Petal, Lilizard, Glamour, Predaprimitive, Super Poly).
+1. **Predaprimitive:** send **Byblisp**, add **Instant Fusion**. Byblisp: add **Longinephila** (keep her).
+2. **Instant Fusion** → **Ambulomelides** (adds a spare Predaprimitive). Special Summon **Lilizard**: add **Fusion Substitute**.
+3. **Fusion Substitute:** Ambulomelides + Lilizard → **Dragostapelia** (Extra Monster Zone).
+4. **Normal Summon Petal:** send **Black Princess**. Black Princess from the GY, Tribute **Petal** → **Mudan**. Then **R** without Hyperyton's attach.
+5. **Glamour**, no Tribute: add **Black Princess #3**. Chain **Hyperyton**: attach **Predaprimitive**. Then Fusion Substitute (GY): draw 1.
+
+**If Predaprimitive is negated:** step 4 on (Line 1).
+
+**Under Droll (after Predaprimitive's search):** Instant Fusion → Ambulomelides; Lilizard; Ambulomelides Tributes itself → Longinephila; Bal Teah; Lilizard back; Longinephila (GY) counter on Bal Teah; Byblisp revives; Jasmine; Jasmine Tributes Byblisp → Black Princess; Normal Summon Petal and send **Hellebore**; Black Princess Tributes Petal → Mudan; Sacred Queen Strenna → Rikka Queen Strenna (+ Rikka Princess); Hellebore Tributes Rikka Queen Strenna → Hyperyton + set Sheet. End: Hyperyton, Sacred Queen Strenna, Hellebore, Jasmine, Sheet.
+
+## Lewis's previous PredaRikka list (deck "PredaRikka | 2026-11-21", screenshot 25 Nov 2026)
 
 **Main Deck (45):**
 - **Monsters (26):** Droll & Lock Bird 2, Rikka Petal 1, Predaplant Byblisp 1, Predaplant Longinephila 2, Princess Dracaena 3, Maxx "C" 1, Ash Blossom 3, Predaplant Lilizard 1, Cactus Bouncer 1, Rikka Princess 1, Mulcharmy Purulia 2, Mulcharmy Fuwalos 1, Mudan 2, Rikka Black Princess 3, Hellebore 1, Primrose 1.
