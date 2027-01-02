@@ -293,19 +293,40 @@ lines: "Luke going 2nd: Petal negated by Impermanence, still lethal": {
 }
 
 
-// Turn 4 of the same game. Luke: 1800 LP, Black Luster Soldier (3000, Attack, Special Summoned), Skull Archfiend, 3 face-down.
-// Venom gains the Soldier's 3000 (no target, so "unaffected" doesn't matter): 5800 into the Soldier = 2800 damage.
-// lp below is 1800 + the Soldier's 3000 ATK, because the attack goes into it.
-lines: "Luke turn 4: Super Poly Byblisp + Skull Archfiend, Venom hits Black Luster Soldier for 2800": {
-	source: "Claude, 2 Jan 2027, from card text"
+// Turn 4 of the same game, WON 2 Jan 2027. Luke: 1800 LP, Black Luster Soldier (4500, Attack), Skull Archfiend, 3 face-down, 1 set.
+// Venom targets the Soldier: ATK 0 and negated. 2800 into 0 wins. This is what Lewis played.
+_lukeT4: {
+	steps: [
+		{card: "Super Polymerization", action: "activate", zone: "field", effect: "activate", fromHand: ["Dominus Impulse"], consumes: ["Predaplant Byblisp", "opp:Skull Archfiend of Chaos"], summons: "Starving Venom Fusion Dragon of the Four Heavenly Dragons"},
+		{card: "Starving Venom Fusion Dragon of the Four Heavenly Dragons", action: "effect", effect: "zero", note: "target Black Luster Soldier"},
+	]
+}
+lines: "Luke turn 4: Super Poly Byblisp + Skull Archfiend, Venom zeroes Black Luster Soldier": {
+	source: "Claude + Lewis, 2 Jan 2027 (played, won)"
+	status: "proven"
+	deck:   "PredaRikkaRD"
+	hand: ["Dominus Impulse"]
+	startField: ["Predaplant Byblisp", "Rikka Petal", "Super Polymerization", "Rikka Konkon"]
+	oppField: ["Skull Archfiend of Chaos"]
+	steps: _lukeT4.steps
+	end: {mmz: ["Starving Venom Fusion Dragon of the Four Heavenly Dragons", "Rikka Petal"]}
+	lethal: {lp: 1800, attackers: ["Starving Venom Fusion Dragon of the Four Heavenly Dragons"]}
+}
+
+// Lewis's point after the game: one attacker loses to one trap. Petal was free, so Jasmine (1800) is a second attacker that is
+// exact lethal on her own into the 0 ATK Soldier. Attack with Jasmine first.
+lines: "Luke turn 4, safer: Jasmine as a second lethal attacker": {
+	source: "Lewis's idea, Claude's line, 2 Jan 2027"
 	status: "untested"
 	deck:   "PredaRikkaRD"
-	hand: ["Ash Blossom & Joyous Spring"]
-	startField: ["Predaplant Byblisp", "Super Polymerization"]
+	hand: ["Dominus Impulse"]
+	startField: ["Predaplant Byblisp", "Rikka Petal", "Super Polymerization", "Rikka Konkon"]
 	oppField: ["Skull Archfiend of Chaos"]
-	steps: [
-		{card: "Super Polymerization", action: "activate", zone: "field", effect: "activate", fromHand: ["Ash Blossom & Joyous Spring"], consumes: ["Predaplant Byblisp", "opp:Skull Archfiend of Chaos"], summons: "Starving Venom Fusion Dragon", note: "discard whatever you drew"},
-	]
-	end: {emz: ["Starving Venom Fusion Dragon"]}
-	lethal: {lp: 4800, attackers: ["Starving Venom Fusion Dragon"], bonus: {"Venom gains Black Luster Soldier's ATK": 3000}}
+	steps: list.Concat([_lukeT4.steps, [
+		{card: "Rikka Petal", action: "effect", effect: "take", lock: "plant", fromDeck: ["Rikka Princess"], note: "add Rikka Princess"},
+		{card: "Rikka Princess", action: "special_summon", zone: "hand", effect: "summon_self", lock: "plant"},
+		{card: "Aromaseraphy Jasmine", action: "link", zone: "extra", consumes: ["Rikka Petal", "Rikka Princess"]},
+	]])
+	end: {mmz: ["Starving Venom Fusion Dragon of the Four Heavenly Dragons"], emz: ["Aromaseraphy Jasmine"]}
+	lethal: {lp: 1800, attackers: ["Aromaseraphy Jasmine"]}
 }

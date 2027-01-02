@@ -147,6 +147,11 @@ Record which ending you used in the game log below.
 ## Coaching mistakes to avoid (25 Nov 2026)
 
 Errors in live advice this session; check these before sending a line:
+- **Lethal with one attacker isn't finished (Lewis, 2 Jan 2027).** One trap on that attacker saves them. With time on the clock, use the free cards first to make a second lethal attacker, and attack with the less important one. Example: "Second attacker" in the Luke section below.
+- **Super Poly has to be Set to work on their turn**, and it always needs a discard. An empty hand turns it off.
+- **Monsters "unaffected by activated effects" can't be Super Poly material** (Master Duel didn't offer Magician of Dark Chaos). Tribute them through Konkon, or target them if their text allows it.
+- **Rikka Sheet stops the monster's effects for the turn**, so a stolen Black Luster Soldier can't use its second attack.
+- **Check the exact card in the deck.** Lewis's Starving Venom is the **Four Heavenly Dragons** version, which has different effects from the original.
 - **A Normal Summon is always in Attack.** Defence means a face-down Set, which doesn't trigger "if Normal Summoned" searches.
 - **Once-per-turn cards:** only 1 Rikka Glamour, 1 Moonlit Waters, 1 Predaprimitive, 1 Rikka Sheet per turn. A second copy in hand is a discard.
 - **Copy counts:** PredaRikka runs 1 Rikka Princess, 1 Lilizard, 1 Hellebore, 1 Primrose, 1 Petal. Don't plan to attach a card and then search it.
@@ -183,6 +188,7 @@ Errors in live advice this session; check these before sending a line:
 | 25 Nov 2026 | Unknown (ranked) | 1st | **Won** (surrender, turn 1) | Sample Hand 6 (Mudan, Instant Fusion, Triple Tactics Talent, Predaprimitive, Moonlit Waters). Coached without the skill. Advice said "Moonlit: add Black Princess, send Black Princess #2", which is illegal (the two must have different names), so Mudan #2 went to the GY. Lewis improvised to Konkon, Primrose, Sacred Queen Strenna, Rikka Queen Strenna, Longinephila, set Glamour; hand Lilizard, Instant Fusion, TTT, Super Poly. They surrendered. Full line for the hand is under Sample Hand 6. |
 | 25 Nov 2026 | Sky Striker (ranked, ニノマエ) | 2nd | **Lost** (time limit, turn 4) | Sample Hand 7 into Zero + 4 sets. Moonlit (Mudan), Black Princess → Petal; **Widow Anchor** negated and stole Petal. Predaprimitive (Super Poly), Byblisp → Longinephila, Normal Summoned; Zero Tributed for Raye + Roze and destroyed it. Lilizard Tributed for Mudan; **Forbidden Crown** negated Mudan's search. Glamour (Tributing Byblisp) → Rikka Princess + Cactus. Ended Rikka Princess + Mudan, Super Poly set but **dead** (the Rikka locks were already on). Coaching mistakes: no full plan up front, told him to change a position he couldn't, implied Glamour/Moonlit must Tribute. Survived their turn 3; turn 4 **Widow Anchor** stole Petal, then Mudan, and the **duel clock ran out** (Lewis 10:14 used, them 9:13). Waiting on step-by-step coaching cost the time. |
 | 25 Nov 2026 | Ryuuku (ranked, Horus) | 1st | **Lost** | Sample Hand 8 (Dracaena, Mudan, Hellebore, Predaprimitive, Forbidden Droplet). Live line Tribute Summoned Mudan with Dracaena (spent the Normal Summon), Moonlit added Mudan #2, and **Rikka Queen Strenna got no material**. Ended Sacred Queen Strenna (0), Rikka Queen Strenna (0, can't float), Primrose, Rikka Princess, Byblisp, Konkon; hand Longinephila, Mudan, Hellebore, Super Poly, Droplet. No Teardrop, no Sheet, no Hyperyton. Better line under Sample Hand 8. Turn 5: 2500 LP, empty field into Imsety, Hapi, Duamutef, Obelisk, a 4300 Serpent/Scorpion, both Sarcophagi, Apophis + Canopic. Advice was Instant Fusion → Ambulomelides → Mudan → Cactus; Cactus doesn't stop attacks. No line survived (see "Turn 5 vs Ryuuku"). |
+| 2 Jan 2027 | Light and Darkness Ritual (room match, Luke, game 2) | 2nd | **Won** (turn 4) | PredaRikkaRD. Hand: Droll, Petal, Rikka Princess, Mudan, Predaprimitive, into Magician of Dark Chaos, Skull Archfiend of Chaos, Mind Shuffle and 2 sets. **Impermanence** hit Petal. Mudan Tributed her, then Konkon Tributed Magician and Teardrop Tributed Skull Archfiend. Rikka Princess negated Skull Archfiend's search. 6200 damage. Turn 3: Black Luster Soldier and Chaos Magical Hats; Lewis fell to 3500. Turn 4: **Super Poly** (Byblisp + Skull Archfiend) → **Starving Venom (Four Heavenly Dragons)**, the Soldier to 0 ATK, 2800 damage for game. |
 
 ## PredaRikka (Lewis's second Rikka deck, 21 Nov 2026)
 
@@ -354,7 +360,7 @@ Deck "PredaRikkaRD | 2026-12-29", from the deck view on 2 Jan 2027. The checker 
 - **Spells (13):** Foolish Burial 1, Instant Fusion 1, Fusion Substitute 1, Rikka Glamour 1, Triple Tactics Talent 1, Predaprimitive 3, Rikka Moonlit Waters 2, Rikka Konkon 1, Super Polymerization 2.
 - **Traps (5):** Infinite Impermanence 3, Rikka Sheet 1, Dominus Impulse 1.
 
-**Extra Deck (15):** Ambulomelides, Garura, Daredevil, Dragostapelia, Starving Venom, Bal Teah, Rikka Queen Strenna, Kanzashi, Sacred Queen Strenna, Teardrop ×2, Hyperyton, Teardrop the Rikka Sacred Queen, Jasmine, **Sylvan Dancepione** (no Mudragon).
+**Extra Deck (15):** Ambulomelides, Garura, Daredevil, Dragostapelia, Starving Venom (**Four Heavenly Dragons** version), Bal Teah, Rikka Queen Strenna, Kanzashi, Sacred Queen Strenna, Teardrop ×2, Hyperyton, Teardrop the Rikka Sacred Queen, Jasmine, **Sylvan Dancepione** (no Mudragon).
 
 **What changed for the lines**
 - **No Cactus Bouncer.** F1, F3, F7, the proven Predaprimitive line, Line C and Hand 6 all used Cactus and fail as written. Moonlit Waters alone has no checked line in this list yet.
@@ -422,6 +428,21 @@ Opening hand vs Luke, going first, 2 Jan 2027 (Petal, Lilizard, Glamour, Predapr
 The two Level lines pass the checker (`lines_rd.cue`, "Dancepione: ..."), both **UNTESTED**.
 
 Sources: [Yusodus' Rikka guide](https://www.masterduelmeta.com/articles/guides/rikka-yusodus), [FMProductions' list](https://www.masterduelmeta.com/top-decks/master-i/november-2026/rikka/fmproductions/YlPus/).
+
+### Starving Venom: the Four Heavenly Dragons version
+- 2 DARK monsters on the field. Level 8, 2800 ATK, Dragon, always a "Predaplant" card.
+- **When Special Summoned:** target 1 other face-up monster. Its ATK becomes 0, its effects are negated and it becomes DARK.
+- **Quick Effect, when they activate something:** Fusion Summon a DARK Fusion Monster using DARK monsters on either field, including Venom. The monster it just hit is DARK, so Venom + that monster → **Dragostapelia** gets away from removal (from card text, UNTESTED).
+- Lines written for the original Venom still work as removal, but ignore any "gains ATK" step.
+
+### Luke's Light and Darkness Ritual deck (going second, 2 Jan 2027)
+Board: Magician of Dark Chaos, Skull Archfiend of Chaos, Mind Shuffle, 2 sets. Lines are in `lines_rd.cue` ("Luke going 2nd", "Luke turn 4").
+
+1. **Magician of Dark Chaos:** Tribute it through **Konkon**, or target it with small **Teardrop**. Super Poly can't use it.
+2. **Skull Archfiend:** Teardrop Tributes it. **Rikka Princess** negates its search from the GY. Later it's good Super Poly material.
+3. **Impermanence on Petal:** Mudan from hand Tributes her and adds Konkon. Konkon Sets Moonlit Waters, and its Tribute removes Magician.
+4. **Turn 4 win (PROVEN):** Super Poly, Byblisp + Skull Archfiend → Starving Venom; Black Luster Soldier to 0 ATK; attack it.
+5. **Second attacker (UNTESTED, passes the checker):** before attacking, Petal adds Rikka Princess, summon her, then Petal + Princess → **Jasmine** (1800). That was exact lethal into the 0 ATK Soldier. Attack with Jasmine first, then Venom.
 
 ## Lewis's previous PredaRikka list (deck "PredaRikka | 2026-11-21", screenshot 25 Nov 2026)
 

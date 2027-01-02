@@ -39,7 +39,7 @@ decks: {
 			"Garura, Wings of Resonant Life": 1
 			"Predaplant Daredevil": 1
 			"Predaplant Dragostapelia": 1
-			"Starving Venom Fusion Dragon": 1
+			"Starving Venom Fusion Dragon of the Four Heavenly Dragons": 1
 			"Predaplant Bal Teah": 1
 			"Rikka Queen Strenna": 1
 			"Kanzashi the Rikka Queen": 1
