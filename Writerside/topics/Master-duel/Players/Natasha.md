@@ -2,6 +2,10 @@
 
 Master Duel collection notes and her Horus Dragoon deck. Updated 9 Nov 2026.
 
+## Latest match (2 Jan 2027)
+
+Lost to Lewis's PredaRikkaRD on turn 2. Still on Horus: Planet Pathfinder → Walls of the Imperial Tomb. **Droll on that add stopped the turn**, and Pathfinder's own Tribute let Lewis summon Primrose from the hand. See [Rikka](Rikka.md).
+
 ## Deck: Horus Dragoon (final, 9 Nov 2026)
 
 Horus core from donahead's Master I list (Apr 2026); Dragoon package from Huncho's Dark Magician list (top 4, Meta Weekly, 6 Nov 2026). Route to Dragoon: Apprentice / Black Magic / Curtain → banish a Level 6+ DARK Spellcaster for Dark Magician of Destruction (any Spell that turn) → search Gaze → Gaze → Red-Eyes Dark Dragoon.

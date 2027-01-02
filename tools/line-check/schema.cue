@@ -403,6 +403,7 @@ _linkRace: {
 // Fusion Monsters whose materials are checked, and what they need.
 _fusionRule: {
 	"Starving Venom Fusion Dragon":   "dark2"
+	"Starving Venom Fusion Dragon of the Four Heavenly Dragons": "dark2"
 	"Garura, Wings of Resonant Life": "garura"
 	"Predaplant Daredevil":           "daredevil"
 	"Mudragon of the Swamp":          "mudragon"

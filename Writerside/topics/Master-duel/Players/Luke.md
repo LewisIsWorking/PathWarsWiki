@@ -2,13 +2,30 @@
 
 Luke is new to Master Duel (Nov 2026). He's building a **budget Sky Striker** deck with no UR hand traps. See also [My decks](My-decks.md).
 
+## Latest deck seen: Light and Darkness Ritual (2 Jan 2027)
+
+Seen in two room matches against Lewis's PredaRikkaRD. Card text checked on ProjectIgnis BabelCDB.
+
+| Card | What to watch for |
+| --- | --- |
+| **Magician of Dark Chaos - Black Chaos** (2800) | Unaffected by activated effects that don't target it. Targets 1 card and banishes it face-down. Gets a Spell back from the GY |
+| **Black Luster Soldier - Soldier of Light and Darkness** (3000) | Unaffected by activated effects that don't target it. Not destroyed by battle. Banishes 1 card when summoned. +1500 ATK and a second attack after destroying a monster |
+| **Skull Archfiend of Chaos** (2500) | Sent to the GY: adds a Ritual Monster. Comes back from the GY by returning 3 cards |
+| **Black Skull Dragon, the Archfiend of Unity** (3200) | Discards a Quick-Play or Ritual Spell to summon itself |
+| **Mind Shuffle** | Adds a monster, then discards 1. Swaps a Level 7+ monster when you activate something |
+| **Chaos Magical Hats** | Answers a monster effect or Normal Spell/Trap by hiding a monster among 3 Spells/Traps |
+| **Chaos Mystic Box** (likely) | If you destroy it, they can summon a Ritual Monster from the Deck, so don't attack it as a hat |
+| **Droll & Lock Bird, Infinite Impermanence** | Droll hit Byblisp's search in game 1, Impermanence hit Petal in game 2 |
+
+**What works:** Konkon's Tribute, small Teardrop (she targets), Rikka Princess on Skull Archfiend, and Super Poly on Skull Archfiend. See [Rikka](Rikka.md).
+
 ## How he got started (20 Nov 2026)
 
 - Pulled the Power Up selection pack (staples), then unlocked both Sky Striker secret packs by pulling.
 - Pulled **Sky Striker Awakening** (the only source of Linkage!). He got Kagari ×1, H.A.M.P., Shizuku, Hayate and Kaina, plus off-archetype cards.
 - Dismantled spares. **CP after dismantling:** N 230, R 220, SR 100, UR 90.
 
-## Current deck: "Sky striker" (20 Nov 2026)
+## Earlier deck: "Sky striker" (20 Nov 2026)
 
 Read from screenshots of his deck builder. Names marked **?** were too small to read and are guessed from the artwork. **Dimmed** means he doesn't own the card yet.
 

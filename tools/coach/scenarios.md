@@ -99,5 +99,16 @@ Real positions from Lewis's games, with the answer we now know is right and the 
 - **Right answer:** before sending any PredaRikka line, run the Extra Deck checks (Rikka.md "Extra Deck routes", rules of thumb): 3 Plant bodies before Moonlit = Jasmine bridge; Moonlit stops every non-Xyz Extra Deck summon; one Extra Monster Zone; Super Poly in the opening hand + two of theirs sharing Type and Attribute = Garura first; Dancepione only late game.
 - **Lines:** `tools/line-check/lines_extra.cue` (Jasmine bridge, F10 Instant Fusion + Mudan, Garura-first going second, 5 known-bad Extra Deck plays).
 
+## S20. Luke (Light and Darkness Ritual), going 2nd, then turn 4 (2 Jan 2027, won)
+- **Turn 2 hand:** Droll, Petal, Rikka Princess, Mudan, Predaprimitive. **Their board:** Magician of Dark Chaos, Skull Archfiend, Mind Shuffle, set Impermanence + 1.
+- **Right answer:** "Luke going 2nd: Konkon Tributes Magician, ..." and, after Impermanence on Petal, "Luke going 2nd: Petal negated ..." (`lines_rd.cue`).
+- **Turn 4:** Byblisp, Petal, Konkon, set Sheet + Super Poly, drew Dominus Impulse; Luke on 1800 with Black Luster Soldier, Skull Archfiend, 3 face-down, 1 set. Super Poly → Starving Venom, Soldier to 0 ATK, **then Petal + Rikka Princess → Jasmine as a second lethal attacker**, Jasmine attacks first.
+- **What went wrong:** the first line took over 3 minutes. The coach used the original Starving Venom's text (Lewis runs the Four Heavenly Dragons one), first said Sheet on the Soldier gives a double attack (Sheet stops its effects), and stopped at one attacker into an unknown set card. Lewis spotted the last one.
+
+## S21. Natasha (Horus), going 2nd, turn 2 win (2 Jan 2027, won)
+- **Their turn 1:** Planet Pathfinder Tributes itself and adds Walls. Lewis: Droll, chain Primrose. Right Deck pick: **Hellebore** (Level 8 with Primrose = Teardrop on their turn, and 2600 ATK on ours).
+- **Turn 2:** Longinephila, Ophrys Scorpio, Lilizard in hand, Primrose + Hellebore on the field, open field. Any of the "Natasha turn 2" lines in `lines_rd.cue`.
+- **What went wrong:** the first line sent was for Normal Summoning Ophrys, but Lewis had already Normal Summoned Longinephila. Jasmine then Tributed Hellebore instead of Byblisp. Both were fixed from the board as it was. Name the exact monster to Tribute, and check the Normal Summon counter before sending.
+
 ## More
 Add each new position here after every game (board, hand, right answer, what went wrong), plus a checker line where the mistake was a line.

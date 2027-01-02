@@ -38,6 +38,8 @@ cards: {
 	"Predaplant Ophrys Scorpio": {kind: "monster", race: "Plant", attr: "DARK", level: 3, effects: ["summon_predap"], atk: 1200} // on Normal/Special Summon: send 1 monster from hand to the GY, summon a Predaplant from the Deck
 	"Ghost Ogre & Snow Rabbit": {kind: "monster", race: "Psychic", attr: "LIGHT", level: 3, tuner: true, effects: ["destroy"], atk: 0}
 	"Nibiru, the Primal Being": {kind: "monster", race: "Rock", attr: "LIGHT", level: 11, effects: ["summon_self"], atk: 3000}
+	"Magician of Dark Chaos - Black Chaos": {kind: "monster", race: "Spellcaster", attr: "DARK", level: 8, effects: ["recover", "banish"], atk: 2800} // Ritual. Unaffected by your activated effects unless they target it; their Spells/Traps can't be destroyed or banished (sending is fine)
+	"Skull Archfiend of Chaos": {kind: "monster", race: "Fiend", attr: "DARK", level: 6, effects: ["summon_self", "search"], atk: 2500} // sent to GY: sends a Ritual Spell, adds its Ritual Monster
 	"Super Polymerization": {kind: "spell", effects: ["activate"], notOpt: ["activate"]}
 	"Polymerization": {kind: "spell", effects: ["activate"], notOpt: ["activate"]}
 	"Predaplant Ambulomelides": {frame: "fusion", kind: "monster", race: "Plant", attr: "DARK", level: 5, effects: ["search", "tribute"], addEffects: ["search"], atk: 1000}
@@ -45,6 +47,7 @@ cards: {
 	"Aromaseraphy Jasmine": {frame: "link", kind: "monster", race: "Plant", attr: "LIGHT", level: 2, effects: ["tribute", "search"], atk: 1800, defEffects: ["tribute"]} // 2 Plants; arrows down-left + down-right
 	"Sylvan Dancepione": {frame: "link", kind: "monster", race: "Plant", attr: "WIND", level: 2, effects: ["excavate", "level"], atk: 1200} // 2 Plants; arrows down-left + down-right. excavate: on Link Summon, 1-3 cards, Special Summon up to 2 Plants (not Link material: list them in noLink), rest to GY. level: monsters it points to become a GY Plant's Level (setLevel)
 	"Predaplant Daredevil": {frame: "fusion", kind: "monster", race: "Plant", attr: "DARK", level: 6, atk: 2200}
+	"Starving Venom Fusion Dragon of the Four Heavenly Dragons": {frame: "fusion", kind: "monster", race: "Dragon", attr: "DARK", level: 8, effects: ["zero", "fuse"], atk: 2800} // the copy in Lewis's deck. Zero: targets, ATK 0 + negate + DARK. Quick: fuses itself away when they activate
 	"Starving Venom Fusion Dragon": {frame: "fusion", kind: "monster", race: "Dragon", attr: "DARK", level: 8, effects: ["atk", "copy", "destroyed"], atk: 2800}
 	"Garura, Wings of Resonant Life": {frame: "fusion", kind: "monster", race: "Winged Beast", attr: "DARK", level: 6, effects: ["draw"], atk: 1500} // battle damage involving it is doubled; draws 1 when sent to the GY (e.g. as Xyz material)
 	"Predaplant Dragostapelia": {frame: "fusion", kind: "monster", race: "Plant", attr: "DARK", level: 8, effects: ["counter"], atk: 2700} // 1 Fusion Monster + 1 DARK monster. counter: Quick Effect, target 1 of theirs, Predator Counter (it becomes Level 1); their activated monster effects with a counter are negated on resolution
