@@ -528,3 +528,45 @@ lines: "Natasha turn 2 (played, won): Hellebore revives off Rikka Queen Strenna,
 	end: {mmz: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Predaplant Byblisp"], emz: ["Aromaseraphy Jasmine"]}
 	lethal: {lp: 8000, attackers: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Aromaseraphy Jasmine"]}
 }
+
+// vs Jack (Cyber Dragon), 2 Jan 2027, going first: Byblisp, Longinephila, Lilizard, Talent, Moonlit Waters.
+// Jack used Infinite Impermanence on the Normal Summoned Longinephila, so there is no search.
+lines: "RD 1st vs Jack: Longinephila negated, Lilizard + Moonlit Waters (Dragostapelia + Rikka)": {
+	source: "Claude, 2 Jan 2027, vs Jack, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Predaplant Byblisp", "Predaplant Longinephila", "Predaplant Lilizard", "Triple Tactics Talent", "Rikka Moonlit Waters"]
+	steps: [
+		{card: "Predaplant Longinephila", action: "normal_summon", zone: "hand", note: "her search was negated"},
+		{card: "Predaplant Lilizard", action: "special_summon", zone: "hand", effect: "summon_self", fromDeck: ["Fusion Substitute"], note: "add Fusion Substitute"},
+		{card: "Fusion Substitute", action: "activate", zone: "hand", effect: "activate", consumes: ["Predaplant Longinephila", "Predaplant Lilizard"], summons: "Predaplant Ambulomelides"},
+		{card: "Predaplant Ambulomelides", action: "effect", effect: "search", fromDeck: ["Predaprimitive"]},
+		{card: "Predaprimitive", action: "activate", zone: "hand", effect: "activate", lock: "plant_or_dragon", fromDeck: ["Predaplant Ophrys Scorpio", "Instant Fusion"], note: "send Ophrys, add Instant Fusion"},
+		{card: "Predaplant Ambulomelides", action: "effect", effect: "tribute", consumes: ["Predaplant Ambulomelides"], summons: "Predaplant Longinephila#2", fromDeck: ["Predaplant Longinephila"], note: "Tribute herself"},
+		{card: "Fusion Substitute", action: "effect", zone: "gy", effect: "recycle", note: "return Ambulomelides, draw 1"},
+		{card: "Instant Fusion", action: "activate", zone: "hand", effect: "activate", summons: "Predaplant Ambulomelides", note: "pay 1000 LP; no effects left this turn"},
+		{card: "Predaplant Longinephila", action: "effect", zone: "gy", effect: "gy", note: "banish: Set the banished Fusion Substitute"},
+		{card: "Fusion Substitute", action: "activate", zone: "field", effect: "activate", consumes: ["Predaplant Ambulomelides", "Predaplant Longinephila#2"], summons: "Predaplant Dragostapelia", note: "Extra Monster Zone"},
+		{card: "Rikka Moonlit Waters", action: "activate", zone: "hand", effect: "activate", lock: "extra_plant_xyz", fromDeck: ["Mudan the Rikka Fairy", "Rikka Black Princess"], note: "no Tribute: add Mudan, send Black Princess"},
+		{card: "Rikka Black Princess", action: "special_summon", zone: "gy", effect: "summon_self", lock: "plant"},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", fromHand: ["Predaplant Byblisp"], summons: "Rikka Petal", fromDeck: ["Rikka Petal"], note: "Tribute Byblisp from hand"},
+		{card: "Rikka Petal", action: "effect", effect: "take", lock: "plant", fromDeck: ["Primrose the Rikka Fairy Duo"], note: "add Primrose"},
+		{card: "Mudan the Rikka Fairy", action: "special_summon", zone: "hand", effect: "summon_self", consumes: ["Rikka Petal"]},
+		{card: "Mudan the Rikka Fairy", action: "effect", effect: "search", fromDeck: ["Rikka Konkon"], note: "CL1"},
+		{card: "Primrose the Rikka Fairy Duo", action: "special_summon", zone: "hand", effect: "tribute_trigger", summons: "Hellebore the Rikka Fairy", fromDeck: ["Hellebore the Rikka Fairy"], lock: "plant", note: "CL2"},
+		{card: "Rikka Konkon", action: "activate", zone: "hand", effect: "activate"},
+		{card: "Rikka Konkon", action: "effect", effect: "set", lock: "plant", fromDeck: ["Rikka Glamour"]},
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Mudan the Rikka Fairy", "Rikka Black Princess"]},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Black Princess"], attach: ["Rikka Black Princess#2"]},
+		{card: "Rikka Glamour", action: "activate", zone: "field", effect: "activate", consumes: ["Rikka Queen Strenna"], fromDeck: ["Rikka Princess"], note: "Tribute Queen Strenna"},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton", note: "CL1"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"], note: "CL2"},
+		{card: "Teardrop the Rikka Queen", action: "xyz", zone: "extra", consumes: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"]},
+		{card: "Fusion Substitute", action: "effect", zone: "gy", effect: "recycle", note: "return Ambulomelides, draw 1"},
+		{card: "Sacred Tree Beast, Hyperyton", action: "effect", effect: "attach", note: "chain to Fusion Substitute: attach Moonlit Waters (Spell)"},
+	]
+	end: {
+		mmz: ["Rikka Sacred Queen Strenna", "Sacred Tree Beast, Hyperyton", "Teardrop the Rikka Queen"]
+		emz: ["Predaplant Dragostapelia"]
+	}
+}
