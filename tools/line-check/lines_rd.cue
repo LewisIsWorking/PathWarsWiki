@@ -396,3 +396,58 @@ lines: "Natasha turn 2: Ophrys + Lilizard with Teardrop already out, lethal into
 	end: {mmz: ["Teardrop the Rikka Sacred Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Hellebore the Rikka Fairy"], emz: ["Aromaseraphy Jasmine"]}
 	lethal: {lp: 8000, attackers: ["Teardrop the Rikka Sacred Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Aromaseraphy Jasmine"]}
 }
+
+// What actually happened: no Teardrop on their turn. Primrose + Hellebore stayed in Defence, drew Longinephila, open field, 1 set.
+_natStart: [
+	{card: "Predaplant Ophrys Scorpio", action: "normal_summon", zone: "hand"},
+	{card: "Predaplant Ophrys Scorpio", action: "effect", effect: "summon_predap", fromHand: ["Predaplant Lilizard"], summons: "Predaplant Longinephila#2", fromDeck: ["Predaplant Longinephila"], note: "send Lilizard, keep Longinephila"},
+	{card: "Predaplant Longinephila#2", action: "effect", effect: "search", fromDeck: ["Predaprimitive"]},
+]
+_natHand: ["Predaplant Longinephila", "Predaplant Ophrys Scorpio", "Predaplant Lilizard"]
+_natGone: {"Primrose the Rikka Fairy Duo": 1, "Hellebore the Rikka Fairy": 1, "Droll & Lock Bird": 1}
+
+lines: "Natasha turn 2 (played): Primrose + Hellebore in Defence, full line": {
+	source: "Claude, 2 Jan 2027, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand:   _natHand
+	deckGone: _natGone
+	startField: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"]
+	steps: list.Concat([_natStart, [
+		{card: "Predaprimitive", action: "activate", zone: "hand", effect: "activate", lock: "plant_or_dragon", fromDeck: ["Predaplant Byblisp", "Super Polymerization"]},
+		{card: "Predaplant Bal Teah", action: "synchro", zone: "extra", consumes: ["Predaplant Ophrys Scorpio", "Predaplant Longinephila#2"], note: "Extra Monster Zone"},
+		{card: "Predaplant Bal Teah", action: "effect", effect: "revive", summons: "Predaplant Lilizard"},
+		{card: "Predaplant Lilizard", action: "effect", effect: "draw"},
+		{card: "Predaplant Longinephila#2", action: "effect", zone: "gy", effect: "gy", counter: "Predaplant Bal Teah"},
+		{card: "Predaplant Byblisp", action: "special_summon", zone: "gy", effect: "revive", note: "leftmost Main zone"},
+		{card: "Aromaseraphy Jasmine", action: "link", zone: "extra", consumes: ["Predaplant Bal Teah", "Predaplant Lilizard"], note: "left Extra Monster Zone, Attack"},
+		{card: "Aromaseraphy Jasmine", action: "effect", effect: "tribute", consumes: ["Predaplant Byblisp"], summons: "Rikka Black Princess", fromDeck: ["Rikka Black Princess"]},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", fromHand: ["Predaplant Longinephila"], summons: "Mudan the Rikka Fairy", fromDeck: ["Mudan the Rikka Fairy"]},
+		{card: "Mudan the Rikka Fairy", action: "effect", effect: "search", fromDeck: ["Rikka Konkon"]},
+		{card: "Rikka Konkon", action: "activate", zone: "hand", effect: "activate"},
+		{card: "Rikka Konkon", action: "effect", effect: "set", lock: "plant", fromDeck: ["Rikka Moonlit Waters"]},
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Mudan the Rikka Fairy", "Rikka Black Princess"]},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Princess"], attach: ["Rikka Princess"]},
+		{card: "Rikka Moonlit Waters", action: "activate", zone: "field", effect: "activate", lock: "extra_plant_xyz", consumes: ["Rikka Queen Strenna"], fromDeck: ["Mudan the Rikka Fairy", "Rikka Black Princess"], note: "add Mudan, send Black Princess"},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
+	]])
+	end: {mmz: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy", "Rikka Sacred Queen Strenna", "Sacred Tree Beast, Hyperyton"], emz: ["Aromaseraphy Jasmine"]}
+	lethal: {lp: 8000, attackers: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy", "Rikka Sacred Queen Strenna", "Sacred Tree Beast, Hyperyton", "Aromaseraphy Jasmine"]}
+}
+
+lines: "Natasha turn 2 (played): Droll after Longinephila's add, still lethal": {
+	source: "Claude, 2 Jan 2027, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand:   _natHand
+	deckGone: _natGone
+	startField: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"]
+	drollFrom: 4
+	steps: list.Concat([_natStart, [
+		{card: "Predaplant Bal Teah", action: "synchro", zone: "extra", consumes: ["Predaplant Ophrys Scorpio", "Predaplant Longinephila#2"]},
+		{card: "Predaplant Bal Teah", action: "effect", effect: "revive", summons: "Predaplant Lilizard", note: "Attack"},
+	]])
+	end: {mmz: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy", "Predaplant Lilizard"], emz: ["Predaplant Bal Teah"]}
+	lethal: {lp: 8000, attackers: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy", "Predaplant Bal Teah", "Predaplant Lilizard"]}
+}
