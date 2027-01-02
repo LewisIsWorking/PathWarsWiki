@@ -330,3 +330,33 @@ lines: "Luke turn 4, safer: Jasmine as a second lethal attacker": {
 	end: {mmz: ["Starving Venom Fusion Dragon of the Four Heavenly Dragons"], emz: ["Aromaseraphy Jasmine"]}
 	lethal: {lp: 1800, attackers: ["Aromaseraphy Jasmine"]}
 }
+
+// Moonlit Waters alone without Cactus: Line A, then Hellebore + Primrose (both Level 8) make Teardrop and Glamour fetches
+// Rikka Princess. Moonlit is the first add, so it plays around Droll better than any search-first line.
+lines: "RD 1st: Moonlit Waters alone (no Cactus)": {
+	source: "Claude, 2 Jan 2027, from card text (Line A start, Teardrop ending)"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Rikka Moonlit Waters"]
+	steps: [
+		{card: "Rikka Moonlit Waters", action: "activate", zone: "hand", effect: "activate", lock: "extra_plant_xyz", fromDeck: ["Mudan the Rikka Fairy", "Rikka Black Princess"], note: "no Tribute: add Mudan, send Black Princess"},
+		{card: "Rikka Black Princess", action: "special_summon", zone: "gy", effect: "summon_self", lock: "plant"},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", consumes: ["Rikka Black Princess"], summons: "Rikka Petal", fromDeck: ["Rikka Petal"], note: "Tribute herself"},
+		{card: "Rikka Petal", action: "effect", effect: "take", lock: "plant", fromDeck: ["Primrose the Rikka Fairy Duo"], note: "add Primrose"},
+		{card: "Mudan the Rikka Fairy", action: "special_summon", zone: "hand", effect: "summon_self", consumes: ["Rikka Petal"]},
+		{card: "Mudan the Rikka Fairy", action: "effect", effect: "search", fromDeck: ["Rikka Konkon"], note: "CL1"},
+		{card: "Primrose the Rikka Fairy Duo", action: "special_summon", zone: "hand", effect: "tribute_trigger", summons: "Hellebore the Rikka Fairy", fromDeck: ["Hellebore the Rikka Fairy"], lock: "plant", note: "CL2"},
+		{card: "Rikka Konkon", action: "activate", zone: "hand", effect: "activate"},
+		{card: "Rikka Konkon", action: "effect", effect: "set", lock: "plant", fromDeck: ["Rikka Glamour"]},
+		{card: "Primrose the Rikka Fairy Duo", action: "effect", effect: "level", setLevel: {"Hellebore the Rikka Fairy": 6}},
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Mudan the Rikka Fairy", "Hellebore the Rikka Fairy"], note: "Extra Monster Zone"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Black Princess"], attach: ["Rikka Black Princess#2"], note: "attach BLACK PRINCESS"},
+		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Queen Strenna"]},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
+		{card: "Rikka Glamour", action: "activate", zone: "field", effect: "activate", fromDeck: ["Rikka Princess"], note: "no Tribute: add Rikka Princess, keep her in hand"},
+		{card: "Sacred Tree Beast, Hyperyton", action: "effect", effect: "attach", note: "chain to Glamour: attach Moonlit Waters (Spell)"},
+		{card: "Teardrop the Rikka Queen", action: "xyz", zone: "extra", consumes: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"]},
+	]
+	end: {mmz: ["Sacred Tree Beast, Hyperyton", "Teardrop the Rikka Queen"], emz: ["Rikka Sacred Queen Strenna"]}
+}

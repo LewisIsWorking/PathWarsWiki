@@ -363,7 +363,7 @@ Deck "PredaRikkaRD | 2026-12-29", from the deck view on 2 Jan 2027. The checker 
 **Extra Deck (15):** Ambulomelides, Garura, Daredevil, Dragostapelia, Starving Venom (**Four Heavenly Dragons** version), Bal Teah, Rikka Queen Strenna, Kanzashi, Sacred Queen Strenna, Teardrop ×2, Hyperyton, Teardrop the Rikka Sacred Queen, Jasmine, **Sylvan Dancepione** (no Mudragon).
 
 **What changed for the lines**
-- **No Cactus Bouncer.** F1, F3, F7, the proven Predaprimitive line, Line C and Hand 6 all used Cactus and fail as written. Moonlit Waters alone has no checked line in this list yet.
+- **No Cactus Bouncer.** F1, F3, F7, the proven Predaprimitive line, Line C and Hand 6 all used Cactus and fail as written. Moonlit Waters alone now uses **RD5**.
 - **Still pass:** Line 1 (Petal), F4, F5, F6, F8, F9 (without Cactus), F10, and most going-second breaks.
 - **No Mudragon:** the two Mudragon lines (Elfnote, Sky Striker) fail. Garura-first still works.
 - **Fusion Substitute is always treated as "Polymerization".** Lilizard's add finds it, and so does Predaprimitive. The older "dead text" notes don't apply to this list.
@@ -407,6 +407,19 @@ Opening hand vs Luke, going first, 2 Jan 2027 (Petal, Lilizard, Glamour, Predapr
 **If Predaprimitive is negated:** step 4 on (Line 1).
 
 **Under Droll (after Predaprimitive's search):** Instant Fusion → Ambulomelides; Lilizard; Ambulomelides Tributes itself → Longinephila; Bal Teah; Lilizard back; Longinephila (GY) counter on Bal Teah; Byblisp revives; Jasmine; Jasmine Tributes Byblisp → Black Princess; Normal Summon Petal and send **Hellebore**; Black Princess Tributes Petal → Mudan; Sacred Queen Strenna → Rikka Queen Strenna (+ Rikka Princess); Hellebore Tributes Rikka Queen Strenna → Hyperyton + set Sheet. End: Hyperyton, Sacred Queen Strenna, Hellebore, Jasmine, Sheet.
+
+### RD5: Moonlit Waters alone
+Moonlit is the first add, so use this against Droll players.
+1. **Moonlit Waters**, no Tribute: add **Mudan**, send **Black Princess**.
+2. **Black Princess** from the GY. Tribute **herself** → **Petal**. Petal: add **Primrose**.
+3. **Mudan** from hand, Tributing **Petal**. CL1 Mudan adds **Konkon**; CL2 **Primrose** summons herself + **Hellebore**.
+4. **Konkon:** Set **Glamour**. Primrose makes Hellebore **Level 6**.
+5. Mudan + Hellebore → **Sacred Queen Strenna** (Extra Monster Zone). Detach 2 → **Rikka Queen Strenna**, attach **Black Princess**.
+6. **Hellebore** from the GY, Tributing **Rikka Queen Strenna** → **Hyperyton**. Strenna Sets **Sheet**.
+7. **Glamour**, no Tribute: add **Rikka Princess**. Chain **Hyperyton**: attach **Moonlit Waters**.
+8. Primrose + Hellebore → **Teardrop**.
+
+**End:** Hyperyton (Spell), Teardrop, Sacred Queen Strenna, Konkon, set Sheet, **Rikka Princess in hand**.
 
 ### Sylvan Dancepione in PredaRikkaRD (researched 2 Jan 2027)
 
