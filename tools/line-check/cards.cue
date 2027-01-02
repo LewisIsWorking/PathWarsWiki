@@ -34,7 +34,7 @@ cards: {
 	"Princess Dracaena, the Thirsting Tree": {kind: "monster", race: "Plant", attr: "DARK", level: 1, tuner: true, effects: ["summon_self", "gy"], gyEffects: ["summon_self"], atk: 0}
 	"Predaprimitive": {kind: "spell", effects: ["activate", "destroy"], gyEffects: ["activate"], addEffects: ["activate"]}
 	"Instant Fusion": {kind: "spell", effects: ["activate"]}
-	"Fusion Substitute": {kind: "spell", effects: ["activate", "recycle"]} // always treated as "Polymerization": Lilizard, Predaprimitive and Longinephila (GY) can get it. activate: Fusion Summon with monsters you control. recycle: banish from the GY, return 1 Fusion Monster from your GY to the Extra Deck, draw 1
+	"Fusion Substitute": {kind: "spell", effects: ["activate", "recycle"], notOpt: ["activate", "recycle"]} // always treated as "Polymerization": Lilizard, Predaprimitive and Longinephila (GY) can get it. activate: Fusion Summon with monsters you control. recycle: banish from the GY, return 1 Fusion Monster from your GY to the Extra Deck, draw 1
 	"Predaplant Ophrys Scorpio": {kind: "monster", race: "Plant", attr: "DARK", level: 3, effects: ["summon_predap"], atk: 1200} // on Normal/Special Summon: send 1 monster from hand to the GY, summon a Predaplant from the Deck
 	"Ghost Ogre & Snow Rabbit": {kind: "monster", race: "Psychic", attr: "LIGHT", level: 3, tuner: true, effects: ["destroy"], atk: 0}
 	"Nibiru, the Primal Being": {kind: "monster", race: "Rock", attr: "LIGHT", level: 11, effects: ["summon_self"], atk: 3000}
