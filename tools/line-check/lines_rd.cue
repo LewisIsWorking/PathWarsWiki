@@ -150,3 +150,38 @@ lines: "RD 1st: same hand, Droll after Predaprimitive": {
 	]
 	end: {mmz: ["Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna", "Hellebore the Rikka Fairy"], emz: ["Aromaseraphy Jasmine"]}
 }
+
+// Same game: Luke used Droll after Byblisp had added Longinephila. No adds from here; every body comes from the Deck or GY.
+lines: "RD 1st: Droll after Byblisp's search (Ophrys + Daredevil)": {
+	source: "Claude, 2 Jan 2027, vs Luke, from card text"
+	status: "untested"
+	deck:   "PredaRikkaRD"
+	hand: ["Instant Fusion", "Rikka Petal", "Predaplant Lilizard"]
+	deckGone: {"Predaprimitive": 1, "Predaplant Byblisp": 1}
+	startLocks: ["plant_or_dragon"]
+	drollFrom: 1
+	steps: [
+		{card: "Instant Fusion", action: "activate", zone: "hand", effect: "activate", summons: "Predaplant Ambulomelides", note: "pay 1000 LP"},
+		// Ambulomelides' add: take Byblisp from the GY (Droll only stops the Main Deck). Not a step: the checker treats every add as from the Deck.
+		{card: "Predaplant Lilizard", action: "special_summon", zone: "hand", effect: "summon_self"},
+		{card: "Predaplant Ambulomelides", action: "effect", effect: "tribute", consumes: ["Predaplant Ambulomelides"], summons: "Predaplant Ophrys Scorpio", fromDeck: ["Predaplant Ophrys Scorpio"]},
+		{card: "Predaplant Ophrys Scorpio", action: "effect", effect: "summon_predap", fromHand: ["Predaplant Byblisp"], summons: "Predaplant Longinephila#2", fromDeck: ["Predaplant Longinephila"], note: "send Byblisp (added back from the GY by Ambulomelides); keep the hand Longinephila"},
+		{card: "Predaplant Bal Teah", action: "synchro", zone: "extra", consumes: ["Predaplant Longinephila#2", "Predaplant Lilizard"], note: "Extra Monster Zone"},
+		{card: "Predaplant Bal Teah", action: "effect", effect: "revive", summons: "Predaplant Lilizard"},
+		{card: "Predaplant Longinephila#2", action: "effect", zone: "gy", effect: "gy", counter: "Predaplant Bal Teah", note: "Predator Counter on Bal Teah"},
+		{card: "Predaplant Byblisp", action: "special_summon", zone: "gy", effect: "revive"},
+		{card: "Predaplant Daredevil", action: "special_summon", zone: "extra", consumes: ["Predaplant Bal Teah", "Predaplant Byblisp"]},
+		{card: "Aromaseraphy Jasmine", action: "link", zone: "extra", consumes: ["Predaplant Ophrys Scorpio", "Predaplant Lilizard"], note: "Extra Monster Zone"},
+		{card: "Rikka Petal", action: "normal_summon", zone: "hand", note: "under Jasmine's arrow"},
+		{card: "Rikka Petal", action: "effect", effect: "take", sendsToGY: true, lock: "plant", fromDeck: ["Hellebore the Rikka Fairy"], note: "send Hellebore"},
+		{card: "Aromaseraphy Jasmine", action: "effect", effect: "tribute", consumes: ["Rikka Petal"], summons: "Rikka Black Princess", fromDeck: ["Rikka Black Princess"]},
+		{card: "Rikka Black Princess", action: "effect", effect: "tribute_summon", consumes: ["Aromaseraphy Jasmine"], summons: "Primrose the Rikka Fairy Duo", fromDeck: ["Primrose the Rikka Fairy Duo"]},
+		{card: "Rikka Sacred Queen Strenna", action: "xyz", zone: "extra", consumes: ["Predaplant Daredevil", "Rikka Black Princess"]},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "summon_xyz", detach: 2, summons: "Rikka Queen Strenna", fromDeck: ["Rikka Princess"], attach: ["Rikka Princess"]},
+		{card: "Hellebore the Rikka Fairy", action: "special_summon", zone: "gy", effect: "revive", consumes: ["Rikka Queen Strenna"]},
+		{card: "Rikka Queen Strenna", action: "effect", zone: "gy", effect: "tributed", summons: "Sacred Tree Beast, Hyperyton"},
+		{card: "Rikka Sacred Queen Strenna", action: "effect", effect: "set_trap", fromDeck: ["Rikka Sheet"]},
+		{card: "Teardrop the Rikka Queen", action: "xyz", zone: "extra", consumes: ["Primrose the Rikka Fairy Duo", "Hellebore the Rikka Fairy"]},
+	]
+	end: mmz: ["Teardrop the Rikka Queen", "Sacred Tree Beast, Hyperyton", "Rikka Sacred Queen Strenna"]
+}
